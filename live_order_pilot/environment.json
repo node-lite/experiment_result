@@ -1,0 +1,57 @@
+{
+ "captured_at": "2026-11-25T19:09:30+08:00",
+ "hostname": "hydu8x5090gpu",
+ "cpu_count": 384,
+ "cpu_model": "AMD EPYC 9J14 96-Core Processor",
+ "memory_total_kb": 792102896,
+ "disk": "/dev/sda         44T   41T  1.3T  97% /mnt/Data",
+ "kernel": "7.0.0-34-generic",
+ "python": "3.12.3",
+ "node_default": "v22.23.2",
+ "npm_default": "10.9.8",
+ "pilot_node": "v18.20.8",
+ "pilot_npm": "10.8.2",
+ "docker_daemon": "permission denied while trying to connect to the docker API at unix:///var/run/docker.sock",
+ "unshare_mount": "unshare: unshare failed: Operation not permitted",
+ "npm_cache": "/mnt/Data/xingkun/node-lite/pilot/cache/npm",
+ "npm_cache_bytes": 140316037,
+ "repos": {
+  "CTDP": {
+   "head": "f7357454e749fa53989e2e548319f835adf4c121",
+   "branch": "main",
+   "dirty": ""
+  },
+  "NodeLite-Schduler": {
+   "head": "be8b8f5015cccb2d3f4c06098879f50b3b4b9b50",
+   "branch": "main",
+   "dirty": ""
+  },
+  "experiment_result": {
+   "head": "e4e8fcb7d1d7b683571c2b9643c32d6aa43edd92",
+   "branch": "main",
+   "dirty": "?? live_order_pilot/"
+  }
+ },
+ "datasets": [
+  {
+   "name": "SWE-bench/SWE-smith-js",
+   "url": "https://huggingface.co/datasets/SWE-bench/SWE-smith-js",
+   "file": "data/smith_js/train.parquet",
+   "sha256": "97249a92e60033ed35b1777c337247185850ec64fe67f9e61de053d5c79031ce",
+   "rows": 6073,
+   "matched_to_64_profiles": 6073
+  },
+  {
+   "name": "SWE-bench/SWE-smith-ts",
+   "url": "https://huggingface.co/datasets/SWE-bench/SWE-smith-ts",
+   "file": "data/smith_ts/train.parquet",
+   "sha256": "ede0313893a1e0f19ac249114bbcb5c2d29a190b605cf5cea8463909af4fa6c3",
+   "rows": 5032,
+   "matched_to_64_profiles": 5032
+  }
+ ],
+ "cost_table_source": "experiment_result/phase4/all_pair_predictions.csv",
+ "cost_table_environment": "env:7a9cda66bc6b151a7886 (hydu8x5090gpu, from NodeLite-Schduler/out/measurement_environment.json)",
+ "network_policy": "npm install --offline; no external package downloads during batches",
+ "isolation": "direct host process; no container / namespace (unshare denied)"
+}

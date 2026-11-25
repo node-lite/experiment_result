@@ -1,0 +1,179 @@
+{
+ "schema_version": 1,
+ "generator": "constructed stream: seeded shuffle (seed=20261125, max same-profile run=3) over fixed profile frequencies; no production queue log was available",
+ "profile_counts": {
+  "axios__axios.ef36347f": 8,
+  "caolan__async.23dbf76a": 8,
+  "websockets__ws.726c3732": 8
+ },
+ "requests": [
+  {
+   "request_id": "req-03",
+   "task_id": "t02-axios",
+   "instance_id": "axios__axios.ef36347f.func_pm_op_break_chains__g1rzh9nb",
+   "profile_id": "swesmith/axios__axios.ef36347f",
+   "arrival_index": 1
+  },
+  {
+   "request_id": "req-15",
+   "task_id": "t06-caolan",
+   "instance_id": "caolan__async.23dbf76a.func_pm_op_change__iziccawy",
+   "profile_id": "swesmith/caolan__async.23dbf76a",
+   "arrival_index": 2
+  },
+  {
+   "request_id": "req-12",
+   "task_id": "t03-caolan",
+   "instance_id": "caolan__async.23dbf76a.func_pm_remove_assign__sfptf4b8",
+   "profile_id": "swesmith/caolan__async.23dbf76a",
+   "arrival_index": 3
+  },
+  {
+   "request_id": "req-21",
+   "task_id": "t04-websockets",
+   "instance_id": "websockets__ws.726c3732.func_pm_op_flip__x2rjg1pr",
+   "profile_id": "swesmith/websockets__ws.726c3732",
+   "arrival_index": 4
+  },
+  {
+   "request_id": "req-04",
+   "task_id": "t03-axios",
+   "instance_id": "axios__axios.ef36347f.func_pm_op_swap__xzbkijf8",
+   "profile_id": "swesmith/axios__axios.ef36347f",
+   "arrival_index": 5
+  },
+  {
+   "request_id": "req-14",
+   "task_id": "t05-caolan",
+   "instance_id": "caolan__async.23dbf76a.func_pm_remove_ternary__gg7qa3oc",
+   "profile_id": "swesmith/caolan__async.23dbf76a",
+   "arrival_index": 6
+  },
+  {
+   "request_id": "req-20",
+   "task_id": "t03-websockets",
+   "instance_id": "websockets__ws.726c3732.func_pm_op_change__9logqlqb",
+   "profile_id": "swesmith/websockets__ws.726c3732",
+   "arrival_index": 7
+  },
+  {
+   "request_id": "req-17",
+   "task_id": "t00-websockets",
+   "instance_id": "websockets__ws.726c3732.func_pm_remove_cond__omh0cl5i",
+   "profile_id": "swesmith/websockets__ws.726c3732",
+   "arrival_index": 8
+  },
+  {
+   "request_id": "req-08",
+   "task_id": "t07-axios",
+   "instance_id": "axios__axios.ef36347f.func_pm_remove_cond__22vchkfm",
+   "profile_id": "swesmith/axios__axios.ef36347f",
+   "arrival_index": 9
+  },
+  {
+   "request_id": "req-22",
+   "task_id": "t05-websockets",
+   "instance_id": "websockets__ws.726c3732.func_pm_op_change_const__4vv4jbja",
+   "profile_id": "swesmith/websockets__ws.726c3732",
+   "arrival_index": 10
+  },
+  {
+   "request_id": "req-01",
+   "task_id": "t00-axios",
+   "instance_id": "axios__axios.ef36347f.func_pm_op_break_chains__s1nfrrub",
+   "profile_id": "swesmith/axios__axios.ef36347f",
+   "arrival_index": 11
+  },
+  {
+   "request_id": "req-06",
+   "task_id": "t05-axios",
+   "instance_id": "axios__axios.ef36347f.func_pm_arg_swap__zt1p11oj",
+   "profile_id": "swesmith/axios__axios.ef36347f",
+   "arrival_index": 12
+  },
+  {
+   "request_id": "req-09",
+   "task_id": "t00-caolan",
+   "instance_id": "caolan__async.23dbf76a.func_pm_op_flip__522gwmih",
+   "profile_id": "swesmith/caolan__async.23dbf76a",
+   "arrival_index": 13
+  },
+  {
+   "request_id": "req-23",
+   "task_id": "t06-websockets",
+   "instance_id": "websockets__ws.726c3732.func_pm_ctrl_invert_if__xhqq5lee",
+   "profile_id": "swesmith/websockets__ws.726c3732",
+   "arrival_index": 14
+  },
+  {
+   "request_id": "req-07",
+   "task_id": "t06-axios",
+   "instance_id": "axios__axios.ef36347f.func_pm_remove_assign__n8do03ay",
+   "profile_id": "swesmith/axios__axios.ef36347f",
+   "arrival_index": 15
+  },
+  {
+   "request_id": "req-24",
+   "task_id": "t07-websockets",
+   "instance_id": "websockets__ws.726c3732.func_pm_remove_cond__3vs9n05r",
+   "profile_id": "swesmith/websockets__ws.726c3732",
+   "arrival_index": 16
+  },
+  {
+   "request_id": "req-16",
+   "task_id": "t07-caolan",
+   "instance_id": "caolan__async.23dbf76a.func_pm_remove_cond__vaisw35c",
+   "profile_id": "swesmith/caolan__async.23dbf76a",
+   "arrival_index": 17
+  },
+  {
+   "request_id": "req-02",
+   "task_id": "t01-axios",
+   "instance_id": "axios__axios.ef36347f.func_pm_op_flip__xpvglp2e",
+   "profile_id": "swesmith/axios__axios.ef36347f",
+   "arrival_index": 18
+  },
+  {
+   "request_id": "req-11",
+   "task_id": "t02-caolan",
+   "instance_id": "caolan__async.23dbf76a.func_pm_remove_assign__l9rab472",
+   "profile_id": "swesmith/caolan__async.23dbf76a",
+   "arrival_index": 19
+  },
+  {
+   "request_id": "req-10",
+   "task_id": "t01-caolan",
+   "instance_id": "caolan__async.23dbf76a.func_pm_remove_assign__29393ggz",
+   "profile_id": "swesmith/caolan__async.23dbf76a",
+   "arrival_index": 20
+  },
+  {
+   "request_id": "req-13",
+   "task_id": "t04-caolan",
+   "instance_id": "caolan__async.23dbf76a.func_pm_ctrl_invert_if__6at94rww",
+   "profile_id": "swesmith/caolan__async.23dbf76a",
+   "arrival_index": 21
+  },
+  {
+   "request_id": "req-05",
+   "task_id": "t04-axios",
+   "instance_id": "axios__axios.ef36347f.func_pm_remove_cond__avdjmvnt",
+   "profile_id": "swesmith/axios__axios.ef36347f",
+   "arrival_index": 22
+  },
+  {
+   "request_id": "req-18",
+   "task_id": "t01-websockets",
+   "instance_id": "websockets__ws.726c3732.func_pm_op_flip__ibar295b",
+   "profile_id": "swesmith/websockets__ws.726c3732",
+   "arrival_index": 23
+  },
+  {
+   "request_id": "req-19",
+   "task_id": "t02-websockets",
+   "instance_id": "websockets__ws.726c3732.func_pm_remove_cond__juu420kd",
+   "profile_id": "swesmith/websockets__ws.726c3732",
+   "arrival_index": 24
+  }
+ ]
+}

@@ -1,0 +1,701 @@
+{
+  "stats": {
+    "suites": 15,
+    "tests": 37,
+    "passes": 36,
+    "pending": 0,
+    "failures": 1,
+    "start": "2026-11-25T11:01:03.836Z",
+    "end": "2026-11-25T11:01:03.868Z",
+    "duration": 32
+  },
+  "tests": [
+    {
+      "title": "should support headers argument",
+      "fullTitle": "AxiosHeaders should support headers argument",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task21/test/unit/core/AxiosHeaders.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "should support uppercase name mapping for names overlapped by class methods",
+      "fullTitle": "AxiosHeaders should support uppercase name mapping for names overlapped by class methods",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task21/test/unit/core/AxiosHeaders.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "should be caseless",
+      "fullTitle": "AxiosHeaders should be caseless",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task21/test/unit/core/AxiosHeaders.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "should support adding a single header",
+      "fullTitle": "AxiosHeaders set should support adding a single header",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task21/test/unit/core/AxiosHeaders.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "should support adding multiple headers",
+      "fullTitle": "AxiosHeaders set should support adding multiple headers",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task21/test/unit/core/AxiosHeaders.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "should support adding multiple headers from raw headers string",
+      "fullTitle": "AxiosHeaders set should support adding multiple headers from raw headers string",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task21/test/unit/core/AxiosHeaders.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "should not rewrite header the header if the value is false",
+      "fullTitle": "AxiosHeaders set should not rewrite header the header if the value is false",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task21/test/unit/core/AxiosHeaders.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "should not rewrite the header if its value is false, unless rewrite options is set to true",
+      "fullTitle": "AxiosHeaders set should not rewrite the header if its value is false, unless rewrite options is set to true",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task21/test/unit/core/AxiosHeaders.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "should support iterables as a key-value source object",
+      "fullTitle": "AxiosHeaders set should support iterables as a key-value source object",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task21/test/unit/core/AxiosHeaders.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "should support setting multiple header values from an iterable source",
+      "fullTitle": "AxiosHeaders set should support setting multiple header values from an iterable source",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task21/test/unit/core/AxiosHeaders.js",
+      "duration": 18,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "should support RegExp",
+      "fullTitle": "AxiosHeaders get filter should support RegExp",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task21/test/unit/core/AxiosHeaders.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "should support function",
+      "fullTitle": "AxiosHeaders get filter should support function",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task21/test/unit/core/AxiosHeaders.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "should return true if the header is defined, otherwise false",
+      "fullTitle": "AxiosHeaders has should return true if the header is defined, otherwise false",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task21/test/unit/core/AxiosHeaders.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "should support RegExp",
+      "fullTitle": "AxiosHeaders has filter should support RegExp",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task21/test/unit/core/AxiosHeaders.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "should support function",
+      "fullTitle": "AxiosHeaders has filter should support function",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task21/test/unit/core/AxiosHeaders.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "should support string pattern",
+      "fullTitle": "AxiosHeaders has filter should support string pattern",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task21/test/unit/core/AxiosHeaders.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "should delete the header",
+      "fullTitle": "AxiosHeaders delete should delete the header",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task21/test/unit/core/AxiosHeaders.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "should return true if the header has been deleted, otherwise false",
+      "fullTitle": "AxiosHeaders delete should return true if the header has been deleted, otherwise false",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task21/test/unit/core/AxiosHeaders.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "should support headers array",
+      "fullTitle": "AxiosHeaders delete should support headers array",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task21/test/unit/core/AxiosHeaders.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "should support RegExp",
+      "fullTitle": "AxiosHeaders delete filter should support RegExp",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task21/test/unit/core/AxiosHeaders.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "should support function",
+      "fullTitle": "AxiosHeaders delete filter should support function",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task21/test/unit/core/AxiosHeaders.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "should support string pattern",
+      "fullTitle": "AxiosHeaders delete filter should support string pattern",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task21/test/unit/core/AxiosHeaders.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "should clear all headers",
+      "fullTitle": "AxiosHeaders clear should clear all headers",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task21/test/unit/core/AxiosHeaders.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "should clear matching headers if a matcher was specified",
+      "fullTitle": "AxiosHeaders clear should clear matching headers if a matcher was specified",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task21/test/unit/core/AxiosHeaders.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "should return headers object with original headers case",
+      "fullTitle": "AxiosHeaders toJSON should return headers object with original headers case",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task21/test/unit/core/AxiosHeaders.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "should support get accessor",
+      "fullTitle": "AxiosHeaders accessors should support get accessor",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task21/test/unit/core/AxiosHeaders.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "should support set accessor",
+      "fullTitle": "AxiosHeaders accessors should support set accessor",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task21/test/unit/core/AxiosHeaders.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "should support has accessor",
+      "fullTitle": "AxiosHeaders accessors should support has accessor",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task21/test/unit/core/AxiosHeaders.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "should support auto-formatting",
+      "fullTitle": "AxiosHeaders normalize() should support auto-formatting",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task21/test/unit/core/AxiosHeaders.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "should support external defined values",
+      "fullTitle": "AxiosHeaders normalize() should support external defined values",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task21/test/unit/core/AxiosHeaders.js",
+      "duration": 2,
+      "currentRetry": 0,
+      "err": {
+        "stack": "AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:\n+ actual - expected\n\n  {\n    bar: '3',\n+   foo: '1'\n-   foo: '2'\n  }\n    at Context.<anonymous> (file:///mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task21/test/unit/core/AxiosHeaders.js:395:14)\n    at process.processImmediate (node:internal/timers:476:21)",
+        "message": "Expected values to be strictly deep-equal:\n+ actual - expected\n\n  {\n    bar: '3',\n+   foo: '1'\n-   foo: '2'\n  }",
+        "generatedMessage": true,
+        "name": "AssertionError",
+        "code": "ERR_ASSERTION",
+        "actual": "{\n  \"bar\": \"3\"\n  \"foo\": \"1\"\n}",
+        "expected": "{\n  \"bar\": \"3\"\n  \"foo\": \"2\"\n}",
+        "operator": "deepStrictEqual"
+      }
+    },
+    {
+      "title": "should support array values",
+      "fullTitle": "AxiosHeaders normalize() should support array values",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task21/test/unit/core/AxiosHeaders.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "should concatenate plain headers into an AxiosHeader instance",
+      "fullTitle": "AxiosHeaders AxiosHeaders.concat should concatenate plain headers into an AxiosHeader instance",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task21/test/unit/core/AxiosHeaders.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "should concatenate raw headers into an AxiosHeader instance",
+      "fullTitle": "AxiosHeaders AxiosHeaders.concat should concatenate raw headers into an AxiosHeader instance",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task21/test/unit/core/AxiosHeaders.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "should concatenate Axios headers into a new AxiosHeader instance",
+      "fullTitle": "AxiosHeaders AxiosHeaders.concat should concatenate Axios headers into a new AxiosHeader instance",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task21/test/unit/core/AxiosHeaders.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "should serialize AxiosHeader instance to a raw headers string",
+      "fullTitle": "AxiosHeaders toString should serialize AxiosHeader instance to a raw headers string",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task21/test/unit/core/AxiosHeaders.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "should return set-cookie",
+      "fullTitle": "AxiosHeaders getSetCookie should return set-cookie",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task21/test/unit/core/AxiosHeaders.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "should return empty set-cookie",
+      "fullTitle": "AxiosHeaders getSetCookie should return empty set-cookie",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task21/test/unit/core/AxiosHeaders.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    }
+  ],
+  "pending": [],
+  "failures": [
+    {
+      "title": "should support external defined values",
+      "fullTitle": "AxiosHeaders normalize() should support external defined values",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task21/test/unit/core/AxiosHeaders.js",
+      "duration": 2,
+      "currentRetry": 0,
+      "err": {
+        "stack": "AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:\n+ actual - expected\n\n  {\n    bar: '3',\n+   foo: '1'\n-   foo: '2'\n  }\n    at Context.<anonymous> (file:///mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task21/test/unit/core/AxiosHeaders.js:395:14)\n    at process.processImmediate (node:internal/timers:476:21)",
+        "message": "Expected values to be strictly deep-equal:\n+ actual - expected\n\n  {\n    bar: '3',\n+   foo: '1'\n-   foo: '2'\n  }",
+        "generatedMessage": true,
+        "name": "AssertionError",
+        "code": "ERR_ASSERTION",
+        "actual": "{\n  \"bar\": \"3\"\n  \"foo\": \"1\"\n}",
+        "expected": "{\n  \"bar\": \"3\"\n  \"foo\": \"2\"\n}",
+        "operator": "deepStrictEqual"
+      }
+    }
+  ],
+  "passes": [
+    {
+      "title": "should support headers argument",
+      "fullTitle": "AxiosHeaders should support headers argument",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task21/test/unit/core/AxiosHeaders.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "should support uppercase name mapping for names overlapped by class methods",
+      "fullTitle": "AxiosHeaders should support uppercase name mapping for names overlapped by class methods",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task21/test/unit/core/AxiosHeaders.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "should be caseless",
+      "fullTitle": "AxiosHeaders should be caseless",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task21/test/unit/core/AxiosHeaders.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "should support adding a single header",
+      "fullTitle": "AxiosHeaders set should support adding a single header",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task21/test/unit/core/AxiosHeaders.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "should support adding multiple headers",
+      "fullTitle": "AxiosHeaders set should support adding multiple headers",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task21/test/unit/core/AxiosHeaders.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "should support adding multiple headers from raw headers string",
+      "fullTitle": "AxiosHeaders set should support adding multiple headers from raw headers string",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task21/test/unit/core/AxiosHeaders.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "should not rewrite header the header if the value is false",
+      "fullTitle": "AxiosHeaders set should not rewrite header the header if the value is false",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task21/test/unit/core/AxiosHeaders.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "should not rewrite the header if its value is false, unless rewrite options is set to true",
+      "fullTitle": "AxiosHeaders set should not rewrite the header if its value is false, unless rewrite options is set to true",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task21/test/unit/core/AxiosHeaders.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "should support iterables as a key-value source object",
+      "fullTitle": "AxiosHeaders set should support iterables as a key-value source object",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task21/test/unit/core/AxiosHeaders.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "should support setting multiple header values from an iterable source",
+      "fullTitle": "AxiosHeaders set should support setting multiple header values from an iterable source",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task21/test/unit/core/AxiosHeaders.js",
+      "duration": 18,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "should support RegExp",
+      "fullTitle": "AxiosHeaders get filter should support RegExp",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task21/test/unit/core/AxiosHeaders.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "should support function",
+      "fullTitle": "AxiosHeaders get filter should support function",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task21/test/unit/core/AxiosHeaders.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "should return true if the header is defined, otherwise false",
+      "fullTitle": "AxiosHeaders has should return true if the header is defined, otherwise false",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task21/test/unit/core/AxiosHeaders.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "should support RegExp",
+      "fullTitle": "AxiosHeaders has filter should support RegExp",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task21/test/unit/core/AxiosHeaders.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "should support function",
+      "fullTitle": "AxiosHeaders has filter should support function",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task21/test/unit/core/AxiosHeaders.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "should support string pattern",
+      "fullTitle": "AxiosHeaders has filter should support string pattern",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task21/test/unit/core/AxiosHeaders.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "should delete the header",
+      "fullTitle": "AxiosHeaders delete should delete the header",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task21/test/unit/core/AxiosHeaders.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "should return true if the header has been deleted, otherwise false",
+      "fullTitle": "AxiosHeaders delete should return true if the header has been deleted, otherwise false",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task21/test/unit/core/AxiosHeaders.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "should support headers array",
+      "fullTitle": "AxiosHeaders delete should support headers array",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task21/test/unit/core/AxiosHeaders.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "should support RegExp",
+      "fullTitle": "AxiosHeaders delete filter should support RegExp",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task21/test/unit/core/AxiosHeaders.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "should support function",
+      "fullTitle": "AxiosHeaders delete filter should support function",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task21/test/unit/core/AxiosHeaders.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "should support string pattern",
+      "fullTitle": "AxiosHeaders delete filter should support string pattern",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task21/test/unit/core/AxiosHeaders.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "should clear all headers",
+      "fullTitle": "AxiosHeaders clear should clear all headers",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task21/test/unit/core/AxiosHeaders.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "should clear matching headers if a matcher was specified",
+      "fullTitle": "AxiosHeaders clear should clear matching headers if a matcher was specified",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task21/test/unit/core/AxiosHeaders.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "should return headers object with original headers case",
+      "fullTitle": "AxiosHeaders toJSON should return headers object with original headers case",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task21/test/unit/core/AxiosHeaders.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "should support get accessor",
+      "fullTitle": "AxiosHeaders accessors should support get accessor",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task21/test/unit/core/AxiosHeaders.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "should support set accessor",
+      "fullTitle": "AxiosHeaders accessors should support set accessor",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task21/test/unit/core/AxiosHeaders.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "should support has accessor",
+      "fullTitle": "AxiosHeaders accessors should support has accessor",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task21/test/unit/core/AxiosHeaders.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "should support auto-formatting",
+      "fullTitle": "AxiosHeaders normalize() should support auto-formatting",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task21/test/unit/core/AxiosHeaders.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "should support array values",
+      "fullTitle": "AxiosHeaders normalize() should support array values",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task21/test/unit/core/AxiosHeaders.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "should concatenate plain headers into an AxiosHeader instance",
+      "fullTitle": "AxiosHeaders AxiosHeaders.concat should concatenate plain headers into an AxiosHeader instance",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task21/test/unit/core/AxiosHeaders.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "should concatenate raw headers into an AxiosHeader instance",
+      "fullTitle": "AxiosHeaders AxiosHeaders.concat should concatenate raw headers into an AxiosHeader instance",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task21/test/unit/core/AxiosHeaders.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "should concatenate Axios headers into a new AxiosHeader instance",
+      "fullTitle": "AxiosHeaders AxiosHeaders.concat should concatenate Axios headers into a new AxiosHeader instance",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task21/test/unit/core/AxiosHeaders.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "should serialize AxiosHeader instance to a raw headers string",
+      "fullTitle": "AxiosHeaders toString should serialize AxiosHeader instance to a raw headers string",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task21/test/unit/core/AxiosHeaders.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "should return set-cookie",
+      "fullTitle": "AxiosHeaders getSetCookie should return set-cookie",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task21/test/unit/core/AxiosHeaders.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "should return empty set-cookie",
+      "fullTitle": "AxiosHeaders getSetCookie should return empty set-cookie",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task21/test/unit/core/AxiosHeaders.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    }
+  ]
+}

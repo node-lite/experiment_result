@@ -1,0 +1,125 @@
+{
+  "stats": {
+    "suites": 2,
+    "tests": 5,
+    "passes": 4,
+    "pending": 0,
+    "failures": 1,
+    "start": "2026-11-25T11:00:38.908Z",
+    "end": "2026-11-25T11:00:38.912Z",
+    "duration": 4
+  },
+  "tests": [
+    {
+      "title": "returns false if it finds invalid bytes",
+      "fullTitle": "extension isValidUTF8 returns false if it finds invalid bytes",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task11/test/validation.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "returns false for overlong encodings",
+      "fullTitle": "extension isValidUTF8 returns false for overlong encodings",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task11/test/validation.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "returns false for code points in the range U+D800 - U+DFFF",
+      "fullTitle": "extension isValidUTF8 returns false for code points in the range U+D800 - U+DFFF",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task11/test/validation.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "returns false for code points greater than U+10FFFF",
+      "fullTitle": "extension isValidUTF8 returns false for code points greater than U+10FFFF",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task11/test/validation.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "returns true for a well-formed UTF-8 byte sequence",
+      "fullTitle": "extension isValidUTF8 returns true for a well-formed UTF-8 byte sequence",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task11/test/validation.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "err": {
+        "stack": "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n\nfalse !== true\n\n    at Context.<anonymous> (test/validation.test.js:49:14)\n    at process.processImmediate (node:internal/timers:476:21)",
+        "message": "Expected values to be strictly equal:\n\nfalse !== true\n",
+        "generatedMessage": true,
+        "name": "AssertionError",
+        "code": "ERR_ASSERTION",
+        "actual": "false",
+        "expected": "true",
+        "operator": "strictEqual"
+      }
+    }
+  ],
+  "pending": [],
+  "failures": [
+    {
+      "title": "returns true for a well-formed UTF-8 byte sequence",
+      "fullTitle": "extension isValidUTF8 returns true for a well-formed UTF-8 byte sequence",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task11/test/validation.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "err": {
+        "stack": "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n\nfalse !== true\n\n    at Context.<anonymous> (test/validation.test.js:49:14)\n    at process.processImmediate (node:internal/timers:476:21)",
+        "message": "Expected values to be strictly equal:\n\nfalse !== true\n",
+        "generatedMessage": true,
+        "name": "AssertionError",
+        "code": "ERR_ASSERTION",
+        "actual": "false",
+        "expected": "true",
+        "operator": "strictEqual"
+      }
+    }
+  ],
+  "passes": [
+    {
+      "title": "returns false if it finds invalid bytes",
+      "fullTitle": "extension isValidUTF8 returns false if it finds invalid bytes",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task11/test/validation.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "returns false for overlong encodings",
+      "fullTitle": "extension isValidUTF8 returns false for overlong encodings",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task11/test/validation.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "returns false for code points in the range U+D800 - U+DFFF",
+      "fullTitle": "extension isValidUTF8 returns false for code points in the range U+D800 - U+DFFF",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task11/test/validation.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "returns false for code points greater than U+10FFFF",
+      "fullTitle": "extension isValidUTF8 returns false for code points greater than U+10FFFF",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task11/test/validation.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "stats": {
+    "suites": 2,
+    "tests": 8,
+    "passes": 6,
+    "pending": 0,
+    "failures": 2,
+    "start": "2026-11-25T11:00:39.318Z",
+    "end": "2026-11-25T11:00:39.323Z",
+    "duration": 5
+  },
+  "tests": [
+    {
+      "title": "parses a single subprotocol",
+      "fullTitle": "subprotocol parse parses a single subprotocol",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task12/test/subprotocol.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "parses multiple subprotocols",
+      "fullTitle": "subprotocol parse parses multiple subprotocols",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task12/test/subprotocol.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "ignores the optional white spaces",
+      "fullTitle": "subprotocol parse ignores the optional white spaces",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task12/test/subprotocol.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "throws an error if a subprotocol is empty",
+      "fullTitle": "subprotocol parse throws an error if a subprotocol is empty",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task12/test/subprotocol.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "err": {
+        "stack": "AssertionError [ERR_ASSERTION]: The input did not match the regular expression /^SyntaxError: Unexpected character at index 0$/. Input:\n\n'SyntaxError: Unexpected end of input'\n\n    at /mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task12/test/subprotocol.test.js:35:16\n    at Array.forEach (<anonymous>)\n    at Context.<anonymous> (test/subprotocol.test.js:34:9)\n    at process.processImmediate (node:internal/timers:476:21)",
+        "message": "The input did not match the regular expression /^SyntaxError: Unexpected character at index 0$/. Input:\n\n'SyntaxError: Unexpected end of input'\n",
+        "generatedMessage": true,
+        "name": "AssertionError",
+        "code": "ERR_ASSERTION",
+        "actual": {},
+        "expected": {},
+        "operator": "throws"
+      }
+    },
+    {
+      "title": "throws an error if a subprotocol is duplicated",
+      "fullTitle": "subprotocol parse throws an error if a subprotocol is duplicated",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task12/test/subprotocol.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "err": {
+        "stack": "AssertionError [ERR_ASSERTION]: Missing expected exception.\n    at /mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task12/test/subprotocol.test.js:46:16\n    at Array.forEach (<anonymous>)\n    at Context.<anonymous> (test/subprotocol.test.js:45:38)\n    at process.processImmediate (node:internal/timers:476:21)",
+        "message": "Missing expected exception.",
+        "generatedMessage": false,
+        "name": "AssertionError",
+        "code": "ERR_ASSERTION",
+        "expected": {},
+        "operator": "throws"
+      }
+    },
+    {
+      "title": "throws an error if a white space is misplaced",
+      "fullTitle": "subprotocol parse throws an error if a white space is misplaced",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task12/test/subprotocol.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "throws an error if a subprotocol contains invalid characters",
+      "fullTitle": "subprotocol parse throws an error if a subprotocol contains invalid characters",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task12/test/subprotocol.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "throws an error if the header value ends prematurely",
+      "fullTitle": "subprotocol parse throws an error if the header value ends prematurely",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task12/test/subprotocol.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    }
+  ],
+  "pending": [],
+  "failures": [
+    {
+      "title": "throws an error if a subprotocol is empty",
+      "fullTitle": "subprotocol parse throws an error if a subprotocol is empty",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task12/test/subprotocol.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "err": {
+        "stack": "AssertionError [ERR_ASSERTION]: The input did not match the regular expression /^SyntaxError: Unexpected character at index 0$/. Input:\n\n'SyntaxError: Unexpected end of input'\n\n    at /mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task12/test/subprotocol.test.js:35:16\n    at Array.forEach (<anonymous>)\n    at Context.<anonymous> (test/subprotocol.test.js:34:9)\n    at process.processImmediate (node:internal/timers:476:21)",
+        "message": "The input did not match the regular expression /^SyntaxError: Unexpected character at index 0$/. Input:\n\n'SyntaxError: Unexpected end of input'\n",
+        "generatedMessage": true,
+        "name": "AssertionError",
+        "code": "ERR_ASSERTION",
+        "actual": {},
+        "expected": {},
+        "operator": "throws"
+      }
+    },
+    {
+      "title": "throws an error if a subprotocol is duplicated",
+      "fullTitle": "subprotocol parse throws an error if a subprotocol is duplicated",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task12/test/subprotocol.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "err": {
+        "stack": "AssertionError [ERR_ASSERTION]: Missing expected exception.\n    at /mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task12/test/subprotocol.test.js:46:16\n    at Array.forEach (<anonymous>)\n    at Context.<anonymous> (test/subprotocol.test.js:45:38)\n    at process.processImmediate (node:internal/timers:476:21)",
+        "message": "Missing expected exception.",
+        "generatedMessage": false,
+        "name": "AssertionError",
+        "code": "ERR_ASSERTION",
+        "expected": {},
+        "operator": "throws"
+      }
+    }
+  ],
+  "passes": [
+    {
+      "title": "parses a single subprotocol",
+      "fullTitle": "subprotocol parse parses a single subprotocol",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task12/test/subprotocol.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "parses multiple subprotocols",
+      "fullTitle": "subprotocol parse parses multiple subprotocols",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task12/test/subprotocol.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "ignores the optional white spaces",
+      "fullTitle": "subprotocol parse ignores the optional white spaces",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task12/test/subprotocol.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "throws an error if a white space is misplaced",
+      "fullTitle": "subprotocol parse throws an error if a white space is misplaced",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task12/test/subprotocol.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "throws an error if a subprotocol contains invalid characters",
+      "fullTitle": "subprotocol parse throws an error if a subprotocol contains invalid characters",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task12/test/subprotocol.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "throws an error if the header value ends prematurely",
+      "fullTitle": "subprotocol parse throws an error if the header value ends prematurely",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task12/test/subprotocol.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    }
+  ]
+}

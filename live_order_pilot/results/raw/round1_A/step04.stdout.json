@@ -1,0 +1,52 @@
+{
+  "stats": {
+    "suites": 1,
+    "tests": 1,
+    "passes": 0,
+    "pending": 0,
+    "failures": 1,
+    "start": "2026-11-25T10:55:08.249Z",
+    "end": "2026-11-25T10:55:08.252Z",
+    "duration": 3
+  },
+  "tests": [
+    {
+      "title": "should parse protocol part if it exists",
+      "fullTitle": "helpers::parseProtocol should parse protocol part if it exists",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task04/test/unit/helpers/parseProtocol.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "err": {
+        "stack": "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n\nnull !== ''\n\n    at file:///mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task04/test/unit/helpers/parseProtocol.js:21:14\n    at Object.forEach (file:///mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task04/lib/utils.js:268:10)\n    at Context.<anonymous> (file:///mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task04/test/unit/helpers/parseProtocol.js:7:11)\n    at process.processImmediate (node:internal/timers:476:21)",
+        "message": "Expected values to be strictly equal:\n\nnull !== ''\n",
+        "generatedMessage": true,
+        "name": "AssertionError",
+        "code": "ERR_ASSERTION",
+        "actual": null,
+        "expected": "",
+        "operator": "strictEqual"
+      }
+    }
+  ],
+  "pending": [],
+  "failures": [
+    {
+      "title": "should parse protocol part if it exists",
+      "fullTitle": "helpers::parseProtocol should parse protocol part if it exists",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task04/test/unit/helpers/parseProtocol.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "err": {
+        "stack": "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n\nnull !== ''\n\n    at file:///mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task04/test/unit/helpers/parseProtocol.js:21:14\n    at Object.forEach (file:///mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task04/lib/utils.js:268:10)\n    at Context.<anonymous> (file:///mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task04/test/unit/helpers/parseProtocol.js:7:11)\n    at process.processImmediate (node:internal/timers:476:21)",
+        "message": "Expected values to be strictly equal:\n\nnull !== ''\n",
+        "generatedMessage": true,
+        "name": "AssertionError",
+        "code": "ERR_ASSERTION",
+        "actual": null,
+        "expected": "",
+        "operator": "strictEqual"
+      }
+    }
+  ],
+  "passes": []
+}

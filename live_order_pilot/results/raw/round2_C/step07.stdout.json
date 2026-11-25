@@ -1,0 +1,557 @@
+{
+  "stats": {
+    "suites": 2,
+    "tests": 38,
+    "passes": 37,
+    "pending": 0,
+    "failures": 1,
+    "start": "2026-11-25T11:00:26.219Z",
+    "end": "2026-11-25T11:00:28.597Z",
+    "duration": 2378
+  },
+  "tests": [
+    {
+      "title": "basics",
+      "fullTitle": "auto basics",
+      "duration": 78,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "auto concurrency",
+      "fullTitle": "auto auto concurrency",
+      "duration": 5,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "auto petrify",
+      "fullTitle": "auto auto petrify",
+      "duration": 301,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "auto results",
+      "fullTitle": "auto auto results",
+      "duration": 77,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "auto empty object",
+      "fullTitle": "auto auto empty object",
+      "duration": 1,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "auto error",
+      "fullTitle": "auto auto error",
+      "duration": 100,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "auto canceled",
+      "fullTitle": "auto auto canceled",
+      "duration": 10,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "does not start other tasks when it has been canceled",
+      "fullTitle": "auto does not start other tasks when it has been canceled",
+      "duration": 26,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "auto no callback",
+      "fullTitle": "auto auto no callback",
+      "duration": 0,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "auto concurrency no callback",
+      "fullTitle": "auto auto concurrency no callback",
+      "duration": 0,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "auto error should pass partial results",
+      "fullTitle": "auto auto error should pass partial results",
+      "duration": 0,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "auto removeListener has side effect on loop iteratee",
+      "fullTitle": "auto auto removeListener has side effect on loop iteratee",
+      "duration": 1,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "auto calls callback multiple times",
+      "fullTitle": "auto auto calls callback multiple times",
+      "duration": 10,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "auto calls callback multiple times with parallel functions",
+      "fullTitle": "auto auto calls callback multiple times with parallel functions",
+      "duration": 2,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "auto modifying results causes final callback to run early",
+      "fullTitle": "auto auto modifying results causes final callback to run early",
+      "duration": 101,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "auto prevent dead-locks due to inexistant dependencies",
+      "fullTitle": "auto auto prevent dead-locks due to inexistant dependencies",
+      "duration": 1,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "auto prevent dead-locks due to cyclic dependencies",
+      "fullTitle": "auto auto prevent dead-locks due to cyclic dependencies",
+      "duration": 1,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "extended cycle detection",
+      "fullTitle": "auto extended cycle detection",
+      "duration": 0,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "auto stops running tasks on error",
+      "fullTitle": "auto auto stops running tasks on error",
+      "duration": 1,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "ignores results after an error",
+      "fullTitle": "auto ignores results after an error",
+      "duration": 50,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "does not allow calling callbacks twice",
+      "fullTitle": "auto does not allow calling callbacks twice",
+      "duration": 1,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "should handle array tasks with just a function",
+      "fullTitle": "auto should handle array tasks with just a function",
+      "duration": 1,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "should avoid unncecessary deferrals",
+      "fullTitle": "auto should avoid unncecessary deferrals",
+      "duration": 0,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "should report errors when a task name is an array method",
+      "fullTitle": "auto should report errors when a task name is an array method",
+      "duration": 30,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "should report errors when a task name is an obj prototype method",
+      "fullTitle": "auto should report errors when a task name is an obj prototype method",
+      "duration": 30,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "basics",
+      "fullTitle": "autoInject basics",
+      "duration": 77,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "should work with array tasks",
+      "fullTitle": "autoInject should work with array tasks",
+      "duration": 0,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "should handle array tasks with just a function",
+      "fullTitle": "autoInject should handle array tasks with just a function",
+      "duration": 1,
+      "currentRetry": 0,
+      "err": {
+        "stack": "TypeError: cb is not a function\n    at async.autoInject.a (test/autoInject.js:82:17)\n    at newTask (lib/autoInject.js:168:13)\n    at runTask (lib/auto.js:282:13)\n    at /mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task07/lib/auto.js:218:31\n    at processQueue (lib/auto.js:228:13)\n    at auto (lib/auto.js:215:5)\n    at Object.autoInject (lib/autoInject.js:172:12)\n    at Context.<anonymous> (test/autoInject.js:80:15)\n    at processImmediate (node:internal/timers:476:21)",
+        "message": "cb is not a function"
+      }
+    },
+    {
+      "title": "should throw error for function without explicit parameters",
+      "fullTitle": "autoInject should throw error for function without explicit parameters",
+      "duration": 0,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "should work with es6 arrow syntax",
+      "fullTitle": "autoInject should work with es6 arrow syntax",
+      "duration": 0,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "should work with es6 default param syntax",
+      "fullTitle": "autoInject should work with es6 default param syntax",
+      "duration": 1,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "should be cancelable",
+      "fullTitle": "autoInject should be cancelable",
+      "duration": 26,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "should work with complicated functions",
+      "fullTitle": "autoInject should work with complicated functions",
+      "duration": 1,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "should work with functions with args on multiple lines",
+      "fullTitle": "autoInject should work with functions with args on multiple lines",
+      "duration": 1,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "should work with methods with args on multiple lines",
+      "fullTitle": "autoInject should work with methods with args on multiple lines",
+      "duration": 0,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "should work with arrow functions with args on multiple lines",
+      "fullTitle": "autoInject should work with arrow functions with args on multiple lines",
+      "duration": 1,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "should not be subject to ReDoS",
+      "fullTitle": "autoInject should not be subject to ReDoS",
+      "duration": 794,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "should properly strip comments in argument definitions",
+      "fullTitle": "autoInject should properly strip comments in argument definitions",
+      "duration": 7,
+      "currentRetry": 0,
+      "err": {}
+    }
+  ],
+  "pending": [],
+  "failures": [
+    {
+      "title": "should handle array tasks with just a function",
+      "fullTitle": "autoInject should handle array tasks with just a function",
+      "duration": 1,
+      "currentRetry": 0,
+      "err": {
+        "stack": "TypeError: cb is not a function\n    at async.autoInject.a (test/autoInject.js:82:17)\n    at newTask (lib/autoInject.js:168:13)\n    at runTask (lib/auto.js:282:13)\n    at /mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task07/lib/auto.js:218:31\n    at processQueue (lib/auto.js:228:13)\n    at auto (lib/auto.js:215:5)\n    at Object.autoInject (lib/autoInject.js:172:12)\n    at Context.<anonymous> (test/autoInject.js:80:15)\n    at processImmediate (node:internal/timers:476:21)",
+        "message": "cb is not a function"
+      }
+    }
+  ],
+  "passes": [
+    {
+      "title": "basics",
+      "fullTitle": "auto basics",
+      "duration": 78,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "auto concurrency",
+      "fullTitle": "auto auto concurrency",
+      "duration": 5,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "auto petrify",
+      "fullTitle": "auto auto petrify",
+      "duration": 301,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "auto results",
+      "fullTitle": "auto auto results",
+      "duration": 77,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "auto empty object",
+      "fullTitle": "auto auto empty object",
+      "duration": 1,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "auto error",
+      "fullTitle": "auto auto error",
+      "duration": 100,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "auto canceled",
+      "fullTitle": "auto auto canceled",
+      "duration": 10,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "does not start other tasks when it has been canceled",
+      "fullTitle": "auto does not start other tasks when it has been canceled",
+      "duration": 26,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "auto no callback",
+      "fullTitle": "auto auto no callback",
+      "duration": 0,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "auto concurrency no callback",
+      "fullTitle": "auto auto concurrency no callback",
+      "duration": 0,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "auto error should pass partial results",
+      "fullTitle": "auto auto error should pass partial results",
+      "duration": 0,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "auto removeListener has side effect on loop iteratee",
+      "fullTitle": "auto auto removeListener has side effect on loop iteratee",
+      "duration": 1,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "auto calls callback multiple times",
+      "fullTitle": "auto auto calls callback multiple times",
+      "duration": 10,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "auto calls callback multiple times with parallel functions",
+      "fullTitle": "auto auto calls callback multiple times with parallel functions",
+      "duration": 2,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "auto modifying results causes final callback to run early",
+      "fullTitle": "auto auto modifying results causes final callback to run early",
+      "duration": 101,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "auto prevent dead-locks due to inexistant dependencies",
+      "fullTitle": "auto auto prevent dead-locks due to inexistant dependencies",
+      "duration": 1,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "auto prevent dead-locks due to cyclic dependencies",
+      "fullTitle": "auto auto prevent dead-locks due to cyclic dependencies",
+      "duration": 1,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "extended cycle detection",
+      "fullTitle": "auto extended cycle detection",
+      "duration": 0,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "auto stops running tasks on error",
+      "fullTitle": "auto auto stops running tasks on error",
+      "duration": 1,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "ignores results after an error",
+      "fullTitle": "auto ignores results after an error",
+      "duration": 50,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "does not allow calling callbacks twice",
+      "fullTitle": "auto does not allow calling callbacks twice",
+      "duration": 1,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "should handle array tasks with just a function",
+      "fullTitle": "auto should handle array tasks with just a function",
+      "duration": 1,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "should avoid unncecessary deferrals",
+      "fullTitle": "auto should avoid unncecessary deferrals",
+      "duration": 0,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "should report errors when a task name is an array method",
+      "fullTitle": "auto should report errors when a task name is an array method",
+      "duration": 30,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "should report errors when a task name is an obj prototype method",
+      "fullTitle": "auto should report errors when a task name is an obj prototype method",
+      "duration": 30,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "basics",
+      "fullTitle": "autoInject basics",
+      "duration": 77,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "should work with array tasks",
+      "fullTitle": "autoInject should work with array tasks",
+      "duration": 0,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "should throw error for function without explicit parameters",
+      "fullTitle": "autoInject should throw error for function without explicit parameters",
+      "duration": 0,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "should work with es6 arrow syntax",
+      "fullTitle": "autoInject should work with es6 arrow syntax",
+      "duration": 0,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "should work with es6 default param syntax",
+      "fullTitle": "autoInject should work with es6 default param syntax",
+      "duration": 1,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "should be cancelable",
+      "fullTitle": "autoInject should be cancelable",
+      "duration": 26,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "should work with complicated functions",
+      "fullTitle": "autoInject should work with complicated functions",
+      "duration": 1,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "should work with functions with args on multiple lines",
+      "fullTitle": "autoInject should work with functions with args on multiple lines",
+      "duration": 1,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "should work with methods with args on multiple lines",
+      "fullTitle": "autoInject should work with methods with args on multiple lines",
+      "duration": 0,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "should work with arrow functions with args on multiple lines",
+      "fullTitle": "autoInject should work with arrow functions with args on multiple lines",
+      "duration": 1,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "should not be subject to ReDoS",
+      "fullTitle": "autoInject should not be subject to ReDoS",
+      "duration": 794,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "should properly strip comments in argument definitions",
+      "fullTitle": "autoInject should properly strip comments in argument definitions",
+      "duration": 7,
+      "currentRetry": 0,
+      "err": {}
+    }
+  ]
+}

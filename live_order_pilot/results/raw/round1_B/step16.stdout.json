@@ -1,0 +1,395 @@
+{
+  "stats": {
+    "suites": 7,
+    "tests": 20,
+    "passes": 19,
+    "pending": 0,
+    "failures": 1,
+    "start": "2026-11-25T10:57:22.264Z",
+    "end": "2026-11-25T10:57:22.277Z",
+    "duration": 13
+  },
+  "tests": [
+    {
+      "title": "does not mutate the input buffer if data is `readOnly`",
+      "fullTitle": "Sender .frame does not mutate the input buffer if data is `readOnly`",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task16/test/sender.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "honors the `rsv1` option",
+      "fullTitle": "Sender .frame honors the `rsv1` option",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task16/test/sender.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "accepts a string as first argument",
+      "fullTitle": "Sender .frame accepts a string as first argument",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task16/test/sender.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "compresses data if compress option is enabled",
+      "fullTitle": "Sender #send compresses data if compress option is enabled",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task16/test/sender.test.js",
+      "duration": 2,
+      "currentRetry": 0,
+      "err": {
+        "stack": "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n\n0 !== 64\n\n    at MockSocket.write (test/sender.test.js:75:18)\n    at Sender.sendFrame (lib/sender.js:562:20)\n    at Sender.dispatch (lib/sender.js:500:12)\n    at Sender.send (lib/sender.js:407:12)\n    at Context.<anonymous> (test/sender.test.js:96:14)\n    at process.processImmediate (node:internal/timers:476:21)",
+        "message": "Expected values to be strictly equal:\n\n0 !== 64\n",
+        "generatedMessage": true,
+        "name": "AssertionError",
+        "code": "ERR_ASSERTION",
+        "actual": "0",
+        "expected": "64",
+        "operator": "strictEqual"
+      }
+    },
+    {
+      "title": "honors the compression threshold",
+      "fullTitle": "Sender #send when context takeover is disabled honors the compression threshold",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task16/test/sender.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "compresses all fragments of a fragmented message",
+      "fullTitle": "Sender #send when context takeover is disabled compresses all fragments of a fragmented message",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task16/test/sender.test.js",
+      "duration": 2,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "does not compress any fragments of a fragmented message",
+      "fullTitle": "Sender #send when context takeover is disabled does not compress any fragments of a fragmented message",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task16/test/sender.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "compresses empty buffer as first fragment",
+      "fullTitle": "Sender #send when context takeover is disabled compresses empty buffer as first fragment",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task16/test/sender.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "compresses empty buffer as last fragment",
+      "fullTitle": "Sender #send when context takeover is disabled compresses empty buffer as last fragment",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task16/test/sender.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "can send a string as ping payload",
+      "fullTitle": "Sender #ping can send a string as ping payload",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task16/test/sender.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "can send a `TypedArray` as ping payload",
+      "fullTitle": "Sender #ping can send a `TypedArray` as ping payload",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task16/test/sender.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "can send an `ArrayBuffer` as ping payload",
+      "fullTitle": "Sender #ping can send an `ArrayBuffer` as ping payload",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task16/test/sender.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "can send a `Blob` as ping payload",
+      "fullTitle": "Sender #ping can send a `Blob` as ping payload",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task16/test/sender.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "can send a string as ping payload",
+      "fullTitle": "Sender #pong can send a string as ping payload",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task16/test/sender.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "can send a `TypedArray` as ping payload",
+      "fullTitle": "Sender #pong can send a `TypedArray` as ping payload",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task16/test/sender.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "can send an `ArrayBuffer` as ping payload",
+      "fullTitle": "Sender #pong can send an `ArrayBuffer` as ping payload",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task16/test/sender.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "can send a `Blob` as ping payload",
+      "fullTitle": "Sender #pong can send a `Blob` as ping payload",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task16/test/sender.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "throws an error if the first argument is invalid",
+      "fullTitle": "Sender #close throws an error if the first argument is invalid",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task16/test/sender.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "throws an error if the message is greater than 123 bytes",
+      "fullTitle": "Sender #close throws an error if the message is greater than 123 bytes",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task16/test/sender.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "should consume all data before closing",
+      "fullTitle": "Sender #close should consume all data before closing",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task16/test/sender.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    }
+  ],
+  "pending": [],
+  "failures": [
+    {
+      "title": "compresses data if compress option is enabled",
+      "fullTitle": "Sender #send compresses data if compress option is enabled",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task16/test/sender.test.js",
+      "duration": 2,
+      "currentRetry": 0,
+      "err": {
+        "stack": "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n\n0 !== 64\n\n    at MockSocket.write (test/sender.test.js:75:18)\n    at Sender.sendFrame (lib/sender.js:562:20)\n    at Sender.dispatch (lib/sender.js:500:12)\n    at Sender.send (lib/sender.js:407:12)\n    at Context.<anonymous> (test/sender.test.js:96:14)\n    at process.processImmediate (node:internal/timers:476:21)",
+        "message": "Expected values to be strictly equal:\n\n0 !== 64\n",
+        "generatedMessage": true,
+        "name": "AssertionError",
+        "code": "ERR_ASSERTION",
+        "actual": "0",
+        "expected": "64",
+        "operator": "strictEqual"
+      }
+    }
+  ],
+  "passes": [
+    {
+      "title": "does not mutate the input buffer if data is `readOnly`",
+      "fullTitle": "Sender .frame does not mutate the input buffer if data is `readOnly`",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task16/test/sender.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "honors the `rsv1` option",
+      "fullTitle": "Sender .frame honors the `rsv1` option",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task16/test/sender.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "accepts a string as first argument",
+      "fullTitle": "Sender .frame accepts a string as first argument",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task16/test/sender.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "honors the compression threshold",
+      "fullTitle": "Sender #send when context takeover is disabled honors the compression threshold",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task16/test/sender.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "compresses all fragments of a fragmented message",
+      "fullTitle": "Sender #send when context takeover is disabled compresses all fragments of a fragmented message",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task16/test/sender.test.js",
+      "duration": 2,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "does not compress any fragments of a fragmented message",
+      "fullTitle": "Sender #send when context takeover is disabled does not compress any fragments of a fragmented message",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task16/test/sender.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "compresses empty buffer as first fragment",
+      "fullTitle": "Sender #send when context takeover is disabled compresses empty buffer as first fragment",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task16/test/sender.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "compresses empty buffer as last fragment",
+      "fullTitle": "Sender #send when context takeover is disabled compresses empty buffer as last fragment",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task16/test/sender.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "can send a string as ping payload",
+      "fullTitle": "Sender #ping can send a string as ping payload",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task16/test/sender.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "can send a `TypedArray` as ping payload",
+      "fullTitle": "Sender #ping can send a `TypedArray` as ping payload",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task16/test/sender.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "can send an `ArrayBuffer` as ping payload",
+      "fullTitle": "Sender #ping can send an `ArrayBuffer` as ping payload",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task16/test/sender.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "can send a `Blob` as ping payload",
+      "fullTitle": "Sender #ping can send a `Blob` as ping payload",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task16/test/sender.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "can send a string as ping payload",
+      "fullTitle": "Sender #pong can send a string as ping payload",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task16/test/sender.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "can send a `TypedArray` as ping payload",
+      "fullTitle": "Sender #pong can send a `TypedArray` as ping payload",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task16/test/sender.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "can send an `ArrayBuffer` as ping payload",
+      "fullTitle": "Sender #pong can send an `ArrayBuffer` as ping payload",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task16/test/sender.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "can send a `Blob` as ping payload",
+      "fullTitle": "Sender #pong can send a `Blob` as ping payload",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task16/test/sender.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "throws an error if the first argument is invalid",
+      "fullTitle": "Sender #close throws an error if the first argument is invalid",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task16/test/sender.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "throws an error if the message is greater than 123 bytes",
+      "fullTitle": "Sender #close throws an error if the message is greater than 123 bytes",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task16/test/sender.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "should consume all data before closing",
+      "fullTitle": "Sender #close should consume all data before closing",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task16/test/sender.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    }
+  ]
+}

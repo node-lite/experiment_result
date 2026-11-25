@@ -1,0 +1,1625 @@
+{
+  "stats": {
+    "suites": 7,
+    "tests": 87,
+    "passes": 83,
+    "pending": 0,
+    "failures": 4,
+    "start": "2026-11-25T11:00:40.152Z",
+    "end": "2026-11-25T11:00:40.223Z",
+    "duration": 71
+  },
+  "tests": [
+    {
+      "title": "creates an offer",
+      "fullTitle": "PerMessageDeflate #offer creates an offer",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/permessage-deflate.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "uses the configuration options",
+      "fullTitle": "PerMessageDeflate #offer uses the configuration options",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/permessage-deflate.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "throws an error if a parameter has multiple values",
+      "fullTitle": "PerMessageDeflate #accept throws an error if a parameter has multiple values",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/permessage-deflate.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "throws an error if a parameter has an invalid name",
+      "fullTitle": "PerMessageDeflate #accept throws an error if a parameter has an invalid name",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/permessage-deflate.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "throws an error if client_no_context_takeover has a value",
+      "fullTitle": "PerMessageDeflate #accept throws an error if client_no_context_takeover has a value",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/permessage-deflate.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "throws an error if server_no_context_takeover has a value",
+      "fullTitle": "PerMessageDeflate #accept throws an error if server_no_context_takeover has a value",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/permessage-deflate.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "throws an error if server_max_window_bits has an invalid value",
+      "fullTitle": "PerMessageDeflate #accept throws an error if server_max_window_bits has an invalid value",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/permessage-deflate.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "accepts an offer with no parameters",
+      "fullTitle": "PerMessageDeflate #accept As server accepts an offer with no parameters",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/permessage-deflate.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "accepts an offer with parameters",
+      "fullTitle": "PerMessageDeflate #accept As server accepts an offer with parameters",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/permessage-deflate.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "prefers the configuration options",
+      "fullTitle": "PerMessageDeflate #accept As server prefers the configuration options",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/permessage-deflate.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "accepts the first supported offer",
+      "fullTitle": "PerMessageDeflate #accept As server accepts the first supported offer",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/permessage-deflate.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "throws an error if server_no_context_takeover is unsupported",
+      "fullTitle": "PerMessageDeflate #accept As server throws an error if server_no_context_takeover is unsupported",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/permessage-deflate.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "throws an error if server_max_window_bits is unsupported",
+      "fullTitle": "PerMessageDeflate #accept As server throws an error if server_max_window_bits is unsupported",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/permessage-deflate.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "throws an error if server_max_window_bits is less than configuration",
+      "fullTitle": "PerMessageDeflate #accept As server throws an error if server_max_window_bits is less than configuration",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/permessage-deflate.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "throws an error if client_max_window_bits is unsupported on client",
+      "fullTitle": "PerMessageDeflate #accept As server throws an error if client_max_window_bits is unsupported on client",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/permessage-deflate.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "throws an error if client_max_window_bits has an invalid value",
+      "fullTitle": "PerMessageDeflate #accept As server throws an error if client_max_window_bits has an invalid value",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/permessage-deflate.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "accepts a response with no parameters",
+      "fullTitle": "PerMessageDeflate #accept As client accepts a response with no parameters",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/permessage-deflate.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "accepts a response with parameters",
+      "fullTitle": "PerMessageDeflate #accept As client accepts a response with parameters",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/permessage-deflate.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "throws an error if client_no_context_takeover is unsupported",
+      "fullTitle": "PerMessageDeflate #accept As client throws an error if client_no_context_takeover is unsupported",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/permessage-deflate.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "throws an error if client_max_window_bits is unsupported",
+      "fullTitle": "PerMessageDeflate #accept As client throws an error if client_max_window_bits is unsupported",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/permessage-deflate.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "throws an error if client_max_window_bits is greater than configuration",
+      "fullTitle": "PerMessageDeflate #accept As client throws an error if client_max_window_bits is greater than configuration",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/permessage-deflate.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "throws an error if client_max_window_bits has an invalid value",
+      "fullTitle": "PerMessageDeflate #accept As client throws an error if client_max_window_bits has an invalid value",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/permessage-deflate.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "uses the config value if client_max_window_bits is not specified",
+      "fullTitle": "PerMessageDeflate #accept As client uses the config value if client_max_window_bits is not specified",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/permessage-deflate.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "works with unfragmented messages",
+      "fullTitle": "PerMessageDeflate #compress and #decompress works with unfragmented messages",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/permessage-deflate.test.js",
+      "duration": 3,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "works with fragmented messages",
+      "fullTitle": "PerMessageDeflate #compress and #decompress works with fragmented messages",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/permessage-deflate.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "works with the negotiated parameters",
+      "fullTitle": "PerMessageDeflate #compress and #decompress works with the negotiated parameters",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/permessage-deflate.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "honors the `level` option",
+      "fullTitle": "PerMessageDeflate #compress and #decompress honors the `level` option",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/permessage-deflate.test.js",
+      "duration": 2,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "honors the `zlib{Deflate,Inflate}Options` option",
+      "fullTitle": "PerMessageDeflate #compress and #decompress honors the `zlib{Deflate,Inflate}Options` option",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/permessage-deflate.test.js",
+      "duration": 4,
+      "currentRetry": 0,
+      "err": {
+        "stack": "TypeError: Cannot read properties of null (reading '_chunkSize')\n    at /mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/permessage-deflate.test.js:511:39\n    at /mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/lib/permessage-deflate.js:309:9\n    at /mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/lib/permessage-deflate.js:392:7\n    at afterWrite (node:internal/streams/writable:500:5)\n    at onwrite (node:internal/streams/writable:480:7)\n    at Zlib.cb (node:internal/streams/transform:190:7)\n    at Zlib.processCallback (node:zlib:630:8)",
+        "message": "Cannot read properties of null (reading '_chunkSize')",
+        "uncaught": true
+      }
+    },
+    {
+      "title": "doesn't use contex takeover if not allowed",
+      "fullTitle": "PerMessageDeflate #compress and #decompress doesn't use contex takeover if not allowed",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/permessage-deflate.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "uses contex takeover if allowed",
+      "fullTitle": "PerMessageDeflate #compress and #decompress uses contex takeover if allowed",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/permessage-deflate.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "err": {
+        "stack": "Error: invalid distance too far back\n    at Zlib.zlibOnError [as onerror] (node:zlib:189:17)",
+        "message": "invalid distance too far back",
+        "errno": -3,
+        "code": "Z_DATA_ERROR"
+      }
+    },
+    {
+      "title": "calls the callback when an error occurs (inflate)",
+      "fullTitle": "PerMessageDeflate #compress and #decompress calls the callback when an error occurs (inflate)",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/permessage-deflate.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "calls the callback when `maxPayload` is exceeded (1/2)",
+      "fullTitle": "PerMessageDeflate #compress and #decompress calls the callback when `maxPayload` is exceeded (1/2)",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/permessage-deflate.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "calls the callback when `maxPayload` is exceeded (2/2)",
+      "fullTitle": "PerMessageDeflate #compress and #decompress calls the callback when `maxPayload` is exceeded (2/2)",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/permessage-deflate.test.js",
+      "duration": 4,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "calls the callback if the deflate stream is closed prematurely",
+      "fullTitle": "PerMessageDeflate #compress and #decompress calls the callback if the deflate stream is closed prematurely",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/permessage-deflate.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "recreates the inflate stream if it ends",
+      "fullTitle": "PerMessageDeflate #compress and #decompress recreates the inflate stream if it ends",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/permessage-deflate.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "err": {
+        "stack": "Error [ERR_INTERNAL_ASSERTION]: zlib binding closed\nThis is caused by either a bug in Node.js or incorrect usage of Node.js internals.\nPlease open an issue with this stack trace at https://github.com/nodejs/node/issues\n\n    at new NodeError (node:internal/errors:405:5)\n    at assert (node:internal/assert:14:11)\n    at ZlibBase.reset (node:zlib:339:5)\n    at /mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/lib/permessage-deflate.js:385:25\n    at errorBuffer (node:internal/streams/writable:520:5)\n    at afterWrite (node:internal/streams/writable:504:5)\n    at onwrite (node:internal/streams/writable:480:7)\n    at Zlib.cb (node:internal/streams/transform:190:7)\n    at Zlib.processCallback (node:zlib:573:10)",
+        "message": "zlib binding closed\nThis is caused by either a bug in Node.js or incorrect usage of Node.js internals.\nPlease open an issue with this stack trace at https://github.com/nodejs/node/issues\n",
+        "code": "ERR_INTERNAL_ASSERTION",
+        "uncaught": true
+      }
+    },
+    {
+      "title": "parses an unmasked text message",
+      "fullTitle": "Receiver parses an unmasked text message",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "parses a close message",
+      "fullTitle": "Receiver parses a close message",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "parses a close message spanning multiple writes",
+      "fullTitle": "Receiver parses a close message spanning multiple writes",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "parses a masked text message",
+      "fullTitle": "Receiver parses a masked text message",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "parses a masked text message longer than 125 B",
+      "fullTitle": "Receiver parses a masked text message longer than 125 B",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "parses a really long masked text message",
+      "fullTitle": "Receiver parses a really long masked text message",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "parses a 300 B fragmented masked text message",
+      "fullTitle": "Receiver parses a 300 B fragmented masked text message",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "parses a ping message",
+      "fullTitle": "Receiver parses a ping message",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "parses a ping message with no data",
+      "fullTitle": "Receiver parses a ping message with no data",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "parses a 300 B fragmented masked text message with a ping in the middle (1/2)",
+      "fullTitle": "Receiver parses a 300 B fragmented masked text message with a ping in the middle (1/2)",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "parses a 300 B fragmented masked text message with a ping in the middle (2/2)",
+      "fullTitle": "Receiver parses a 300 B fragmented masked text message with a ping in the middle (2/2)",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "parses a 100 B masked binary message",
+      "fullTitle": "Receiver parses a 100 B masked binary message",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "parses a 256 B masked binary message",
+      "fullTitle": "Receiver parses a 256 B masked binary message",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "parses a 200 KiB masked binary message",
+      "fullTitle": "Receiver parses a 200 KiB masked binary message",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "parses a 200 KiB unmasked binary message",
+      "fullTitle": "Receiver parses a 200 KiB unmasked binary message",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "parses a compressed message",
+      "fullTitle": "Receiver parses a compressed message",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "parses a compressed and fragmented message",
+      "fullTitle": "Receiver parses a compressed and fragmented message",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "parses a buffer with thousands of frames",
+      "fullTitle": "Receiver parses a buffer with thousands of frames",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 17,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "resets `totalPayloadLength` only on final frame (unfragmented)",
+      "fullTitle": "Receiver resets `totalPayloadLength` only on final frame (unfragmented)",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 5,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "resets `totalPayloadLength` only on final frame (fragmented)",
+      "fullTitle": "Receiver resets `totalPayloadLength` only on final frame (fragmented)",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "resets `totalPayloadLength` only on final frame (fragmented + ping)",
+      "fullTitle": "Receiver resets `totalPayloadLength` only on final frame (fragmented + ping)",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "ignores any data after a close frame",
+      "fullTitle": "Receiver ignores any data after a close frame",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits an error if RSV1 is on and permessage-deflate is disabled",
+      "fullTitle": "Receiver emits an error if RSV1 is on and permessage-deflate is disabled",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits an error if RSV1 is on and opcode is 0",
+      "fullTitle": "Receiver emits an error if RSV1 is on and opcode is 0",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits an error if RSV2 is on",
+      "fullTitle": "Receiver emits an error if RSV2 is on",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits an error if RSV3 is on",
+      "fullTitle": "Receiver emits an error if RSV3 is on",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits an error if the first frame in a fragmented message has opcode 0",
+      "fullTitle": "Receiver emits an error if the first frame in a fragmented message has opcode 0",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits an error if a frame has opcode 1 in the middle of a fragmented message",
+      "fullTitle": "Receiver emits an error if a frame has opcode 1 in the middle of a fragmented message",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits an error if a frame has opcode 2 in the middle of a fragmented message",
+      "fullTitle": "Receiver emits an error if a frame has opcode 2 in the middle of a fragmented message",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits an error if a control frame has the FIN bit off",
+      "fullTitle": "Receiver emits an error if a control frame has the FIN bit off",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits an error if a control frame has the RSV1 bit on",
+      "fullTitle": "Receiver emits an error if a control frame has the RSV1 bit on",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits an error if a control frame has the FIN bit off",
+      "fullTitle": "Receiver emits an error if a control frame has the FIN bit off",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits an error if a frame has the MASK bit off (server mode)",
+      "fullTitle": "Receiver emits an error if a frame has the MASK bit off (server mode)",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits an error if a frame has the MASK bit on (client mode)",
+      "fullTitle": "Receiver emits an error if a frame has the MASK bit on (client mode)",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits an error if a control frame has a payload bigger than 125 B",
+      "fullTitle": "Receiver emits an error if a control frame has a payload bigger than 125 B",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits an error if a data frame has a payload bigger than 2^53 - 1 B",
+      "fullTitle": "Receiver emits an error if a data frame has a payload bigger than 2^53 - 1 B",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits an error if a text frame contains invalid UTF-8 data (1/2)",
+      "fullTitle": "Receiver emits an error if a text frame contains invalid UTF-8 data (1/2)",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits an error if a text frame contains invalid UTF-8 data (2/2)",
+      "fullTitle": "Receiver emits an error if a text frame contains invalid UTF-8 data (2/2)",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits an error if a close frame has a payload of 1 B",
+      "fullTitle": "Receiver emits an error if a close frame has a payload of 1 B",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits an error if a close frame contains an invalid close code",
+      "fullTitle": "Receiver emits an error if a close frame contains an invalid close code",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits an error if a close frame contains invalid UTF-8 data",
+      "fullTitle": "Receiver emits an error if a close frame contains invalid UTF-8 data",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits an error if a frame payload length is bigger than `maxPayload`",
+      "fullTitle": "Receiver emits an error if a frame payload length is bigger than `maxPayload`",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits an error if the message length exceeds `maxPayload`",
+      "fullTitle": "Receiver emits an error if the message length exceeds `maxPayload`",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits an error if the sum of fragment lengths exceeds `maxPayload`",
+      "fullTitle": "Receiver emits an error if the sum of fragment lengths exceeds `maxPayload`",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 6,
+      "currentRetry": 0,
+      "err": {
+        "stack": "AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:\n\n  assert.ok(err instanceof RangeError)\n\n    at Receiver.<anonymous> (test/receiver.test.js:963:14)\n    at Receiver.emit (node:events:517:28)\n    at emitErrorNT (node:internal/streams/destroy:151:8)\n    at emitErrorCloseNT (node:internal/streams/destroy:116:3)\n    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)",
+        "message": "The expression evaluated to a falsy value:\n\n  assert.ok(err instanceof RangeError)\n",
+        "generatedMessage": true,
+        "name": "AssertionError",
+        "code": "ERR_ASSERTION",
+        "actual": "false",
+        "expected": "true",
+        "operator": "==",
+        "uncaught": true
+      }
+    },
+    {
+      "title": "honors the 'nodebuffer' binary type",
+      "fullTitle": "Receiver honors the 'nodebuffer' binary type",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "honors the 'arraybuffer' binary type",
+      "fullTitle": "Receiver honors the 'arraybuffer' binary type",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 2,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "honors the 'fragments' binary type",
+      "fullTitle": "Receiver honors the 'fragments' binary type",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "honors the 'blob' binary type",
+      "fullTitle": "Receiver honors the 'blob' binary type",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "honors the `skipUTF8Validation` option (1/2)",
+      "fullTitle": "Receiver honors the `skipUTF8Validation` option (1/2)",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "honors the `skipUTF8Validation` option (2/2)",
+      "fullTitle": "Receiver honors the `skipUTF8Validation` option (2/2)",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "honors the `allowSynchronousEvents` option",
+      "fullTitle": "Receiver honors the `allowSynchronousEvents` option",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "does not swallow errors thrown from event handlers",
+      "fullTitle": "Receiver does not swallow errors thrown from event handlers",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    }
+  ],
+  "pending": [],
+  "failures": [
+    {
+      "title": "honors the `zlib{Deflate,Inflate}Options` option",
+      "fullTitle": "PerMessageDeflate #compress and #decompress honors the `zlib{Deflate,Inflate}Options` option",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/permessage-deflate.test.js",
+      "duration": 4,
+      "currentRetry": 0,
+      "err": {
+        "stack": "TypeError: Cannot read properties of null (reading '_chunkSize')\n    at /mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/permessage-deflate.test.js:511:39\n    at /mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/lib/permessage-deflate.js:309:9\n    at /mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/lib/permessage-deflate.js:392:7\n    at afterWrite (node:internal/streams/writable:500:5)\n    at onwrite (node:internal/streams/writable:480:7)\n    at Zlib.cb (node:internal/streams/transform:190:7)\n    at Zlib.processCallback (node:zlib:630:8)",
+        "message": "Cannot read properties of null (reading '_chunkSize')",
+        "uncaught": true
+      }
+    },
+    {
+      "title": "uses contex takeover if allowed",
+      "fullTitle": "PerMessageDeflate #compress and #decompress uses contex takeover if allowed",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/permessage-deflate.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "err": {
+        "stack": "Error: invalid distance too far back\n    at Zlib.zlibOnError [as onerror] (node:zlib:189:17)",
+        "message": "invalid distance too far back",
+        "errno": -3,
+        "code": "Z_DATA_ERROR"
+      }
+    },
+    {
+      "title": "recreates the inflate stream if it ends",
+      "fullTitle": "PerMessageDeflate #compress and #decompress recreates the inflate stream if it ends",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/permessage-deflate.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "err": {
+        "stack": "Error [ERR_INTERNAL_ASSERTION]: zlib binding closed\nThis is caused by either a bug in Node.js or incorrect usage of Node.js internals.\nPlease open an issue with this stack trace at https://github.com/nodejs/node/issues\n\n    at new NodeError (node:internal/errors:405:5)\n    at assert (node:internal/assert:14:11)\n    at ZlibBase.reset (node:zlib:339:5)\n    at /mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/lib/permessage-deflate.js:385:25\n    at errorBuffer (node:internal/streams/writable:520:5)\n    at afterWrite (node:internal/streams/writable:504:5)\n    at onwrite (node:internal/streams/writable:480:7)\n    at Zlib.cb (node:internal/streams/transform:190:7)\n    at Zlib.processCallback (node:zlib:573:10)",
+        "message": "zlib binding closed\nThis is caused by either a bug in Node.js or incorrect usage of Node.js internals.\nPlease open an issue with this stack trace at https://github.com/nodejs/node/issues\n",
+        "code": "ERR_INTERNAL_ASSERTION",
+        "uncaught": true
+      }
+    },
+    {
+      "title": "emits an error if the sum of fragment lengths exceeds `maxPayload`",
+      "fullTitle": "Receiver emits an error if the sum of fragment lengths exceeds `maxPayload`",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 6,
+      "currentRetry": 0,
+      "err": {
+        "stack": "AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:\n\n  assert.ok(err instanceof RangeError)\n\n    at Receiver.<anonymous> (test/receiver.test.js:963:14)\n    at Receiver.emit (node:events:517:28)\n    at emitErrorNT (node:internal/streams/destroy:151:8)\n    at emitErrorCloseNT (node:internal/streams/destroy:116:3)\n    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)",
+        "message": "The expression evaluated to a falsy value:\n\n  assert.ok(err instanceof RangeError)\n",
+        "generatedMessage": true,
+        "name": "AssertionError",
+        "code": "ERR_ASSERTION",
+        "actual": "false",
+        "expected": "true",
+        "operator": "==",
+        "uncaught": true
+      }
+    }
+  ],
+  "passes": [
+    {
+      "title": "creates an offer",
+      "fullTitle": "PerMessageDeflate #offer creates an offer",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/permessage-deflate.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "uses the configuration options",
+      "fullTitle": "PerMessageDeflate #offer uses the configuration options",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/permessage-deflate.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "throws an error if a parameter has multiple values",
+      "fullTitle": "PerMessageDeflate #accept throws an error if a parameter has multiple values",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/permessage-deflate.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "throws an error if a parameter has an invalid name",
+      "fullTitle": "PerMessageDeflate #accept throws an error if a parameter has an invalid name",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/permessage-deflate.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "throws an error if client_no_context_takeover has a value",
+      "fullTitle": "PerMessageDeflate #accept throws an error if client_no_context_takeover has a value",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/permessage-deflate.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "throws an error if server_no_context_takeover has a value",
+      "fullTitle": "PerMessageDeflate #accept throws an error if server_no_context_takeover has a value",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/permessage-deflate.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "throws an error if server_max_window_bits has an invalid value",
+      "fullTitle": "PerMessageDeflate #accept throws an error if server_max_window_bits has an invalid value",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/permessage-deflate.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "accepts an offer with no parameters",
+      "fullTitle": "PerMessageDeflate #accept As server accepts an offer with no parameters",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/permessage-deflate.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "accepts an offer with parameters",
+      "fullTitle": "PerMessageDeflate #accept As server accepts an offer with parameters",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/permessage-deflate.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "prefers the configuration options",
+      "fullTitle": "PerMessageDeflate #accept As server prefers the configuration options",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/permessage-deflate.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "accepts the first supported offer",
+      "fullTitle": "PerMessageDeflate #accept As server accepts the first supported offer",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/permessage-deflate.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "throws an error if server_no_context_takeover is unsupported",
+      "fullTitle": "PerMessageDeflate #accept As server throws an error if server_no_context_takeover is unsupported",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/permessage-deflate.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "throws an error if server_max_window_bits is unsupported",
+      "fullTitle": "PerMessageDeflate #accept As server throws an error if server_max_window_bits is unsupported",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/permessage-deflate.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "throws an error if server_max_window_bits is less than configuration",
+      "fullTitle": "PerMessageDeflate #accept As server throws an error if server_max_window_bits is less than configuration",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/permessage-deflate.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "throws an error if client_max_window_bits is unsupported on client",
+      "fullTitle": "PerMessageDeflate #accept As server throws an error if client_max_window_bits is unsupported on client",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/permessage-deflate.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "throws an error if client_max_window_bits has an invalid value",
+      "fullTitle": "PerMessageDeflate #accept As server throws an error if client_max_window_bits has an invalid value",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/permessage-deflate.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "accepts a response with no parameters",
+      "fullTitle": "PerMessageDeflate #accept As client accepts a response with no parameters",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/permessage-deflate.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "accepts a response with parameters",
+      "fullTitle": "PerMessageDeflate #accept As client accepts a response with parameters",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/permessage-deflate.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "throws an error if client_no_context_takeover is unsupported",
+      "fullTitle": "PerMessageDeflate #accept As client throws an error if client_no_context_takeover is unsupported",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/permessage-deflate.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "throws an error if client_max_window_bits is unsupported",
+      "fullTitle": "PerMessageDeflate #accept As client throws an error if client_max_window_bits is unsupported",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/permessage-deflate.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "throws an error if client_max_window_bits is greater than configuration",
+      "fullTitle": "PerMessageDeflate #accept As client throws an error if client_max_window_bits is greater than configuration",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/permessage-deflate.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "throws an error if client_max_window_bits has an invalid value",
+      "fullTitle": "PerMessageDeflate #accept As client throws an error if client_max_window_bits has an invalid value",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/permessage-deflate.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "uses the config value if client_max_window_bits is not specified",
+      "fullTitle": "PerMessageDeflate #accept As client uses the config value if client_max_window_bits is not specified",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/permessage-deflate.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "works with unfragmented messages",
+      "fullTitle": "PerMessageDeflate #compress and #decompress works with unfragmented messages",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/permessage-deflate.test.js",
+      "duration": 3,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "works with fragmented messages",
+      "fullTitle": "PerMessageDeflate #compress and #decompress works with fragmented messages",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/permessage-deflate.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "works with the negotiated parameters",
+      "fullTitle": "PerMessageDeflate #compress and #decompress works with the negotiated parameters",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/permessage-deflate.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "honors the `level` option",
+      "fullTitle": "PerMessageDeflate #compress and #decompress honors the `level` option",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/permessage-deflate.test.js",
+      "duration": 2,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "doesn't use contex takeover if not allowed",
+      "fullTitle": "PerMessageDeflate #compress and #decompress doesn't use contex takeover if not allowed",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/permessage-deflate.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "calls the callback when an error occurs (inflate)",
+      "fullTitle": "PerMessageDeflate #compress and #decompress calls the callback when an error occurs (inflate)",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/permessage-deflate.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "calls the callback when `maxPayload` is exceeded (1/2)",
+      "fullTitle": "PerMessageDeflate #compress and #decompress calls the callback when `maxPayload` is exceeded (1/2)",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/permessage-deflate.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "calls the callback when `maxPayload` is exceeded (2/2)",
+      "fullTitle": "PerMessageDeflate #compress and #decompress calls the callback when `maxPayload` is exceeded (2/2)",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/permessage-deflate.test.js",
+      "duration": 4,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "calls the callback if the deflate stream is closed prematurely",
+      "fullTitle": "PerMessageDeflate #compress and #decompress calls the callback if the deflate stream is closed prematurely",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/permessage-deflate.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "parses an unmasked text message",
+      "fullTitle": "Receiver parses an unmasked text message",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "parses a close message",
+      "fullTitle": "Receiver parses a close message",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "parses a close message spanning multiple writes",
+      "fullTitle": "Receiver parses a close message spanning multiple writes",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "parses a masked text message",
+      "fullTitle": "Receiver parses a masked text message",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "parses a masked text message longer than 125 B",
+      "fullTitle": "Receiver parses a masked text message longer than 125 B",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "parses a really long masked text message",
+      "fullTitle": "Receiver parses a really long masked text message",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "parses a 300 B fragmented masked text message",
+      "fullTitle": "Receiver parses a 300 B fragmented masked text message",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "parses a ping message",
+      "fullTitle": "Receiver parses a ping message",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "parses a ping message with no data",
+      "fullTitle": "Receiver parses a ping message with no data",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "parses a 300 B fragmented masked text message with a ping in the middle (1/2)",
+      "fullTitle": "Receiver parses a 300 B fragmented masked text message with a ping in the middle (1/2)",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "parses a 300 B fragmented masked text message with a ping in the middle (2/2)",
+      "fullTitle": "Receiver parses a 300 B fragmented masked text message with a ping in the middle (2/2)",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "parses a 100 B masked binary message",
+      "fullTitle": "Receiver parses a 100 B masked binary message",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "parses a 256 B masked binary message",
+      "fullTitle": "Receiver parses a 256 B masked binary message",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "parses a 200 KiB masked binary message",
+      "fullTitle": "Receiver parses a 200 KiB masked binary message",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "parses a 200 KiB unmasked binary message",
+      "fullTitle": "Receiver parses a 200 KiB unmasked binary message",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "parses a compressed message",
+      "fullTitle": "Receiver parses a compressed message",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "parses a compressed and fragmented message",
+      "fullTitle": "Receiver parses a compressed and fragmented message",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "parses a buffer with thousands of frames",
+      "fullTitle": "Receiver parses a buffer with thousands of frames",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 17,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "resets `totalPayloadLength` only on final frame (unfragmented)",
+      "fullTitle": "Receiver resets `totalPayloadLength` only on final frame (unfragmented)",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 5,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "resets `totalPayloadLength` only on final frame (fragmented)",
+      "fullTitle": "Receiver resets `totalPayloadLength` only on final frame (fragmented)",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "resets `totalPayloadLength` only on final frame (fragmented + ping)",
+      "fullTitle": "Receiver resets `totalPayloadLength` only on final frame (fragmented + ping)",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "ignores any data after a close frame",
+      "fullTitle": "Receiver ignores any data after a close frame",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits an error if RSV1 is on and permessage-deflate is disabled",
+      "fullTitle": "Receiver emits an error if RSV1 is on and permessage-deflate is disabled",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits an error if RSV1 is on and opcode is 0",
+      "fullTitle": "Receiver emits an error if RSV1 is on and opcode is 0",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits an error if RSV2 is on",
+      "fullTitle": "Receiver emits an error if RSV2 is on",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits an error if RSV3 is on",
+      "fullTitle": "Receiver emits an error if RSV3 is on",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits an error if the first frame in a fragmented message has opcode 0",
+      "fullTitle": "Receiver emits an error if the first frame in a fragmented message has opcode 0",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits an error if a frame has opcode 1 in the middle of a fragmented message",
+      "fullTitle": "Receiver emits an error if a frame has opcode 1 in the middle of a fragmented message",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits an error if a frame has opcode 2 in the middle of a fragmented message",
+      "fullTitle": "Receiver emits an error if a frame has opcode 2 in the middle of a fragmented message",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits an error if a control frame has the FIN bit off",
+      "fullTitle": "Receiver emits an error if a control frame has the FIN bit off",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits an error if a control frame has the RSV1 bit on",
+      "fullTitle": "Receiver emits an error if a control frame has the RSV1 bit on",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits an error if a control frame has the FIN bit off",
+      "fullTitle": "Receiver emits an error if a control frame has the FIN bit off",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits an error if a frame has the MASK bit off (server mode)",
+      "fullTitle": "Receiver emits an error if a frame has the MASK bit off (server mode)",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits an error if a frame has the MASK bit on (client mode)",
+      "fullTitle": "Receiver emits an error if a frame has the MASK bit on (client mode)",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits an error if a control frame has a payload bigger than 125 B",
+      "fullTitle": "Receiver emits an error if a control frame has a payload bigger than 125 B",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits an error if a data frame has a payload bigger than 2^53 - 1 B",
+      "fullTitle": "Receiver emits an error if a data frame has a payload bigger than 2^53 - 1 B",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits an error if a text frame contains invalid UTF-8 data (1/2)",
+      "fullTitle": "Receiver emits an error if a text frame contains invalid UTF-8 data (1/2)",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits an error if a text frame contains invalid UTF-8 data (2/2)",
+      "fullTitle": "Receiver emits an error if a text frame contains invalid UTF-8 data (2/2)",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits an error if a close frame has a payload of 1 B",
+      "fullTitle": "Receiver emits an error if a close frame has a payload of 1 B",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits an error if a close frame contains an invalid close code",
+      "fullTitle": "Receiver emits an error if a close frame contains an invalid close code",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits an error if a close frame contains invalid UTF-8 data",
+      "fullTitle": "Receiver emits an error if a close frame contains invalid UTF-8 data",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits an error if a frame payload length is bigger than `maxPayload`",
+      "fullTitle": "Receiver emits an error if a frame payload length is bigger than `maxPayload`",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits an error if the message length exceeds `maxPayload`",
+      "fullTitle": "Receiver emits an error if the message length exceeds `maxPayload`",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "honors the 'nodebuffer' binary type",
+      "fullTitle": "Receiver honors the 'nodebuffer' binary type",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "honors the 'arraybuffer' binary type",
+      "fullTitle": "Receiver honors the 'arraybuffer' binary type",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 2,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "honors the 'fragments' binary type",
+      "fullTitle": "Receiver honors the 'fragments' binary type",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "honors the 'blob' binary type",
+      "fullTitle": "Receiver honors the 'blob' binary type",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "honors the `skipUTF8Validation` option (1/2)",
+      "fullTitle": "Receiver honors the `skipUTF8Validation` option (1/2)",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "honors the `skipUTF8Validation` option (2/2)",
+      "fullTitle": "Receiver honors the `skipUTF8Validation` option (2/2)",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "honors the `allowSynchronousEvents` option",
+      "fullTitle": "Receiver honors the `allowSynchronousEvents` option",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "does not swallow errors thrown from event handlers",
+      "fullTitle": "Receiver does not swallow errors thrown from event handlers",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task14/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    }
+  ]
+}

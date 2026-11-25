@@ -1,0 +1,25 @@
+B step01 req-03 axios__axios.ef3 cold_install src=0.03 dep=8.05 test=0.19 total=8.76 correct=True
+B step02 req-04 axios__axios.ef3 warm_attach  src=0.03 dep=0.76 test=0.17 total=1.44 correct=True
+B step03 req-08 axios__axios.ef3 warm_attach  src=0.03 dep=0.76 test=0.19 total=1.48 correct=True
+B step04 req-01 axios__axios.ef3 warm_attach  src=0.03 dep=0.77 test=0.17 total=1.48 correct=True
+B step05 req-06 axios__axios.ef3 warm_attach  src=0.03 dep=0.74 test=0.19 total=1.46 correct=True
+B step06 req-15 caolan__async.23 cold_install src=0.04 dep=3.99 test=3.57 total=7.82 correct=True
+B step07 req-12 caolan__async.23 warm_attach  src=0.04 dep=0.35 test=3.99 total=4.61 correct=True
+B step08 req-14 caolan__async.23 warm_attach  src=0.04 dep=0.35 test=4.26 total=4.91 correct=True
+B step09 req-09 caolan__async.23 warm_attach  src=0.04 dep=0.36 test=2.90 total=3.56 correct=True
+B step10 req-16 caolan__async.23 warm_attach  src=0.04 dep=0.35 test=2.78 total=3.41 correct=True
+B step11 req-21 websockets__ws.7 cold_install src=0.01 dep=3.12 test=0.18 total=3.38 correct=True
+B step12 req-20 websockets__ws.7 warm_attach  src=0.01 dep=0.12 test=0.17 total=0.39 correct=True
+B step13 req-17 websockets__ws.7 warm_attach  src=0.02 dep=0.12 test=0.17 total=0.40 correct=True
+B step14 req-22 websockets__ws.7 warm_attach  src=0.01 dep=0.12 test=0.22 total=0.45 correct=True
+B step15 req-23 websockets__ws.7 warm_attach  src=0.01 dep=0.13 test=0.23 total=0.47 correct=True
+B step16 req-24 websockets__ws.7 warm_attach  src=0.02 dep=0.12 test=0.28 total=0.52 correct=True
+B step17 req-18 websockets__ws.7 warm_attach  src=0.02 dep=0.12 test=0.17 total=0.41 correct=True
+B step18 req-19 websockets__ws.7 warm_attach  src=0.01 dep=0.12 test=0.17 total=0.41 correct=True
+B step19 req-07 axios__axios.ef3 cold_install src=0.03 dep=7.65 test=0.19 total=8.33 correct=True
+B step20 req-02 axios__axios.ef3 warm_attach  src=0.12 dep=0.76 test=0.19 total=1.55 correct=True
+B step21 req-05 axios__axios.ef3 warm_attach  src=0.03 dep=0.76 test=0.19 total=1.46 correct=True
+B step22 req-11 caolan__async.23 cold_install src=0.04 dep=3.87 test=4.04 total=8.18 correct=True
+B step23 req-10 caolan__async.23 warm_attach  src=0.04 dep=0.35 test=3.22 total=3.87 correct=True
+B step24 req-13 caolan__async.23 warm_attach  src=0.04 dep=0.35 test=3.84 total=4.49 correct=True
+BATCH round3_B wall=73270ms cold=5 warm=19 correct=24/24

@@ -1,0 +1,207 @@
+{
+  "stats": {
+    "suites": 1,
+    "tests": 13,
+    "passes": 12,
+    "pending": 0,
+    "failures": 1,
+    "start": "2026-11-25T11:03:04.633Z",
+    "end": "2026-11-25T11:03:06.196Z",
+    "duration": 1563
+  },
+  "tests": [
+    {
+      "title": "basics",
+      "fullTitle": "autoInject basics",
+      "duration": 79,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "should work with array tasks",
+      "fullTitle": "autoInject should work with array tasks",
+      "duration": 0,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "should handle array tasks with just a function",
+      "fullTitle": "autoInject should handle array tasks with just a function",
+      "duration": 0,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "should throw error for function without explicit parameters",
+      "fullTitle": "autoInject should throw error for function without explicit parameters",
+      "duration": 1,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "should work with es6 arrow syntax",
+      "fullTitle": "autoInject should work with es6 arrow syntax",
+      "duration": 1,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "should work with es6 default param syntax",
+      "fullTitle": "autoInject should work with es6 default param syntax",
+      "duration": 1,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "should be cancelable",
+      "fullTitle": "autoInject should be cancelable",
+      "duration": 26,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "should work with complicated functions",
+      "fullTitle": "autoInject should work with complicated functions",
+      "duration": 0,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "should work with functions with args on multiple lines",
+      "fullTitle": "autoInject should work with functions with args on multiple lines",
+      "duration": 0,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "should work with methods with args on multiple lines",
+      "fullTitle": "autoInject should work with methods with args on multiple lines",
+      "duration": 1,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "should work with arrow functions with args on multiple lines",
+      "fullTitle": "autoInject should work with arrow functions with args on multiple lines",
+      "duration": 0,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "should not be subject to ReDoS",
+      "fullTitle": "autoInject should not be subject to ReDoS",
+      "duration": 661,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "should properly strip comments in argument definitions",
+      "fullTitle": "autoInject should properly strip comments in argument definitions",
+      "duration": 6,
+      "currentRetry": 0,
+      "err": {
+        "stack": "Error: could not parse args in autoInject\nSource:\nfunction (task2, /* ) */callback) {\n                callback(null, true);\n            }\n    at parseParams (lib/autoInject.js:43:23)\n    at /mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task20/lib/autoInject.js:154:22\n    at Array.forEach (<anonymous>)\n    at Object.autoInject (lib/autoInject.js:137:24)\n    at Context.<anonymous> (test/autoInject.js:238:15)\n    at processImmediate (node:internal/timers:476:21)",
+        "message": "could not parse args in autoInject\nSource:\nfunction (task2, /* ) */callback) {\n                callback(null, true);\n            }"
+      }
+    }
+  ],
+  "pending": [],
+  "failures": [
+    {
+      "title": "should properly strip comments in argument definitions",
+      "fullTitle": "autoInject should properly strip comments in argument definitions",
+      "duration": 6,
+      "currentRetry": 0,
+      "err": {
+        "stack": "Error: could not parse args in autoInject\nSource:\nfunction (task2, /* ) */callback) {\n                callback(null, true);\n            }\n    at parseParams (lib/autoInject.js:43:23)\n    at /mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task20/lib/autoInject.js:154:22\n    at Array.forEach (<anonymous>)\n    at Object.autoInject (lib/autoInject.js:137:24)\n    at Context.<anonymous> (test/autoInject.js:238:15)\n    at processImmediate (node:internal/timers:476:21)",
+        "message": "could not parse args in autoInject\nSource:\nfunction (task2, /* ) */callback) {\n                callback(null, true);\n            }"
+      }
+    }
+  ],
+  "passes": [
+    {
+      "title": "basics",
+      "fullTitle": "autoInject basics",
+      "duration": 79,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "should work with array tasks",
+      "fullTitle": "autoInject should work with array tasks",
+      "duration": 0,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "should handle array tasks with just a function",
+      "fullTitle": "autoInject should handle array tasks with just a function",
+      "duration": 0,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "should throw error for function without explicit parameters",
+      "fullTitle": "autoInject should throw error for function without explicit parameters",
+      "duration": 1,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "should work with es6 arrow syntax",
+      "fullTitle": "autoInject should work with es6 arrow syntax",
+      "duration": 1,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "should work with es6 default param syntax",
+      "fullTitle": "autoInject should work with es6 default param syntax",
+      "duration": 1,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "should be cancelable",
+      "fullTitle": "autoInject should be cancelable",
+      "duration": 26,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "should work with complicated functions",
+      "fullTitle": "autoInject should work with complicated functions",
+      "duration": 0,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "should work with functions with args on multiple lines",
+      "fullTitle": "autoInject should work with functions with args on multiple lines",
+      "duration": 0,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "should work with methods with args on multiple lines",
+      "fullTitle": "autoInject should work with methods with args on multiple lines",
+      "duration": 1,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "should work with arrow functions with args on multiple lines",
+      "fullTitle": "autoInject should work with arrow functions with args on multiple lines",
+      "duration": 0,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "should not be subject to ReDoS",
+      "fullTitle": "autoInject should not be subject to ReDoS",
+      "duration": 661,
+      "currentRetry": 0,
+      "err": {}
+    }
+  ]
+}

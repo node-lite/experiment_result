@@ -1,0 +1,25 @@
+A step01 req-03 axios__axios.ef3 cold_install src=0.03 dep=7.69 test=0.19 total=8.41 correct=True
+A step02 req-15 caolan__async.23 cold_install src=0.04 dep=3.98 test=2.34 total=6.59 correct=True
+A step03 req-12 caolan__async.23 warm_attach  src=0.04 dep=0.35 test=2.68 total=3.32 correct=True
+A step04 req-21 websockets__ws.7 cold_install src=0.01 dep=3.24 test=0.18 total=3.50 correct=True
+A step05 req-04 axios__axios.ef3 cold_install src=0.03 dep=7.70 test=0.17 total=8.35 correct=True
+A step06 req-14 caolan__async.23 cold_install src=0.04 dep=3.84 test=3.14 total=7.27 correct=True
+A step07 req-20 websockets__ws.7 cold_install src=0.02 dep=3.14 test=0.18 total=3.40 correct=True
+A step08 req-17 websockets__ws.7 warm_attach  src=0.01 dep=0.12 test=0.17 total=0.40 correct=True
+A step09 req-08 axios__axios.ef3 cold_install src=0.03 dep=7.63 test=0.19 total=8.31 correct=True
+A step10 req-22 websockets__ws.7 cold_install src=0.01 dep=3.62 test=0.21 total=3.92 correct=True
+A step11 req-01 axios__axios.ef3 cold_install src=0.03 dep=7.61 test=0.17 total=8.30 correct=True
+A step12 req-06 axios__axios.ef3 warm_attach  src=0.03 dep=0.76 test=0.19 total=1.46 correct=True
+A step13 req-09 caolan__async.23 cold_install src=0.04 dep=3.93 test=1.60 total=5.79 correct=True
+A step14 req-23 websockets__ws.7 cold_install src=0.01 dep=3.28 test=0.24 total=3.61 correct=True
+A step15 req-07 axios__axios.ef3 cold_install src=0.03 dep=7.66 test=0.19 total=8.34 correct=True
+A step16 req-24 websockets__ws.7 cold_install src=0.01 dep=3.60 test=0.28 total=3.97 correct=True
+A step17 req-16 caolan__async.23 cold_install src=0.04 dep=3.17 test=1.68 total=5.11 correct=True
+A step18 req-02 axios__axios.ef3 cold_install src=0.03 dep=7.88 test=0.19 total=8.55 correct=True
+A step19 req-11 caolan__async.23 cold_install src=0.04 dep=3.94 test=2.40 total=6.60 correct=True
+A step20 req-10 caolan__async.23 warm_attach  src=0.04 dep=0.36 test=1.55 total=2.21 correct=True
+A step21 req-13 caolan__async.23 warm_attach  src=0.04 dep=0.35 test=2.57 total=3.20 correct=True
+A step22 req-05 axios__axios.ef3 cold_install src=0.03 dep=7.93 test=0.18 total=8.63 correct=True
+A step23 req-18 websockets__ws.7 cold_install src=0.01 dep=3.58 test=0.17 total=3.83 correct=True
+A step24 req-19 websockets__ws.7 warm_attach  src=0.02 dep=0.12 test=0.17 total=0.40 correct=True
+BATCH round1_A wall=123502ms cold=18 warm=6 correct=24/24

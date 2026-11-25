@@ -1,0 +1,973 @@
+{
+  "stats": {
+    "suites": 1,
+    "tests": 52,
+    "passes": 51,
+    "pending": 0,
+    "failures": 1,
+    "start": "2026-11-25T11:05:31.784Z",
+    "end": "2026-11-25T11:05:31.842Z",
+    "duration": 58
+  },
+  "tests": [
+    {
+      "title": "parses an unmasked text message",
+      "fullTitle": "Receiver parses an unmasked text message",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "parses a close message",
+      "fullTitle": "Receiver parses a close message",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "parses a close message spanning multiple writes",
+      "fullTitle": "Receiver parses a close message spanning multiple writes",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "parses a masked text message",
+      "fullTitle": "Receiver parses a masked text message",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "parses a masked text message longer than 125 B",
+      "fullTitle": "Receiver parses a masked text message longer than 125 B",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "parses a really long masked text message",
+      "fullTitle": "Receiver parses a really long masked text message",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "parses a 300 B fragmented masked text message",
+      "fullTitle": "Receiver parses a 300 B fragmented masked text message",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "parses a ping message",
+      "fullTitle": "Receiver parses a ping message",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "parses a ping message with no data",
+      "fullTitle": "Receiver parses a ping message with no data",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "parses a 300 B fragmented masked text message with a ping in the middle (1/2)",
+      "fullTitle": "Receiver parses a 300 B fragmented masked text message with a ping in the middle (1/2)",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "parses a 300 B fragmented masked text message with a ping in the middle (2/2)",
+      "fullTitle": "Receiver parses a 300 B fragmented masked text message with a ping in the middle (2/2)",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "parses a 100 B masked binary message",
+      "fullTitle": "Receiver parses a 100 B masked binary message",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "parses a 256 B masked binary message",
+      "fullTitle": "Receiver parses a 256 B masked binary message",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "parses a 200 KiB masked binary message",
+      "fullTitle": "Receiver parses a 200 KiB masked binary message",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "parses a 200 KiB unmasked binary message",
+      "fullTitle": "Receiver parses a 200 KiB unmasked binary message",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "parses a compressed message",
+      "fullTitle": "Receiver parses a compressed message",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 3,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "parses a compressed and fragmented message",
+      "fullTitle": "Receiver parses a compressed and fragmented message",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 2,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "parses a buffer with thousands of frames",
+      "fullTitle": "Receiver parses a buffer with thousands of frames",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 20,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "resets `totalPayloadLength` only on final frame (unfragmented)",
+      "fullTitle": "Receiver resets `totalPayloadLength` only on final frame (unfragmented)",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 5,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "resets `totalPayloadLength` only on final frame (fragmented)",
+      "fullTitle": "Receiver resets `totalPayloadLength` only on final frame (fragmented)",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "resets `totalPayloadLength` only on final frame (fragmented + ping)",
+      "fullTitle": "Receiver resets `totalPayloadLength` only on final frame (fragmented + ping)",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "ignores any data after a close frame",
+      "fullTitle": "Receiver ignores any data after a close frame",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits an error if RSV1 is on and permessage-deflate is disabled",
+      "fullTitle": "Receiver emits an error if RSV1 is on and permessage-deflate is disabled",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits an error if RSV1 is on and opcode is 0",
+      "fullTitle": "Receiver emits an error if RSV1 is on and opcode is 0",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits an error if RSV2 is on",
+      "fullTitle": "Receiver emits an error if RSV2 is on",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits an error if RSV3 is on",
+      "fullTitle": "Receiver emits an error if RSV3 is on",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits an error if the first frame in a fragmented message has opcode 0",
+      "fullTitle": "Receiver emits an error if the first frame in a fragmented message has opcode 0",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits an error if a frame has opcode 1 in the middle of a fragmented message",
+      "fullTitle": "Receiver emits an error if a frame has opcode 1 in the middle of a fragmented message",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits an error if a frame has opcode 2 in the middle of a fragmented message",
+      "fullTitle": "Receiver emits an error if a frame has opcode 2 in the middle of a fragmented message",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits an error if a control frame has the FIN bit off",
+      "fullTitle": "Receiver emits an error if a control frame has the FIN bit off",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits an error if a control frame has the RSV1 bit on",
+      "fullTitle": "Receiver emits an error if a control frame has the RSV1 bit on",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits an error if a control frame has the FIN bit off",
+      "fullTitle": "Receiver emits an error if a control frame has the FIN bit off",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits an error if a frame has the MASK bit off (server mode)",
+      "fullTitle": "Receiver emits an error if a frame has the MASK bit off (server mode)",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits an error if a frame has the MASK bit on (client mode)",
+      "fullTitle": "Receiver emits an error if a frame has the MASK bit on (client mode)",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits an error if a control frame has a payload bigger than 125 B",
+      "fullTitle": "Receiver emits an error if a control frame has a payload bigger than 125 B",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits an error if a data frame has a payload bigger than 2^53 - 1 B",
+      "fullTitle": "Receiver emits an error if a data frame has a payload bigger than 2^53 - 1 B",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits an error if a text frame contains invalid UTF-8 data (1/2)",
+      "fullTitle": "Receiver emits an error if a text frame contains invalid UTF-8 data (1/2)",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits an error if a text frame contains invalid UTF-8 data (2/2)",
+      "fullTitle": "Receiver emits an error if a text frame contains invalid UTF-8 data (2/2)",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits an error if a close frame has a payload of 1 B",
+      "fullTitle": "Receiver emits an error if a close frame has a payload of 1 B",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits an error if a close frame contains an invalid close code",
+      "fullTitle": "Receiver emits an error if a close frame contains an invalid close code",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits an error if a close frame contains invalid UTF-8 data",
+      "fullTitle": "Receiver emits an error if a close frame contains invalid UTF-8 data",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits an error if a frame payload length is bigger than `maxPayload`",
+      "fullTitle": "Receiver emits an error if a frame payload length is bigger than `maxPayload`",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits an error if the message length exceeds `maxPayload`",
+      "fullTitle": "Receiver emits an error if the message length exceeds `maxPayload`",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits an error if the sum of fragment lengths exceeds `maxPayload`",
+      "fullTitle": "Receiver emits an error if the sum of fragment lengths exceeds `maxPayload`",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 2,
+      "currentRetry": 0,
+      "err": {
+        "stack": "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n\n1010 !== 1009\n\n    at Receiver.<anonymous> (test/receiver.test.js:966:14)\n    at Receiver.emit (node:events:517:28)\n    at emitErrorNT (node:internal/streams/destroy:151:8)\n    at emitErrorCloseNT (node:internal/streams/destroy:116:3)\n    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)",
+        "message": "Expected values to be strictly equal:\n\n1010 !== 1009\n",
+        "generatedMessage": true,
+        "name": "AssertionError",
+        "code": "ERR_ASSERTION",
+        "actual": "1010",
+        "expected": "1009",
+        "operator": "strictEqual",
+        "uncaught": true
+      }
+    },
+    {
+      "title": "honors the 'nodebuffer' binary type",
+      "fullTitle": "Receiver honors the 'nodebuffer' binary type",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "honors the 'arraybuffer' binary type",
+      "fullTitle": "Receiver honors the 'arraybuffer' binary type",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "honors the 'fragments' binary type",
+      "fullTitle": "Receiver honors the 'fragments' binary type",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "honors the 'blob' binary type",
+      "fullTitle": "Receiver honors the 'blob' binary type",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "honors the `skipUTF8Validation` option (1/2)",
+      "fullTitle": "Receiver honors the `skipUTF8Validation` option (1/2)",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "honors the `skipUTF8Validation` option (2/2)",
+      "fullTitle": "Receiver honors the `skipUTF8Validation` option (2/2)",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "honors the `allowSynchronousEvents` option",
+      "fullTitle": "Receiver honors the `allowSynchronousEvents` option",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "does not swallow errors thrown from event handlers",
+      "fullTitle": "Receiver does not swallow errors thrown from event handlers",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    }
+  ],
+  "pending": [],
+  "failures": [
+    {
+      "title": "emits an error if the sum of fragment lengths exceeds `maxPayload`",
+      "fullTitle": "Receiver emits an error if the sum of fragment lengths exceeds `maxPayload`",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 2,
+      "currentRetry": 0,
+      "err": {
+        "stack": "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n\n1010 !== 1009\n\n    at Receiver.<anonymous> (test/receiver.test.js:966:14)\n    at Receiver.emit (node:events:517:28)\n    at emitErrorNT (node:internal/streams/destroy:151:8)\n    at emitErrorCloseNT (node:internal/streams/destroy:116:3)\n    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)",
+        "message": "Expected values to be strictly equal:\n\n1010 !== 1009\n",
+        "generatedMessage": true,
+        "name": "AssertionError",
+        "code": "ERR_ASSERTION",
+        "actual": "1010",
+        "expected": "1009",
+        "operator": "strictEqual",
+        "uncaught": true
+      }
+    }
+  ],
+  "passes": [
+    {
+      "title": "parses an unmasked text message",
+      "fullTitle": "Receiver parses an unmasked text message",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "parses a close message",
+      "fullTitle": "Receiver parses a close message",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "parses a close message spanning multiple writes",
+      "fullTitle": "Receiver parses a close message spanning multiple writes",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "parses a masked text message",
+      "fullTitle": "Receiver parses a masked text message",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "parses a masked text message longer than 125 B",
+      "fullTitle": "Receiver parses a masked text message longer than 125 B",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "parses a really long masked text message",
+      "fullTitle": "Receiver parses a really long masked text message",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "parses a 300 B fragmented masked text message",
+      "fullTitle": "Receiver parses a 300 B fragmented masked text message",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "parses a ping message",
+      "fullTitle": "Receiver parses a ping message",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "parses a ping message with no data",
+      "fullTitle": "Receiver parses a ping message with no data",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "parses a 300 B fragmented masked text message with a ping in the middle (1/2)",
+      "fullTitle": "Receiver parses a 300 B fragmented masked text message with a ping in the middle (1/2)",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "parses a 300 B fragmented masked text message with a ping in the middle (2/2)",
+      "fullTitle": "Receiver parses a 300 B fragmented masked text message with a ping in the middle (2/2)",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "parses a 100 B masked binary message",
+      "fullTitle": "Receiver parses a 100 B masked binary message",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "parses a 256 B masked binary message",
+      "fullTitle": "Receiver parses a 256 B masked binary message",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "parses a 200 KiB masked binary message",
+      "fullTitle": "Receiver parses a 200 KiB masked binary message",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "parses a 200 KiB unmasked binary message",
+      "fullTitle": "Receiver parses a 200 KiB unmasked binary message",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "parses a compressed message",
+      "fullTitle": "Receiver parses a compressed message",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 3,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "parses a compressed and fragmented message",
+      "fullTitle": "Receiver parses a compressed and fragmented message",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 2,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "parses a buffer with thousands of frames",
+      "fullTitle": "Receiver parses a buffer with thousands of frames",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 20,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "resets `totalPayloadLength` only on final frame (unfragmented)",
+      "fullTitle": "Receiver resets `totalPayloadLength` only on final frame (unfragmented)",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 5,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "resets `totalPayloadLength` only on final frame (fragmented)",
+      "fullTitle": "Receiver resets `totalPayloadLength` only on final frame (fragmented)",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "resets `totalPayloadLength` only on final frame (fragmented + ping)",
+      "fullTitle": "Receiver resets `totalPayloadLength` only on final frame (fragmented + ping)",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "ignores any data after a close frame",
+      "fullTitle": "Receiver ignores any data after a close frame",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits an error if RSV1 is on and permessage-deflate is disabled",
+      "fullTitle": "Receiver emits an error if RSV1 is on and permessage-deflate is disabled",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits an error if RSV1 is on and opcode is 0",
+      "fullTitle": "Receiver emits an error if RSV1 is on and opcode is 0",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits an error if RSV2 is on",
+      "fullTitle": "Receiver emits an error if RSV2 is on",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits an error if RSV3 is on",
+      "fullTitle": "Receiver emits an error if RSV3 is on",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits an error if the first frame in a fragmented message has opcode 0",
+      "fullTitle": "Receiver emits an error if the first frame in a fragmented message has opcode 0",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits an error if a frame has opcode 1 in the middle of a fragmented message",
+      "fullTitle": "Receiver emits an error if a frame has opcode 1 in the middle of a fragmented message",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits an error if a frame has opcode 2 in the middle of a fragmented message",
+      "fullTitle": "Receiver emits an error if a frame has opcode 2 in the middle of a fragmented message",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits an error if a control frame has the FIN bit off",
+      "fullTitle": "Receiver emits an error if a control frame has the FIN bit off",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits an error if a control frame has the RSV1 bit on",
+      "fullTitle": "Receiver emits an error if a control frame has the RSV1 bit on",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits an error if a control frame has the FIN bit off",
+      "fullTitle": "Receiver emits an error if a control frame has the FIN bit off",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits an error if a frame has the MASK bit off (server mode)",
+      "fullTitle": "Receiver emits an error if a frame has the MASK bit off (server mode)",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits an error if a frame has the MASK bit on (client mode)",
+      "fullTitle": "Receiver emits an error if a frame has the MASK bit on (client mode)",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits an error if a control frame has a payload bigger than 125 B",
+      "fullTitle": "Receiver emits an error if a control frame has a payload bigger than 125 B",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits an error if a data frame has a payload bigger than 2^53 - 1 B",
+      "fullTitle": "Receiver emits an error if a data frame has a payload bigger than 2^53 - 1 B",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits an error if a text frame contains invalid UTF-8 data (1/2)",
+      "fullTitle": "Receiver emits an error if a text frame contains invalid UTF-8 data (1/2)",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits an error if a text frame contains invalid UTF-8 data (2/2)",
+      "fullTitle": "Receiver emits an error if a text frame contains invalid UTF-8 data (2/2)",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits an error if a close frame has a payload of 1 B",
+      "fullTitle": "Receiver emits an error if a close frame has a payload of 1 B",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits an error if a close frame contains an invalid close code",
+      "fullTitle": "Receiver emits an error if a close frame contains an invalid close code",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits an error if a close frame contains invalid UTF-8 data",
+      "fullTitle": "Receiver emits an error if a close frame contains invalid UTF-8 data",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits an error if a frame payload length is bigger than `maxPayload`",
+      "fullTitle": "Receiver emits an error if a frame payload length is bigger than `maxPayload`",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits an error if the message length exceeds `maxPayload`",
+      "fullTitle": "Receiver emits an error if the message length exceeds `maxPayload`",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "honors the 'nodebuffer' binary type",
+      "fullTitle": "Receiver honors the 'nodebuffer' binary type",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "honors the 'arraybuffer' binary type",
+      "fullTitle": "Receiver honors the 'arraybuffer' binary type",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "honors the 'fragments' binary type",
+      "fullTitle": "Receiver honors the 'fragments' binary type",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "honors the 'blob' binary type",
+      "fullTitle": "Receiver honors the 'blob' binary type",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "honors the `skipUTF8Validation` option (1/2)",
+      "fullTitle": "Receiver honors the `skipUTF8Validation` option (1/2)",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "honors the `skipUTF8Validation` option (2/2)",
+      "fullTitle": "Receiver honors the `skipUTF8Validation` option (2/2)",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "honors the `allowSynchronousEvents` option",
+      "fullTitle": "Receiver honors the `allowSynchronousEvents` option",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "does not swallow errors thrown from event handlers",
+      "fullTitle": "Receiver does not swallow errors thrown from event handlers",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task09/test/receiver.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+ "verdict": "\u4fdd\u7559\u540c profile \u4f18\u5148",
+ "c_vs_b_net_pct_median": 1.482,
+ "c_vs_a_net_pct_median": 48.876,
+ "a_minus_b_s_median": 61.776,
+ "b_minus_c_s_median": 1.014,
+ "real_arrival_stream": "blocked: no production queue/job/rollout log available",
+ "scope": {
+  "capacity": 1,
+  "profiles": 3,
+  "requests": 24,
+  "build_ms": 0,
+  "stream": "constructed seed=20261125"
+ }
+}

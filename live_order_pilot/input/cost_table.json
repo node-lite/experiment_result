@@ -1,0 +1,52 @@
+{
+ "schema_version": 1,
+ "source": "experiment_result/phase4/all_pair_predictions.csv",
+ "note": "existing cost-aware prior (oracle replay); same-profile transition = 0",
+ "pairs": {
+  "swesmith/axios__axios.ef36347f|swesmith/caolan__async.23dbf76a": {
+   "predicted_ms": 32064.978165,
+   "measured_ms": 13253.50288,
+   "shared_object_count": 2
+  },
+  "swesmith/axios__axios.ef36347f|swesmith/websockets__ws.726c3732": {
+   "predicted_ms": 37224.405376,
+   "measured_ms": 33213.760235,
+   "shared_object_count": 1
+  },
+  "swesmith/caolan__async.23dbf76a|swesmith/axios__axios.ef36347f": {
+   "predicted_ms": 225598.688601,
+   "measured_ms": 192456.746308,
+   "shared_object_count": 2
+  },
+  "swesmith/caolan__async.23dbf76a|swesmith/websockets__ws.726c3732": {
+   "predicted_ms": 37218.61291,
+   "measured_ms": 33213.760235,
+   "shared_object_count": 1
+  },
+  "swesmith/websockets__ws.726c3732|swesmith/axios__axios.ef36347f": {
+   "predicted_ms": 238092.628357,
+   "measured_ms": 218965.675579,
+   "shared_object_count": 1
+  },
+  "swesmith/websockets__ws.726c3732|swesmith/caolan__async.23dbf76a": {
+   "predicted_ms": 44553.125455,
+   "measured_ms": 39762.43215,
+   "shared_object_count": 1
+  },
+  "swesmith/caolan__async.23dbf76a|swesmith/caolan__async.23dbf76a": {
+   "predicted_ms": 0.0,
+   "measured_ms": 0.0,
+   "shared_object_count": 999
+  },
+  "swesmith/axios__axios.ef36347f|swesmith/axios__axios.ef36347f": {
+   "predicted_ms": 0.0,
+   "measured_ms": 0.0,
+   "shared_object_count": 999
+  },
+  "swesmith/websockets__ws.726c3732|swesmith/websockets__ws.726c3732": {
+   "predicted_ms": 0.0,
+   "measured_ms": 0.0,
+   "shared_object_count": 999
+  }
+ }
+}

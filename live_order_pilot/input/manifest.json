@@ -1,0 +1,59 @@
+{
+ "datasets": [
+  {
+   "name": "SWE-bench/SWE-smith-js",
+   "url": "https://huggingface.co/datasets/SWE-bench/SWE-smith-js",
+   "file_sha256": "97249a92e60033ed35b1777c337247185850ec64fe67f9e61de053d5c79031ce",
+   "rows": 6073
+  },
+  {
+   "name": "SWE-bench/SWE-smith-ts",
+   "url": "https://huggingface.co/datasets/SWE-bench/SWE-smith-ts",
+   "file_sha256": "ede0313893a1e0f19ac249114bbcb5c2d29a190b605cf5cea8463909af4fa6c3",
+   "rows": 5032
+  }
+ ],
+ "profile_filter": "profile_id in CTDP/swe_smith_64_project_ids.txt; dataset repo == swesmith/<slug>; instance_id prefix <slug>.",
+ "matched_instances": 11105,
+ "selected_tasks": 24,
+ "selected_profiles": [
+  "swesmith/axios__axios.ef36347f",
+  "swesmith/caolan__async.23dbf76a",
+  "swesmith/websockets__ws.726c3732"
+ ],
+ "task_selection": {
+  "precheck_candidates": 179,
+  "two_pass_stability_runs": 104,
+  "stable": 65,
+  "excluded_test_files": [
+   "test/unit/adapters/http.js",
+   "test/unit/adapters/fetch.js"
+  ],
+  "max_reference_failures": 20,
+  "selection": "round-robin across test-file groups, shortest stable reference duration first"
+ },
+ "arrival_stream": {
+  "generator": "constructed stream: seeded shuffle (seed=20261125, max same-profile run=3) over fixed profile frequencies; no production queue log was available",
+  "seed": 20261125,
+  "profile_counts": {
+   "axios__axios.ef36347f": 8,
+   "caolan__async.23dbf76a": 8,
+   "websockets__ws.726c3732": 8
+  },
+  "switches": 17,
+  "adjacent_same_profile": 6,
+  "real_queue_log_found": false
+ },
+ "cost_table": {
+  "source": "experiment_result/phase4/all_pair_predictions.csv",
+  "policy_C": "min predicted_ms in 8-request window, tie by arrival"
+ },
+ "executor": {
+  "node": "v18.20.8",
+  "install": "npm install --offline --no-audit --no-fund",
+  "dependency_view_capacity": 1,
+  "build": "original SWE-smith harness does not build these profiles; build_ms recorded as 0",
+  "test": "mocha JSON reporter on the affected test files",
+  "workspace": "git archive + git init + git apply"
+ }
+}

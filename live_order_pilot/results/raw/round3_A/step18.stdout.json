@@ -1,0 +1,235 @@
+{
+  "stats": {
+    "suites": 1,
+    "tests": 15,
+    "passes": 14,
+    "pending": 0,
+    "failures": 1,
+    "start": "2026-11-25T11:06:25.154Z",
+    "end": "2026-11-25T11:06:27.088Z",
+    "duration": 1934
+  },
+  "tests": [
+    {
+      "title": "retry when attempt succeeds",
+      "fullTitle": "retry retry when attempt succeeds",
+      "duration": 5,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "retry when all attempts fail",
+      "fullTitle": "retry retry when all attempts fail",
+      "duration": 3,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "retry fails with invalid arguments",
+      "fullTitle": "retry retry fails with invalid arguments",
+      "duration": 2,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "retry with interval when all attempts fail",
+      "fullTitle": "retry retry with interval when all attempts fail",
+      "duration": 101,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "retry with custom interval when all attempts fail",
+      "fullTitle": "retry retry with custom interval when all attempts fail",
+      "duration": 302,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "should not require a callback",
+      "fullTitle": "retry should not require a callback",
+      "duration": 0,
+      "currentRetry": 0,
+      "err": {
+        "stack": "TypeError: callback is not a function\n    at /mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task18/lib/retry.js:126:17\n    at /mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task18/test/retry.js:110:13\n    at retryAttempt (lib/retry.js:119:9)\n    at Object.retry (lib/retry.js:131:5)\n    at Context.<anonymous> (test/retry.js:108:15)\n    at processImmediate (node:internal/timers:476:21)",
+        "message": "callback is not a function"
+      }
+    },
+    {
+      "title": "should not require a callback and use the default times",
+      "fullTitle": "retry should not require a callback and use the default times",
+      "duration": 100,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "should be cancelable",
+      "fullTitle": "retry should be cancelable",
+      "duration": 10,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "retry does not precompute the intervals (#1226)",
+      "fullTitle": "retry retry does not precompute the intervals (#1226)",
+      "duration": 302,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "retry passes all resolve arguments to callback",
+      "fullTitle": "retry retry passes all resolve arguments to callback",
+      "duration": 1,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "retry calls fn immediately and will call callback if successful",
+      "fullTitle": "retry retry calls fn immediately and will call callback if successful",
+      "duration": 1,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "retry when all attempts fail and error continue test returns true",
+      "fullTitle": "retry retry when all attempts fail and error continue test returns true",
+      "duration": 2,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "retry when some attempts fail and error test returns false at some invokation",
+      "fullTitle": "retry retry when some attempts fail and error test returns false at some invokation",
+      "duration": 2,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "retry with interval when some attempts fail and error test returns false at some invokation",
+      "fullTitle": "retry retry with interval when some attempts fail and error test returns false at some invokation",
+      "duration": 101,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "retry when first attempt succeeds and error test should not be called",
+      "fullTitle": "retry retry when first attempt succeeds and error test should not be called",
+      "duration": 0,
+      "currentRetry": 0,
+      "err": {}
+    }
+  ],
+  "pending": [],
+  "failures": [
+    {
+      "title": "should not require a callback",
+      "fullTitle": "retry should not require a callback",
+      "duration": 0,
+      "currentRetry": 0,
+      "err": {
+        "stack": "TypeError: callback is not a function\n    at /mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task18/lib/retry.js:126:17\n    at /mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task18/test/retry.js:110:13\n    at retryAttempt (lib/retry.js:119:9)\n    at Object.retry (lib/retry.js:131:5)\n    at Context.<anonymous> (test/retry.js:108:15)\n    at processImmediate (node:internal/timers:476:21)",
+        "message": "callback is not a function"
+      }
+    }
+  ],
+  "passes": [
+    {
+      "title": "retry when attempt succeeds",
+      "fullTitle": "retry retry when attempt succeeds",
+      "duration": 5,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "retry when all attempts fail",
+      "fullTitle": "retry retry when all attempts fail",
+      "duration": 3,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "retry fails with invalid arguments",
+      "fullTitle": "retry retry fails with invalid arguments",
+      "duration": 2,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "retry with interval when all attempts fail",
+      "fullTitle": "retry retry with interval when all attempts fail",
+      "duration": 101,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "retry with custom interval when all attempts fail",
+      "fullTitle": "retry retry with custom interval when all attempts fail",
+      "duration": 302,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "should not require a callback and use the default times",
+      "fullTitle": "retry should not require a callback and use the default times",
+      "duration": 100,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "should be cancelable",
+      "fullTitle": "retry should be cancelable",
+      "duration": 10,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "retry does not precompute the intervals (#1226)",
+      "fullTitle": "retry retry does not precompute the intervals (#1226)",
+      "duration": 302,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "retry passes all resolve arguments to callback",
+      "fullTitle": "retry retry passes all resolve arguments to callback",
+      "duration": 1,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "retry calls fn immediately and will call callback if successful",
+      "fullTitle": "retry retry calls fn immediately and will call callback if successful",
+      "duration": 1,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "retry when all attempts fail and error continue test returns true",
+      "fullTitle": "retry retry when all attempts fail and error continue test returns true",
+      "duration": 2,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "retry when some attempts fail and error test returns false at some invokation",
+      "fullTitle": "retry retry when some attempts fail and error test returns false at some invokation",
+      "duration": 2,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "retry with interval when some attempts fail and error test returns false at some invokation",
+      "fullTitle": "retry retry with interval when some attempts fail and error test returns false at some invokation",
+      "duration": 101,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "retry when first attempt succeeds and error test should not be called",
+      "fullTitle": "retry retry when first attempt succeeds and error test should not be called",
+      "duration": 0,
+      "currentRetry": 0,
+      "err": {}
+    }
+  ]
+}

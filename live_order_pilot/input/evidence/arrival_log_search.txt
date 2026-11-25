@@ -1,0 +1,56 @@
+# Search for a production arrival/queue log
+# date: 2026-11-25T18:54:42+08:00
+
+## /mnt/Data/xingkun (maxdepth 6)
+/mnt/Data/xingkun/.micromamba/envs/carnator/lib/python3.10/queue.py
+/mnt/Data/xingkun/node-lite/NodeLite-Schduler/generate-seed-queue
+/mnt/Data/xingkun/node-lite/NodeLite-Schduler/out/scheduler/seed_priority_queue.json
+/mnt/Data/xingkun/node-lite/NodeLite-Schduler/nodelite_bench/seed_queue.py
+/mnt/Data/xingkun/node-lite/pilot/input_arrival_stream.json
+/mnt/Data/xingkun/node-lite/pilot/repos/axios/node_modules/run-queue
+/mnt/Data/xingkun/node-lite/pilot/repos/axios/node_modules/lru-queue
+/mnt/Data/xingkun/node-lite/pilot/repos/axios/node_modules/yocto-queue
+/mnt/Data/xingkun/node-lite/pilot/repos/axios/node_modules/queue-microtask
+/mnt/Data/xingkun/node-lite/pilot/repos/dayjs/node_modules/double-ended-queue
+/mnt/Data/xingkun/node-lite/pilot/repos/dayjs/node_modules/run-queue
+/mnt/Data/xingkun/node-lite/pilot/repos/async/test/priorityQueue.js
+/mnt/Data/xingkun/node-lite/pilot/repos/async/test/cargoQueue.js
+/mnt/Data/xingkun/node-lite/pilot/repos/async/test/queue.js
+/mnt/Data/xingkun/node-lite/pilot/repos/async/lib/priorityQueue.js
+/mnt/Data/xingkun/node-lite/pilot/repos/async/lib/cargoQueue.js
+/mnt/Data/xingkun/node-lite/pilot/repos/async/lib/queue.js
+/mnt/Data/xingkun/node-lite/pilot/repos/async/node_modules/yocto-queue
+/mnt/Data/xingkun/node-lite/pilot/repos/async/node_modules/queue-microtask
+/mnt/Data/xingkun/node-lite/pilot/repos/ws/node_modules/yocto-queue
+/mnt/Data/xingkun/node-lite/pilot/evidence/arrival_log_search.txt
+/mnt/Data/xingkun/node-lite/experiment_result/phase2/seed_priority_queue.json
+
+## workspace grep for arrival_index / submitted_at
+./input_arrival_stream.json
+./build_input.py
+./run_batch.py
+./evidence/arrival_log_search.txt
+./results/warmup.json
+./lib/policies.py
+
+## home
+total 40784
+drwxr-x--- 26 xingkun xingkun     4096 Nov 25 18:25 .
+drwxr-xr-x 30 root    root        4096 Oct 29 23:47 ..
+drwxrwxr-x  3 xingkun xingkun     4096 Aug 10 13:08 .agent-browser
+-rw-rw-r--  1 xingkun xingkun 41564764 Nov 25 18:54 .babel.json
+-rw-------  1 xingkun xingkun    22580 Nov  3 17:48 .bash_history
+-rw-r--r--  1 xingkun xingkun      220 Apr 13  2026 .bash_logout
+-rw-r--r--  1 xingkun xingkun     3844 Sep 18 21:28 .bashrc
+drwxr-xr-x  3 xingkun xingkun     4096 Aug 27 16:30 .bun
+drwx------ 20 xingkun xingkun     4096 Sep 18 15:23 .cache
+drwxrwxr-x  4 xingkun xingkun     4096 Aug 27 10:40 .claude
+-rw-------  1 xingkun xingkun      389 Aug 27 10:40 .claude.json
+drwxrwxr-x 10 xingkun xingkun     4096 Nov  3 17:48 .codex
+drwxrwxr-x  2 xingkun xingkun     4096 Aug  2 17:02 .conda
+drwxr-xr-x  7 xingkun xingkun     4096 Aug 28 15:16 .config
+drwx------  4 xingkun xingkun     4096 Jul 30 15:49 .copilot
+drwxrwxr-x  3 xingkun xingkun     4096 Aug 10 13:08 .cua-driver
+drwxrwxr-x  3 xingkun xingkun     4096 Jun 17 12:51 .dotnet
+drwx------  6 xingkun xingkun     4096 Nov 25 18:15 .dsh
+drwxr-xr-x  3 xingkun xingkun     4096 Aug 27 00:41 .duckdb

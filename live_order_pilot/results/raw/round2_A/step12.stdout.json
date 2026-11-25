@@ -1,0 +1,130 @@
+{
+  "stats": {
+    "suites": 1,
+    "tests": 4,
+    "passes": 0,
+    "pending": 0,
+    "failures": 4,
+    "start": "2026-11-25T11:02:19.738Z",
+    "end": "2026-11-25T11:02:20.879Z",
+    "duration": 1141
+  },
+  "tests": [
+    {
+      "title": "timeout with series",
+      "fullTitle": "timeout timeout with series",
+      "currentRetry": 0,
+      "err": {
+        "message": "expected 'NaN\" timed out.' to equal 'Callback function \"anonymous\" timed out.'",
+        "showDiff": true,
+        "actual": "NaN\" timed out.",
+        "expected": "Callback function \"anonymous\" timed out.",
+        "operator": "strictEqual",
+        "stack": "AssertionError: expected 'NaN\" timed out.' to equal 'Callback function \"anonymous\" timed out.'\n    at /mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task12/test/timeout.js:20:36\n    at /mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task12/lib/internal/parallel.js:16:15\n    at wrapper (lib/internal/once.js:6:16)\n    at iterateeCallback (lib/internal/eachOfLimit.js:34:17)\n    at /mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task12/lib/internal/onlyOnce.js:6:16\n    at /mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task12/lib/internal/parallel.js:14:13\n    at Timeout.timeoutCallback [as _onTimeout] (lib/timeout.js:60:13)\n    at listOnTimeout (node:internal/timers:569:17)\n    at processTimers (node:internal/timers:512:7)",
+        "uncaught": true
+      }
+    },
+    {
+      "title": "timeout with series and info",
+      "fullTitle": "timeout timeout with series and info",
+      "currentRetry": 0,
+      "err": {
+        "message": "expected 'NaN\" timed out.' to equal 'Callback function \"anonymous\" timed out.'",
+        "showDiff": true,
+        "actual": "NaN\" timed out.",
+        "expected": "Callback function \"anonymous\" timed out.",
+        "operator": "strictEqual",
+        "stack": "AssertionError: expected 'NaN\" timed out.' to equal 'Callback function \"anonymous\" timed out.'\n    at /mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task12/test/timeout.js:43:36\n    at /mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task12/lib/internal/parallel.js:16:15\n    at wrapper (lib/internal/once.js:6:16)\n    at iterateeCallback (lib/internal/eachOfLimit.js:34:17)\n    at /mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task12/lib/internal/onlyOnce.js:6:16\n    at /mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task12/lib/internal/parallel.js:14:13\n    at Timeout.timeoutCallback [as _onTimeout] (lib/timeout.js:60:13)\n    at listOnTimeout (node:internal/timers:569:17)\n    at processTimers (node:internal/timers:512:7)",
+        "uncaught": true
+      }
+    },
+    {
+      "title": "timeout with parallel",
+      "fullTitle": "timeout timeout with parallel",
+      "currentRetry": 0,
+      "err": {
+        "message": "expected 'NaN\" timed out.' to equal 'Callback function \"anonymous\" timed out.'",
+        "showDiff": true,
+        "actual": "NaN\" timed out.",
+        "expected": "Callback function \"anonymous\" timed out.",
+        "operator": "strictEqual",
+        "stack": "AssertionError: expected 'NaN\" timed out.' to equal 'Callback function \"anonymous\" timed out.'\n    at /mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task12/test/timeout.js:65:36\n    at /mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task12/lib/internal/parallel.js:16:15\n    at wrapper (lib/internal/once.js:6:16)\n    at iteratorCallback (lib/eachOf.js:26:13)\n    at /mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task12/lib/internal/onlyOnce.js:6:16\n    at /mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task12/lib/internal/parallel.js:14:13\n    at Timeout.timeoutCallback [as _onTimeout] (lib/timeout.js:60:13)\n    at listOnTimeout (node:internal/timers:569:17)\n    at processTimers (node:internal/timers:512:7)",
+        "uncaught": true
+      }
+    },
+    {
+      "title": "timeout with multiple calls (#1418)",
+      "fullTitle": "timeout timeout with multiple calls (#1418)",
+      "currentRetry": 0,
+      "err": {
+        "message": "expected 'NaN\" timed out.' to equal 'Callback function \"anonymous\" timed out.'",
+        "showDiff": true,
+        "actual": "NaN\" timed out.",
+        "expected": "Callback function \"anonymous\" timed out.",
+        "operator": "strictEqual",
+        "stack": "AssertionError: expected 'NaN\" timed out.' to equal 'Callback function \"anonymous\" timed out.'\n    at /mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task12/test/timeout.js:89:44\n    at Timeout.timeoutCallback [as _onTimeout] (lib/timeout.js:60:13)\n    at listOnTimeout (node:internal/timers:569:17)\n    at processTimers (node:internal/timers:512:7)",
+        "uncaught": true
+      }
+    }
+  ],
+  "pending": [],
+  "failures": [
+    {
+      "title": "timeout with series",
+      "fullTitle": "timeout timeout with series",
+      "currentRetry": 0,
+      "err": {
+        "message": "expected 'NaN\" timed out.' to equal 'Callback function \"anonymous\" timed out.'",
+        "showDiff": true,
+        "actual": "NaN\" timed out.",
+        "expected": "Callback function \"anonymous\" timed out.",
+        "operator": "strictEqual",
+        "stack": "AssertionError: expected 'NaN\" timed out.' to equal 'Callback function \"anonymous\" timed out.'\n    at /mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task12/test/timeout.js:20:36\n    at /mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task12/lib/internal/parallel.js:16:15\n    at wrapper (lib/internal/once.js:6:16)\n    at iterateeCallback (lib/internal/eachOfLimit.js:34:17)\n    at /mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task12/lib/internal/onlyOnce.js:6:16\n    at /mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task12/lib/internal/parallel.js:14:13\n    at Timeout.timeoutCallback [as _onTimeout] (lib/timeout.js:60:13)\n    at listOnTimeout (node:internal/timers:569:17)\n    at processTimers (node:internal/timers:512:7)",
+        "uncaught": true
+      }
+    },
+    {
+      "title": "timeout with series and info",
+      "fullTitle": "timeout timeout with series and info",
+      "currentRetry": 0,
+      "err": {
+        "message": "expected 'NaN\" timed out.' to equal 'Callback function \"anonymous\" timed out.'",
+        "showDiff": true,
+        "actual": "NaN\" timed out.",
+        "expected": "Callback function \"anonymous\" timed out.",
+        "operator": "strictEqual",
+        "stack": "AssertionError: expected 'NaN\" timed out.' to equal 'Callback function \"anonymous\" timed out.'\n    at /mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task12/test/timeout.js:43:36\n    at /mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task12/lib/internal/parallel.js:16:15\n    at wrapper (lib/internal/once.js:6:16)\n    at iterateeCallback (lib/internal/eachOfLimit.js:34:17)\n    at /mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task12/lib/internal/onlyOnce.js:6:16\n    at /mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task12/lib/internal/parallel.js:14:13\n    at Timeout.timeoutCallback [as _onTimeout] (lib/timeout.js:60:13)\n    at listOnTimeout (node:internal/timers:569:17)\n    at processTimers (node:internal/timers:512:7)",
+        "uncaught": true
+      }
+    },
+    {
+      "title": "timeout with parallel",
+      "fullTitle": "timeout timeout with parallel",
+      "currentRetry": 0,
+      "err": {
+        "message": "expected 'NaN\" timed out.' to equal 'Callback function \"anonymous\" timed out.'",
+        "showDiff": true,
+        "actual": "NaN\" timed out.",
+        "expected": "Callback function \"anonymous\" timed out.",
+        "operator": "strictEqual",
+        "stack": "AssertionError: expected 'NaN\" timed out.' to equal 'Callback function \"anonymous\" timed out.'\n    at /mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task12/test/timeout.js:65:36\n    at /mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task12/lib/internal/parallel.js:16:15\n    at wrapper (lib/internal/once.js:6:16)\n    at iteratorCallback (lib/eachOf.js:26:13)\n    at /mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task12/lib/internal/onlyOnce.js:6:16\n    at /mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task12/lib/internal/parallel.js:14:13\n    at Timeout.timeoutCallback [as _onTimeout] (lib/timeout.js:60:13)\n    at listOnTimeout (node:internal/timers:569:17)\n    at processTimers (node:internal/timers:512:7)",
+        "uncaught": true
+      }
+    },
+    {
+      "title": "timeout with multiple calls (#1418)",
+      "fullTitle": "timeout timeout with multiple calls (#1418)",
+      "currentRetry": 0,
+      "err": {
+        "message": "expected 'NaN\" timed out.' to equal 'Callback function \"anonymous\" timed out.'",
+        "showDiff": true,
+        "actual": "NaN\" timed out.",
+        "expected": "Callback function \"anonymous\" timed out.",
+        "operator": "strictEqual",
+        "stack": "AssertionError: expected 'NaN\" timed out.' to equal 'Callback function \"anonymous\" timed out.'\n    at /mnt/Data/xingkun/node-lite/pilot/work/round2/ws/task12/test/timeout.js:89:44\n    at Timeout.timeoutCallback [as _onTimeout] (lib/timeout.js:60:13)\n    at listOnTimeout (node:internal/timers:569:17)\n    at processTimers (node:internal/timers:512:7)",
+        "uncaught": true
+      }
+    }
+  ],
+  "passes": []
+}

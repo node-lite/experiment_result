@@ -1,0 +1,52 @@
+{
+  "stats": {
+    "suites": 2,
+    "tests": 1,
+    "passes": 0,
+    "pending": 0,
+    "failures": 1,
+    "start": "2026-11-25T10:58:27.827Z",
+    "end": "2026-11-25T10:58:27.835Z",
+    "duration": 8
+  },
+  "tests": [
+    {
+      "title": "never returns uninitialized data",
+      "fullTitle": "bufferUtil concat never returns uninitialized data",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task17/test/buffer-util.test.js",
+      "duration": 6,
+      "currentRetry": 0,
+      "err": {
+        "stack": "AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:\n\n  assert.ok(buf.equals(Buffer.from([1, 2, 3, 4])))\n\n    at Context.<anonymous> (test/buffer-util.test.js:12:14)\n    at process.processImmediate (node:internal/timers:476:21)",
+        "message": "The expression evaluated to a falsy value:\n\n  assert.ok(buf.equals(Buffer.from([1, 2, 3, 4])))\n",
+        "generatedMessage": true,
+        "name": "AssertionError",
+        "code": "ERR_ASSERTION",
+        "actual": "false",
+        "expected": "true",
+        "operator": "=="
+      }
+    }
+  ],
+  "pending": [],
+  "failures": [
+    {
+      "title": "never returns uninitialized data",
+      "fullTitle": "bufferUtil concat never returns uninitialized data",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task17/test/buffer-util.test.js",
+      "duration": 6,
+      "currentRetry": 0,
+      "err": {
+        "stack": "AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:\n\n  assert.ok(buf.equals(Buffer.from([1, 2, 3, 4])))\n\n    at Context.<anonymous> (test/buffer-util.test.js:12:14)\n    at process.processImmediate (node:internal/timers:476:21)",
+        "message": "The expression evaluated to a falsy value:\n\n  assert.ok(buf.equals(Buffer.from([1, 2, 3, 4])))\n",
+        "generatedMessage": true,
+        "name": "AssertionError",
+        "code": "ERR_ASSERTION",
+        "actual": "false",
+        "expected": "true",
+        "operator": "=="
+      }
+    }
+  ],
+  "passes": []
+}

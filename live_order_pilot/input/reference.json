@@ -1,0 +1,90 @@
+{
+ "schema_version": 1,
+ "note": "reference failure sets from two stable pre-runs",
+ "reference": {
+  "axios__axios.ef36347f.func_pm_op_break_chains__s1nfrrub": [
+   "helpers::parseProtocol should parse protocol part if it exists"
+  ],
+  "axios__axios.ef36347f.func_pm_op_flip__xpvglp2e": [
+   "AxiosHeaders normalize() should support auto-formatting"
+  ],
+  "axios__axios.ef36347f.func_pm_op_break_chains__g1rzh9nb": [
+   "helpers::fromDataURI should return buffer from data uri"
+  ],
+  "axios__axios.ef36347f.func_pm_op_swap__xzbkijf8": [
+   "helpers::parseProtocol should parse protocol part if it exists"
+  ],
+  "axios__axios.ef36347f.func_pm_remove_cond__avdjmvnt": [
+   "AxiosHeaders clear should clear all headers",
+   "AxiosHeaders clear should clear matching headers if a matcher was specified"
+  ],
+  "axios__axios.ef36347f.func_pm_arg_swap__zt1p11oj": [
+   "AxiosHeaders clear should clear matching headers if a matcher was specified"
+  ],
+  "axios__axios.ef36347f.func_pm_remove_assign__n8do03ay": [
+   "AxiosHeaders normalize() should support external defined values"
+  ],
+  "axios__axios.ef36347f.func_pm_remove_cond__22vchkfm": [
+   "AxiosHeaders normalize() should support auto-formatting"
+  ],
+  "caolan__async.23dbf76a.func_pm_op_flip__522gwmih": [
+   "timeout timeout with multiple calls (#1418)",
+   "timeout timeout with parallel",
+   "timeout timeout with series",
+   "timeout timeout with series and info"
+  ],
+  "caolan__async.23dbf76a.func_pm_remove_assign__29393ggz": [
+   "ensureAsync defer sync functions",
+   "ensureAsync double wrapping",
+   "forever function is synchronous does not cause a stack overflow @nodeonly"
+  ],
+  "caolan__async.23dbf76a.func_pm_remove_assign__l9rab472": [
+   "retry should not require a callback"
+  ],
+  "caolan__async.23dbf76a.func_pm_remove_assign__sfptf4b8": [
+   "eachOf forEachOf no call stack size exceed error",
+   "eachOf forEachOfLimit no call stack size exceed error",
+   "eachOf forEachOfSeries no call stack size exceed error"
+  ],
+  "caolan__async.23dbf76a.func_pm_ctrl_invert_if__6at94rww": [
+   "autoInject should properly strip comments in argument definitions"
+  ],
+  "caolan__async.23dbf76a.func_pm_remove_ternary__gg7qa3oc": [
+   "autoInject should handle array tasks with just a function"
+  ],
+  "caolan__async.23dbf76a.func_pm_op_change__iziccawy": [
+   "auto auto prevent dead-locks due to inexistant dependencies"
+  ],
+  "caolan__async.23dbf76a.func_pm_remove_cond__vaisw35c": [
+   "timeout timeout with series and info"
+  ],
+  "websockets__ws.726c3732.func_pm_remove_cond__omh0cl5i": [
+   "subprotocol parse throws an error if a subprotocol is duplicated",
+   "subprotocol parse throws an error if a subprotocol is empty"
+  ],
+  "websockets__ws.726c3732.func_pm_op_flip__ibar295b": [
+   "Sender #send compresses data if compress option is enabled"
+  ],
+  "websockets__ws.726c3732.func_pm_remove_cond__juu420kd": [
+   "bufferUtil concat never returns uninitialized data"
+  ],
+  "websockets__ws.726c3732.func_pm_op_change__9logqlqb": [
+   "extension isValidUTF8 returns true for a well-formed UTF-8 byte sequence"
+  ],
+  "websockets__ws.726c3732.func_pm_op_flip__x2rjg1pr": [
+   "PerMessageDeflate #compress and #decompress uses contex takeover if allowed"
+  ],
+  "websockets__ws.726c3732.func_pm_op_change_const__4vv4jbja": [
+   "Receiver emits an error if the sum of fragment lengths exceeds `maxPayload`"
+  ],
+  "websockets__ws.726c3732.func_pm_ctrl_invert_if__xhqq5lee": [
+   "PerMessageDeflate #compress and #decompress honors the `zlib{Deflate,Inflate}Options` option",
+   "PerMessageDeflate #compress and #decompress recreates the inflate stream if it ends",
+   "PerMessageDeflate #compress and #decompress uses contex takeover if allowed",
+   "Receiver emits an error if the sum of fragment lengths exceeds `maxPayload`"
+  ],
+  "websockets__ws.726c3732.func_pm_remove_cond__3vs9n05r": [
+   "WebSocketServer #address returns `null` if called after close"
+  ]
+ }
+}

@@ -1,0 +1,40 @@
+{
+  "stats": {
+    "suites": 1,
+    "tests": 1,
+    "passes": 0,
+    "pending": 0,
+    "failures": 1,
+    "start": "2026-11-25T11:03:28.377Z",
+    "end": "2026-11-25T11:03:28.378Z",
+    "duration": 1
+  },
+  "tests": [
+    {
+      "title": "should return buffer from data uri",
+      "fullTitle": "helpers::fromDataURI should return buffer from data uri",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task00/test/unit/helpers/fromDataURI.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "err": {
+        "stack": "TypeError: Cannot read properties of undefined (reading 'Blob')\n    at fromDataURI (file:///mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task00/lib/helpers/fromDataURI.js:20:25)\n    at Context.<anonymous> (file:///mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task00/test/unit/helpers/fromDataURI.js:10:28)\n    at process.processImmediate (node:internal/timers:476:21)",
+        "message": "Cannot read properties of undefined (reading 'Blob')"
+      }
+    }
+  ],
+  "pending": [],
+  "failures": [
+    {
+      "title": "should return buffer from data uri",
+      "fullTitle": "helpers::fromDataURI should return buffer from data uri",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task00/test/unit/helpers/fromDataURI.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "err": {
+        "stack": "TypeError: Cannot read properties of undefined (reading 'Blob')\n    at fromDataURI (file:///mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task00/lib/helpers/fromDataURI.js:20:25)\n    at Context.<anonymous> (file:///mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task00/test/unit/helpers/fromDataURI.js:10:28)\n    at process.processImmediate (node:internal/timers:476:21)",
+        "message": "Cannot read properties of undefined (reading 'Blob')"
+      }
+    }
+  ],
+  "passes": []
+}

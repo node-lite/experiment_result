@@ -1,0 +1,383 @@
+{
+  "stats": {
+    "suites": 1,
+    "tests": 25,
+    "passes": 24,
+    "pending": 0,
+    "failures": 1,
+    "start": "2026-11-25T10:57:00.842Z",
+    "end": "2026-11-25T10:57:02.072Z",
+    "duration": 1230
+  },
+  "tests": [
+    {
+      "title": "basics",
+      "fullTitle": "auto basics",
+      "duration": 77,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "auto concurrency",
+      "fullTitle": "auto auto concurrency",
+      "duration": 6,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "auto petrify",
+      "fullTitle": "auto auto petrify",
+      "duration": 301,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "auto results",
+      "fullTitle": "auto auto results",
+      "duration": 77,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "auto empty object",
+      "fullTitle": "auto auto empty object",
+      "duration": 0,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "auto error",
+      "fullTitle": "auto auto error",
+      "duration": 101,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "auto canceled",
+      "fullTitle": "auto auto canceled",
+      "duration": 11,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "does not start other tasks when it has been canceled",
+      "fullTitle": "auto does not start other tasks when it has been canceled",
+      "duration": 26,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "auto no callback",
+      "fullTitle": "auto auto no callback",
+      "duration": 0,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "auto concurrency no callback",
+      "fullTitle": "auto auto concurrency no callback",
+      "duration": 1,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "auto error should pass partial results",
+      "fullTitle": "auto auto error should pass partial results",
+      "duration": 0,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "auto removeListener has side effect on loop iteratee",
+      "fullTitle": "auto auto removeListener has side effect on loop iteratee",
+      "duration": 1,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "auto calls callback multiple times",
+      "fullTitle": "auto auto calls callback multiple times",
+      "duration": 10,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "auto calls callback multiple times with parallel functions",
+      "fullTitle": "auto auto calls callback multiple times with parallel functions",
+      "duration": 2,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "auto modifying results causes final callback to run early",
+      "fullTitle": "auto auto modifying results causes final callback to run early",
+      "duration": 101,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "auto prevent dead-locks due to inexistant dependencies",
+      "fullTitle": "auto auto prevent dead-locks due to inexistant dependencies",
+      "duration": 2,
+      "currentRetry": 0,
+      "err": {
+        "message": "expected [Function] to throw error matching /dependency `noexist`/ but got 'NaNnoexist'",
+        "showDiff": true,
+        "actual": "NaNnoexist",
+        "expected": {},
+        "operator": "strictEqual",
+        "stack": "AssertionError: expected [Function] to throw error matching /dependency `noexist`/ but got 'NaNnoexist'\n    at Context.<anonymous> (test/auto.js:339:9)\n    at processImmediate (node:internal/timers:476:21)"
+      }
+    },
+    {
+      "title": "auto prevent dead-locks due to cyclic dependencies",
+      "fullTitle": "auto auto prevent dead-locks due to cyclic dependencies",
+      "duration": 0,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "extended cycle detection",
+      "fullTitle": "auto extended cycle detection",
+      "duration": 1,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "auto stops running tasks on error",
+      "fullTitle": "auto auto stops running tasks on error",
+      "duration": 0,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "ignores results after an error",
+      "fullTitle": "auto ignores results after an error",
+      "duration": 51,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "does not allow calling callbacks twice",
+      "fullTitle": "auto does not allow calling callbacks twice",
+      "duration": 1,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "should handle array tasks with just a function",
+      "fullTitle": "auto should handle array tasks with just a function",
+      "duration": 0,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "should avoid unncecessary deferrals",
+      "fullTitle": "auto should avoid unncecessary deferrals",
+      "duration": 0,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "should report errors when a task name is an array method",
+      "fullTitle": "auto should report errors when a task name is an array method",
+      "duration": 31,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "should report errors when a task name is an obj prototype method",
+      "fullTitle": "auto should report errors when a task name is an obj prototype method",
+      "duration": 30,
+      "currentRetry": 0,
+      "err": {}
+    }
+  ],
+  "pending": [],
+  "failures": [
+    {
+      "title": "auto prevent dead-locks due to inexistant dependencies",
+      "fullTitle": "auto auto prevent dead-locks due to inexistant dependencies",
+      "duration": 2,
+      "currentRetry": 0,
+      "err": {
+        "message": "expected [Function] to throw error matching /dependency `noexist`/ but got 'NaNnoexist'",
+        "showDiff": true,
+        "actual": "NaNnoexist",
+        "expected": {},
+        "operator": "strictEqual",
+        "stack": "AssertionError: expected [Function] to throw error matching /dependency `noexist`/ but got 'NaNnoexist'\n    at Context.<anonymous> (test/auto.js:339:9)\n    at processImmediate (node:internal/timers:476:21)"
+      }
+    }
+  ],
+  "passes": [
+    {
+      "title": "basics",
+      "fullTitle": "auto basics",
+      "duration": 77,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "auto concurrency",
+      "fullTitle": "auto auto concurrency",
+      "duration": 6,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "auto petrify",
+      "fullTitle": "auto auto petrify",
+      "duration": 301,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "auto results",
+      "fullTitle": "auto auto results",
+      "duration": 77,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "auto empty object",
+      "fullTitle": "auto auto empty object",
+      "duration": 0,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "auto error",
+      "fullTitle": "auto auto error",
+      "duration": 101,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "auto canceled",
+      "fullTitle": "auto auto canceled",
+      "duration": 11,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "does not start other tasks when it has been canceled",
+      "fullTitle": "auto does not start other tasks when it has been canceled",
+      "duration": 26,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "auto no callback",
+      "fullTitle": "auto auto no callback",
+      "duration": 0,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "auto concurrency no callback",
+      "fullTitle": "auto auto concurrency no callback",
+      "duration": 1,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "auto error should pass partial results",
+      "fullTitle": "auto auto error should pass partial results",
+      "duration": 0,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "auto removeListener has side effect on loop iteratee",
+      "fullTitle": "auto auto removeListener has side effect on loop iteratee",
+      "duration": 1,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "auto calls callback multiple times",
+      "fullTitle": "auto auto calls callback multiple times",
+      "duration": 10,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "auto calls callback multiple times with parallel functions",
+      "fullTitle": "auto auto calls callback multiple times with parallel functions",
+      "duration": 2,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "auto modifying results causes final callback to run early",
+      "fullTitle": "auto auto modifying results causes final callback to run early",
+      "duration": 101,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "auto prevent dead-locks due to cyclic dependencies",
+      "fullTitle": "auto auto prevent dead-locks due to cyclic dependencies",
+      "duration": 0,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "extended cycle detection",
+      "fullTitle": "auto extended cycle detection",
+      "duration": 1,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "auto stops running tasks on error",
+      "fullTitle": "auto auto stops running tasks on error",
+      "duration": 0,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "ignores results after an error",
+      "fullTitle": "auto ignores results after an error",
+      "duration": 51,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "does not allow calling callbacks twice",
+      "fullTitle": "auto does not allow calling callbacks twice",
+      "duration": 1,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "should handle array tasks with just a function",
+      "fullTitle": "auto should handle array tasks with just a function",
+      "duration": 0,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "should avoid unncecessary deferrals",
+      "fullTitle": "auto should avoid unncecessary deferrals",
+      "duration": 0,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "should report errors when a task name is an array method",
+      "fullTitle": "auto should report errors when a task name is an array method",
+      "duration": 31,
+      "currentRetry": 0,
+      "err": {}
+    },
+    {
+      "title": "should report errors when a task name is an obj prototype method",
+      "fullTitle": "auto should report errors when a task name is an obj prototype method",
+      "duration": 30,
+      "currentRetry": 0,
+      "err": {}
+    }
+  ]
+}

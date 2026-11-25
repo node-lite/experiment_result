@@ -1,0 +1,512 @@
+{
+ "schema_version": 1,
+ "tasks": [
+  {
+   "task_id": "t00-axios",
+   "request_id": "req-01",
+   "instance_id": "axios__axios.ef36347f.func_pm_op_break_chains__s1nfrrub",
+   "profile_id": "swesmith/axios__axios.ef36347f",
+   "slug": "axios__axios.ef36347f",
+   "repo_name": "axios",
+   "commit": "ef36347fb559383b04c755b07f1a8d11897fab7f",
+   "test_files": [
+    "test/unit/helpers/parseProtocol.js"
+   ],
+   "f2p": [
+    "should parse protocol part if it exists"
+   ],
+   "patch": "diff --git a/lib/helpers/parseProtocol.js b/lib/helpers/parseProtocol.js\nindex 586ec96..18dd7ed 100644\n--- a/lib/helpers/parseProtocol.js\n+++ b/lib/helpers/parseProtocol.js\n@@ -2,5 +2,5 @@\n \n export default function parseProtocol(url) {\n   const match = /^([-+\\w]{1,25})(:?\\/\\/|:)/.exec(url);\n-  return match && match[1] || '';\n+  return match[1] || '';\n }\n",
+   "reference_failures": [
+    "helpers::parseProtocol should parse protocol part if it exists"
+   ],
+   "reference_test_ms": 164
+  },
+  {
+   "task_id": "t01-axios",
+   "request_id": "req-02",
+   "instance_id": "axios__axios.ef36347f.func_pm_op_flip__xpvglp2e",
+   "profile_id": "swesmith/axios__axios.ef36347f",
+   "slug": "axios__axios.ef36347f",
+   "repo_name": "axios",
+   "commit": "ef36347fb559383b04c755b07f1a8d11897fab7f",
+   "test_files": [
+    "test/unit/core/AxiosHeaders.js"
+   ],
+   "f2p": [
+    "should support auto-formatting"
+   ],
+   "patch": "diff --git a/lib/core/AxiosHeaders.js b/lib/core/AxiosHeaders.js\nindex 6744581..0e01509 100644\n--- a/lib/core/AxiosHeaders.js\n+++ b/lib/core/AxiosHeaders.js\n@@ -219,7 +219,7 @@ class AxiosHeaders {\n \n       const normalized = format ? formatHeader(header) : String(header).trim();\n \n-      if (normalized !== header) {\n+      if (normalized === header) {\n         delete self[header];\n       }\n \n",
+   "reference_failures": [
+    "AxiosHeaders normalize() should support auto-formatting"
+   ],
+   "reference_test_ms": 181
+  },
+  {
+   "task_id": "t02-axios",
+   "request_id": "req-03",
+   "instance_id": "axios__axios.ef36347f.func_pm_op_break_chains__g1rzh9nb",
+   "profile_id": "swesmith/axios__axios.ef36347f",
+   "slug": "axios__axios.ef36347f",
+   "repo_name": "axios",
+   "commit": "ef36347fb559383b04c755b07f1a8d11897fab7f",
+   "test_files": [
+    "test/unit/helpers/fromDataURI.js"
+   ],
+   "f2p": [
+    "should return buffer from data uri"
+   ],
+   "patch": "diff --git a/lib/helpers/fromDataURI.js b/lib/helpers/fromDataURI.js\nindex eb71d3f..1cc9bab 100644\n--- a/lib/helpers/fromDataURI.js\n+++ b/lib/helpers/fromDataURI.js\n@@ -17,7 +17,7 @@ const DATA_URL_PATTERN = /^(?:([^;]+);)?(?:[^;]+;)?(base64|),([\\s\\S]*)$/;\n  * @returns {Buffer|Blob}\n  */\n export default function fromDataURI(uri, asBlob, options) {\n-  const _Blob = options && options.Blob || platform.classes.Blob;\n+  const _Blob = options.Blob || platform.classes.Blob;\n   const protocol = parseProtocol(uri);\n \n   if (asBlob === undefined && _Blob) {\n",
+   "reference_failures": [
+    "helpers::fromDataURI should return buffer from data uri"
+   ],
+   "reference_test_ms": 186
+  },
+  {
+   "task_id": "t03-axios",
+   "request_id": "req-04",
+   "instance_id": "axios__axios.ef36347f.func_pm_op_swap__xzbkijf8",
+   "profile_id": "swesmith/axios__axios.ef36347f",
+   "slug": "axios__axios.ef36347f",
+   "repo_name": "axios",
+   "commit": "ef36347fb559383b04c755b07f1a8d11897fab7f",
+   "test_files": [
+    "test/unit/helpers/parseProtocol.js"
+   ],
+   "f2p": [
+    "should parse protocol part if it exists"
+   ],
+   "patch": "diff --git a/lib/helpers/parseProtocol.js b/lib/helpers/parseProtocol.js\nindex 586ec96..9989f8a 100644\n--- a/lib/helpers/parseProtocol.js\n+++ b/lib/helpers/parseProtocol.js\n@@ -2,5 +2,5 @@\n \n export default function parseProtocol(url) {\n   const match = /^([-+\\w]{1,25})(:?\\/\\/|:)/.exec(url);\n-  return match && match[1] || '';\n+  return '' || match && match[1];\n }\n",
+   "reference_failures": [
+    "helpers::parseProtocol should parse protocol part if it exists"
+   ],
+   "reference_test_ms": 166
+  },
+  {
+   "task_id": "t04-axios",
+   "request_id": "req-05",
+   "instance_id": "axios__axios.ef36347f.func_pm_remove_cond__avdjmvnt",
+   "profile_id": "swesmith/axios__axios.ef36347f",
+   "slug": "axios__axios.ef36347f",
+   "repo_name": "axios",
+   "commit": "ef36347fb559383b04c755b07f1a8d11897fab7f",
+   "test_files": [
+    "test/unit/core/AxiosHeaders.js"
+   ],
+   "f2p": [
+    "should clear all headers",
+    "should clear matching headers if a matcher was specified"
+   ],
+   "patch": "diff --git a/lib/core/AxiosHeaders.js b/lib/core/AxiosHeaders.js\nindex 6744581..83a2d20 100644\n--- a/lib/core/AxiosHeaders.js\n+++ b/lib/core/AxiosHeaders.js\n@@ -195,10 +195,7 @@ class AxiosHeaders {\n \n     while (i--) {\n       const key = keys[i];\n-      if(!matcher || matchHeaderValue(this, this[key], key, matcher, true)) {\n-        delete this[key];\n-        deleted = true;\n-      }\n+    \n     }\n \n     return deleted;\n",
+   "reference_failures": [
+    "AxiosHeaders clear should clear all headers",
+    "AxiosHeaders clear should clear matching headers if a matcher was specified"
+   ],
+   "reference_test_ms": 185
+  },
+  {
+   "task_id": "t05-axios",
+   "request_id": "req-06",
+   "instance_id": "axios__axios.ef36347f.func_pm_arg_swap__zt1p11oj",
+   "profile_id": "swesmith/axios__axios.ef36347f",
+   "slug": "axios__axios.ef36347f",
+   "repo_name": "axios",
+   "commit": "ef36347fb559383b04c755b07f1a8d11897fab7f",
+   "test_files": [
+    "test/unit/core/AxiosHeaders.js"
+   ],
+   "f2p": [
+    "should clear matching headers if a matcher was specified"
+   ],
+   "patch": "diff --git a/lib/core/AxiosHeaders.js b/lib/core/AxiosHeaders.js\nindex 6744581..ca44c25 100644\n--- a/lib/core/AxiosHeaders.js\n+++ b/lib/core/AxiosHeaders.js\n@@ -195,7 +195,7 @@ class AxiosHeaders {\n \n     while (i--) {\n       const key = keys[i];\n-      if(!matcher || matchHeaderValue(this, this[key], key, matcher, true)) {\n+      if(!matcher || matchHeaderValue(this, this[key], matcher, key, true)) {\n         delete this[key];\n         deleted = true;\n       }\n",
+   "reference_failures": [
+    "AxiosHeaders clear should clear matching headers if a matcher was specified"
+   ],
+   "reference_test_ms": 187
+  },
+  {
+   "task_id": "t06-axios",
+   "request_id": "req-07",
+   "instance_id": "axios__axios.ef36347f.func_pm_remove_assign__n8do03ay",
+   "profile_id": "swesmith/axios__axios.ef36347f",
+   "slug": "axios__axios.ef36347f",
+   "repo_name": "axios",
+   "commit": "ef36347fb559383b04c755b07f1a8d11897fab7f",
+   "test_files": [
+    "test/unit/core/AxiosHeaders.js"
+   ],
+   "f2p": [
+    "should support external defined values"
+   ],
+   "patch": "diff --git a/lib/core/AxiosHeaders.js b/lib/core/AxiosHeaders.js\nindex 6744581..8d322d3 100644\n--- a/lib/core/AxiosHeaders.js\n+++ b/lib/core/AxiosHeaders.js\n@@ -212,8 +212,7 @@ class AxiosHeaders {\n       const key = utils.findKey(headers, header);\n \n       if (key) {\n-        self[key] = normalizeValue(value);\n-        delete self[header];\n+              delete self[header];\n         return;\n       }\n \n",
+   "reference_failures": [
+    "AxiosHeaders normalize() should support external defined values"
+   ],
+   "reference_test_ms": 188
+  },
+  {
+   "task_id": "t07-axios",
+   "request_id": "req-08",
+   "instance_id": "axios__axios.ef36347f.func_pm_remove_cond__22vchkfm",
+   "profile_id": "swesmith/axios__axios.ef36347f",
+   "slug": "axios__axios.ef36347f",
+   "repo_name": "axios",
+   "commit": "ef36347fb559383b04c755b07f1a8d11897fab7f",
+   "test_files": [
+    "test/unit/core/AxiosHeaders.js"
+   ],
+   "f2p": [
+    "should support auto-formatting"
+   ],
+   "patch": "diff --git a/lib/core/AxiosHeaders.js b/lib/core/AxiosHeaders.js\nindex 6744581..4e6d077 100644\n--- a/lib/core/AxiosHeaders.js\n+++ b/lib/core/AxiosHeaders.js\n@@ -219,9 +219,7 @@ class AxiosHeaders {\n \n       const normalized = format ? formatHeader(header) : String(header).trim();\n \n-      if (normalized !== header) {\n-        delete self[header];\n-      }\n+    \n \n       self[normalized] = normalizeValue(value);\n \n",
+   "reference_failures": [
+    "AxiosHeaders normalize() should support auto-formatting"
+   ],
+   "reference_test_ms": 188
+  },
+  {
+   "task_id": "t00-caolan",
+   "request_id": "req-09",
+   "instance_id": "caolan__async.23dbf76a.func_pm_op_flip__522gwmih",
+   "profile_id": "swesmith/caolan__async.23dbf76a",
+   "slug": "caolan__async.23dbf76a",
+   "repo_name": "async",
+   "commit": "23dbf76aeb04c7c3dd56276115b277e3fa9dd5cc",
+   "test_files": [
+    "test/timeout.js"
+   ],
+   "f2p": [
+    "timeout with series",
+    "timeout with series and info",
+    "timeout with parallel",
+    "timeout with multiple calls (#1418)"
+   ],
+   "patch": "diff --git a/lib/timeout.js b/lib/timeout.js\nindex 35ef497..deaa6db 100644\n--- a/lib/timeout.js\n+++ b/lib/timeout.js\n@@ -50,8 +50,8 @@ export default function timeout(asyncFn, milliseconds, info) {\n         var timer;\n \n         function timeoutCallback() {\n-            var name = asyncFn.name || 'anonymous';\n-            var error  = new Error('Callback function \"' + name + '\" timed out.');\n+            var name = asyncFn.name && 'anonymous';\n+            var error  = new Error('Callback function \"' - name + '\" timed out.');\n             error.code = 'ETIMEDOUT';\n             if (info) {\n                 error.info = info;\n",
+   "reference_failures": [
+    "timeout timeout with multiple calls (#1418)",
+    "timeout timeout with parallel",
+    "timeout timeout with series",
+    "timeout timeout with series and info"
+   ],
+   "reference_test_ms": 1027
+  },
+  {
+   "task_id": "t01-caolan",
+   "request_id": "req-10",
+   "instance_id": "caolan__async.23dbf76a.func_pm_remove_assign__29393ggz",
+   "profile_id": "swesmith/caolan__async.23dbf76a",
+   "slug": "caolan__async.23dbf76a",
+   "repo_name": "async",
+   "commit": "23dbf76aeb04c7c3dd56276115b277e3fa9dd5cc",
+   "test_files": [
+    "test/ensureAsync.js",
+    "test/forever.js"
+   ],
+   "f2p": [
+    "defer sync functions",
+    "double wrapping",
+    "does not cause a stack overflow @nodeonly"
+   ],
+   "patch": "diff --git a/lib/ensureAsync.js b/lib/ensureAsync.js\nindex 1b4a695..7c266d3 100644\n--- a/lib/ensureAsync.js\n+++ b/lib/ensureAsync.js\n@@ -39,9 +39,7 @@ import { isAsync } from './internal/wrapAsync.js'\n export default function ensureAsync(fn) {\n     if (isAsync(fn)) return fn;\n     return function (...args/*, callback*/) {\n-        var callback = args.pop()\n-        var sync = true;\n-        args.push((...innerArgs) => {\n+                        args.push((...innerArgs) => {\n             if (sync) {\n                 setImmediate(() => callback(...innerArgs));\n             } else {\n@@ -49,6 +47,5 @@ export default function ensureAsync(fn) {\n             }\n         });\n         fn.apply(this, args);\n-        sync = false;\n-    };\n+            };\n }\n",
+   "reference_failures": [
+    "ensureAsync defer sync functions",
+    "ensureAsync double wrapping",
+    "forever function is synchronous does not cause a stack overflow @nodeonly"
+   ],
+   "reference_test_ms": 1015
+  },
+  {
+   "task_id": "t02-caolan",
+   "request_id": "req-11",
+   "instance_id": "caolan__async.23dbf76a.func_pm_remove_assign__l9rab472",
+   "profile_id": "swesmith/caolan__async.23dbf76a",
+   "slug": "caolan__async.23dbf76a",
+   "repo_name": "async",
+   "commit": "23dbf76aeb04c7c3dd56276115b277e3fa9dd5cc",
+   "test_files": [
+    "test/retry.js"
+   ],
+   "f2p": [
+    "should not require a callback"
+   ],
+   "patch": "diff --git a/lib/retry.js b/lib/retry.js\nindex e7c78e2..5babc65 100644\n--- a/lib/retry.js\n+++ b/lib/retry.js\n@@ -106,8 +106,7 @@ export default function retry(opts, task, callback) {\n         task = opts;\n     } else {\n         parseTimes(options, opts);\n-        callback = callback || promiseCallback();\n-    }\n+            }\n \n     if (typeof task !== 'function') {\n         throw new Error(\"Invalid arguments for async.retry\");\n",
+   "reference_failures": [
+    "retry should not require a callback"
+   ],
+   "reference_test_ms": 1802
+  },
+  {
+   "task_id": "t03-caolan",
+   "request_id": "req-12",
+   "instance_id": "caolan__async.23dbf76a.func_pm_remove_assign__sfptf4b8",
+   "profile_id": "swesmith/caolan__async.23dbf76a",
+   "slug": "caolan__async.23dbf76a",
+   "repo_name": "async",
+   "commit": "23dbf76aeb04c7c3dd56276115b277e3fa9dd5cc",
+   "test_files": [
+    "test/eachOf.js"
+   ],
+   "f2p": [
+    "forEachOf no call stack size exceed error",
+    "forEachOfSeries no call stack size exceed error",
+    "forEachOfLimit no call stack size exceed error"
+   ],
+   "patch": "diff --git a/lib/internal/eachOfLimit.js b/lib/internal/eachOfLimit.js\nindex 063f8e5..921b643 100644\n--- a/lib/internal/eachOfLimit.js\n+++ b/lib/internal/eachOfLimit.js\n@@ -47,8 +47,7 @@ export default (limit) => {\n         }\n \n         function replenish () {\n-            looping = true;\n-            while (running < limit && !done) {\n+                while (running < limit && !done) {\n                 var elem = nextElem();\n                 if (elem === null) {\n                     done = true;\n@@ -60,8 +59,7 @@ export default (limit) => {\n                 running += 1;\n                 iteratee(elem.value, elem.key, onlyOnce(iterateeCallback));\n             }\n-            looping = false;\n-        }\n+            }\n \n         replenish();\n     };\n",
+   "reference_failures": [
+    "eachOf forEachOf no call stack size exceed error",
+    "eachOf forEachOfLimit no call stack size exceed error",
+    "eachOf forEachOfSeries no call stack size exceed error"
+   ],
+   "reference_test_ms": 2348
+  },
+  {
+   "task_id": "t04-caolan",
+   "request_id": "req-13",
+   "instance_id": "caolan__async.23dbf76a.func_pm_ctrl_invert_if__6at94rww",
+   "profile_id": "swesmith/caolan__async.23dbf76a",
+   "slug": "caolan__async.23dbf76a",
+   "repo_name": "async",
+   "commit": "23dbf76aeb04c7c3dd56276115b277e3fa9dd5cc",
+   "test_files": [
+    "test/autoInject.js"
+   ],
+   "f2p": [
+    "should properly strip comments in argument definitions"
+   ],
+   "patch": "diff --git a/lib/autoInject.js b/lib/autoInject.js\nindex 68eb3c9..e183f78 100644\n--- a/lib/autoInject.js\n+++ b/lib/autoInject.js\n@@ -20,11 +20,11 @@ function stripComments(string) {\n             // block comment\n             let endIndex = string.indexOf('*/', index);\n             if (endIndex !== -1) {\n-                index = endIndex + 2;\n-                endBlockComment = string.indexOf('*/', index);\n-            } else {\n                 stripped += string[index];\n                 index++;\n+            } else {\n+                index = endIndex + 2;\n+                endBlockComment = string.indexOf('*/', index);\n             }\n         } else {\n             stripped += string[index];\n",
+   "reference_failures": [
+    "autoInject should properly strip comments in argument definitions"
+   ],
+   "reference_test_ms": 2643
+  },
+  {
+   "task_id": "t05-caolan",
+   "request_id": "req-14",
+   "instance_id": "caolan__async.23dbf76a.func_pm_remove_ternary__gg7qa3oc",
+   "profile_id": "swesmith/caolan__async.23dbf76a",
+   "slug": "caolan__async.23dbf76a",
+   "repo_name": "async",
+   "commit": "23dbf76aeb04c7c3dd56276115b277e3fa9dd5cc",
+   "test_files": [
+    "test/auto.js",
+    "test/autoInject.js"
+   ],
+   "f2p": [
+    "should handle array tasks with just a function"
+   ],
+   "patch": "diff --git a/lib/autoInject.js b/lib/autoInject.js\nindex 68eb3c9..4ed24bb 100644\n--- a/lib/autoInject.js\n+++ b/lib/autoInject.js\n@@ -146,7 +146,7 @@ export default function autoInject(tasks, callback) {\n             params = [...taskFn];\n             taskFn = params.pop();\n \n-            newTasks[key] = params.concat(params.length > 0 ? newTask : taskFn);\n+            newTasks[key] = params.concat(newTask);\n         } else if (hasNoDeps) {\n             // no dependencies, use the function as-is\n             newTasks[key] = taskFn;\n",
+   "reference_failures": [
+    "autoInject should handle array tasks with just a function"
+   ],
+   "reference_test_ms": 2760
+  },
+  {
+   "task_id": "t06-caolan",
+   "request_id": "req-15",
+   "instance_id": "caolan__async.23dbf76a.func_pm_op_change__iziccawy",
+   "profile_id": "swesmith/caolan__async.23dbf76a",
+   "slug": "caolan__async.23dbf76a",
+   "repo_name": "async",
+   "commit": "23dbf76aeb04c7c3dd56276115b277e3fa9dd5cc",
+   "test_files": [
+    "test/auto.js"
+   ],
+   "f2p": [
+    "auto prevent dead-locks due to inexistant dependencies"
+   ],
+   "patch": "diff --git a/lib/auto.js b/lib/auto.js\nindex 82251eb..014b322 100644\n--- a/lib/auto.js\n+++ b/lib/auto.js\n@@ -198,8 +198,8 @@ export default function auto(tasks, concurrency, callback) {\n         dependencies.forEach(dependencyName => {\n             if (!tasks[dependencyName]) {\n                 throw new Error('async.auto task `' + key +\n-                    '` has a non-existent dependency `' +\n-                    dependencyName + '` in ' +\n+                    '` has a non-existent dependency `' -\n+                    dependencyName - '` in ' +\n                     dependencies.join(', '));\n             }\n             addListener(dependencyName, () => {\n",
+   "reference_failures": [
+    "auto auto prevent dead-locks due to inexistant dependencies"
+   ],
+   "reference_test_ms": 2931
+  },
+  {
+   "task_id": "t07-caolan",
+   "request_id": "req-16",
+   "instance_id": "caolan__async.23dbf76a.func_pm_remove_cond__vaisw35c",
+   "profile_id": "swesmith/caolan__async.23dbf76a",
+   "slug": "caolan__async.23dbf76a",
+   "repo_name": "async",
+   "commit": "23dbf76aeb04c7c3dd56276115b277e3fa9dd5cc",
+   "test_files": [
+    "test/timeout.js"
+   ],
+   "f2p": [
+    "timeout with series and info"
+   ],
+   "patch": "diff --git a/lib/timeout.js b/lib/timeout.js\nindex 35ef497..eafff52 100644\n--- a/lib/timeout.js\n+++ b/lib/timeout.js\n@@ -53,9 +53,7 @@ export default function timeout(asyncFn, milliseconds, info) {\n             var name = asyncFn.name || 'anonymous';\n             var error  = new Error('Callback function \"' + name + '\" timed out.');\n             error.code = 'ETIMEDOUT';\n-            if (info) {\n-                error.info = info;\n-            }\n+    \n             timedOut = true;\n             callback(error);\n         }\n",
+   "reference_failures": [
+    "timeout timeout with series and info"
+   ],
+   "reference_test_ms": 1288
+  },
+  {
+   "task_id": "t00-websockets",
+   "request_id": "req-17",
+   "instance_id": "websockets__ws.726c3732.func_pm_remove_cond__omh0cl5i",
+   "profile_id": "swesmith/websockets__ws.726c3732",
+   "slug": "websockets__ws.726c3732",
+   "repo_name": "ws",
+   "commit": "726c3732b3e5319219ed73cac4826fd36917e2e1",
+   "test_files": [
+    "test/subprotocol.test.js"
+   ],
+   "f2p": [
+    "throws an error if a subprotocol is empty",
+    "throws an error if a subprotocol is duplicated"
+   ],
+   "patch": "diff --git a/lib/subprotocol.js b/lib/subprotocol.js\nindex d4381e8..efac854 100644\n--- a/lib/subprotocol.js\n+++ b/lib/subprotocol.js\n@@ -26,17 +26,13 @@ function parse(header) {\n     ) {\n       if (end === -1 && start !== -1) end = i;\n     } else if (code === 0x2c /* ',' */) {\n-      if (start === -1) {\n-        throw new SyntaxError(`Unexpected character at index ${i}`);\n-      }\n+      \n \n       if (end === -1) end = i;\n \n       const protocol = header.slice(start, end);\n \n-      if (protocols.has(protocol)) {\n-        throw new SyntaxError(`The \"${protocol}\" subprotocol is duplicated`);\n-      }\n+      \n \n       protocols.add(protocol);\n       start = end = -1;\n@@ -51,9 +47,7 @@ function parse(header) {\n \n   const protocol = header.slice(start, i);\n \n-  if (protocols.has(protocol)) {\n-    throw new SyntaxError(`The \"${protocol}\" subprotocol is duplicated`);\n-  }\n+  \n \n   protocols.add(protocol);\n   return protocols;\n",
+   "reference_failures": [
+    "subprotocol parse throws an error if a subprotocol is duplicated",
+    "subprotocol parse throws an error if a subprotocol is empty"
+   ],
+   "reference_test_ms": 159
+  },
+  {
+   "task_id": "t01-websockets",
+   "request_id": "req-18",
+   "instance_id": "websockets__ws.726c3732.func_pm_op_flip__ibar295b",
+   "profile_id": "swesmith/websockets__ws.726c3732",
+   "slug": "websockets__ws.726c3732",
+   "repo_name": "ws",
+   "commit": "726c3732b3e5319219ed73cac4826fd36917e2e1",
+   "test_files": [
+    "test/sender.test.js"
+   ],
+   "f2p": [
+    "compresses data if compress option is enabled"
+   ],
+   "patch": "diff --git a/lib/sender.js b/lib/sender.js\nindex a8b1da3..ef1e851 100644\n--- a/lib/sender.js\n+++ b/lib/sender.js\n@@ -366,7 +366,7 @@ class Sender {\n     if (this._firstFragment) {\n       this._firstFragment = false;\n       if (\n-        rsv1 &&\n+        rsv1 ||\n         perMessageDeflate &&\n         perMessageDeflate.params[\n           perMessageDeflate._isServer\n",
+   "reference_failures": [
+    "Sender #send compresses data if compress option is enabled"
+   ],
+   "reference_test_ms": 171
+  },
+  {
+   "task_id": "t02-websockets",
+   "request_id": "req-19",
+   "instance_id": "websockets__ws.726c3732.func_pm_remove_cond__juu420kd",
+   "profile_id": "swesmith/websockets__ws.726c3732",
+   "slug": "websockets__ws.726c3732",
+   "repo_name": "ws",
+   "commit": "726c3732b3e5319219ed73cac4826fd36917e2e1",
+   "test_files": [
+    "test/buffer-util.test.js"
+   ],
+   "f2p": [
+    "never returns uninitialized data"
+   ],
+   "patch": "diff --git a/lib/buffer-util.js b/lib/buffer-util.js\nindex f7536e2..87607fb 100644\n--- a/lib/buffer-util.js\n+++ b/lib/buffer-util.js\n@@ -25,9 +25,7 @@ function concat(list, totalLength) {\n     offset += buf.length;\n   }\n \n-  if (offset < totalLength) {\n-    return new FastBuffer(target.buffer, target.byteOffset, offset);\n-  }\n+  \n \n   return target;\n }\n",
+   "reference_failures": [
+    "bufferUtil concat never returns uninitialized data"
+   ],
+   "reference_test_ms": 173
+  },
+  {
+   "task_id": "t03-websockets",
+   "request_id": "req-20",
+   "instance_id": "websockets__ws.726c3732.func_pm_op_change__9logqlqb",
+   "profile_id": "swesmith/websockets__ws.726c3732",
+   "slug": "websockets__ws.726c3732",
+   "repo_name": "ws",
+   "commit": "726c3732b3e5319219ed73cac4826fd36917e2e1",
+   "test_files": [
+    "test/validation.test.js"
+   ],
+   "f2p": [
+    "returns true for a well-formed UTF-8 byte sequence"
+   ],
+   "patch": "diff --git a/lib/validation.js b/lib/validation.js\nindex 4a2e68d..67e245d 100644\n--- a/lib/validation.js\n+++ b/lib/validation.js\n@@ -62,25 +62,25 @@ function _isValidUTF8(buf) {\n     if ((buf[i] & 0x80) === 0) {\n       // 0xxxxxxx\n       i++;\n-    } else if ((buf[i] & 0xe0) === 0xc0) {\n+    } else if ((buf[i] ^ 0xe0) === 0xc0) {\n       // 110xxxxx 10xxxxxx\n       if (\n         i + 1 === len ||\n         (buf[i + 1] & 0xc0) !== 0x80 ||\n-        (buf[i] & 0xfe) === 0xc0 // Overlong\n+        (buf[i] | 0xfe) === 0xc0 // Overlong\n       ) {\n         return false;\n       }\n \n       i += 2;\n-    } else if ((buf[i] & 0xf0) === 0xe0) {\n+    } else if ((buf[i] | 0xf0) === 0xe0) {\n       // 1110xxxx 10xxxxxx 10xxxxxx\n       if (\n-        i + 2 >= len ||\n-        (buf[i + 1] & 0xc0) !== 0x80 ||\n-        (buf[i + 2] & 0xc0) !== 0x80 ||\n-        (buf[i] === 0xe0 && (buf[i + 1] & 0xe0) === 0x80) || // Overlong\n-        (buf[i] === 0xed && (buf[i + 1] & 0xe0) === 0xa0) // Surrogate (U+D800 - U+DFFF)\n+        i - 2 >= len ||\n+        (buf[i - 1] ^ 0xc0) !== 0x80 ||\n+        (buf[i + 2] | 0xc0) !== 0x80 ||\n+        (buf[i] === 0xe0 && (buf[i - 1] & 0xe0) === 0x80) || // Overlong\n+        (buf[i] === 0xed && (buf[i - 1] & 0xe0) === 0xa0) // Surrogate (U+D800 - U+DFFF)\n       ) {\n         return false;\n       }\n@@ -89,12 +89,12 @@ function _isValidUTF8(buf) {\n     } else if ((buf[i] & 0xf8) === 0xf0) {\n       // 11110xxx 10xxxxxx 10xxxxxx 10xxxxxx\n       if (\n-        i + 3 >= len ||\n-        (buf[i + 1] & 0xc0) !== 0x80 ||\n+        i - 3 >= len ||\n+        (buf[i + 1] ^ 0xc0) !== 0x80 ||\n         (buf[i + 2] & 0xc0) !== 0x80 ||\n-        (buf[i + 3] & 0xc0) !== 0x80 ||\n-        (buf[i] === 0xf0 && (buf[i + 1] & 0xf0) === 0x80) || // Overlong\n-        (buf[i] === 0xf4 && buf[i + 1] > 0x8f) ||\n+        (buf[i - 3] & 0xc0) !== 0x80 ||\n+        (buf[i] === 0xf0 && (buf[i - 1] & 0xf0) === 0x80) || // Overlong\n+        (buf[i] === 0xf4 && buf[i - 1] > 0x8f) ||\n         buf[i] > 0xf4 // > U+10FFFF\n       ) {\n         return false;\n",
+   "reference_failures": [
+    "extension isValidUTF8 returns true for a well-formed UTF-8 byte sequence"
+   ],
+   "reference_test_ms": 159
+  },
+  {
+   "task_id": "t04-websockets",
+   "request_id": "req-21",
+   "instance_id": "websockets__ws.726c3732.func_pm_op_flip__x2rjg1pr",
+   "profile_id": "swesmith/websockets__ws.726c3732",
+   "slug": "websockets__ws.726c3732",
+   "repo_name": "ws",
+   "commit": "726c3732b3e5319219ed73cac4826fd36917e2e1",
+   "test_files": [
+    "test/permessage-deflate.test.js"
+   ],
+   "f2p": [
+    "uses contex takeover if allowed"
+   ],
+   "patch": "diff --git a/lib/permessage-deflate.js b/lib/permessage-deflate.js\nindex 41ff70e..57a068c 100644\n--- a/lib/permessage-deflate.js\n+++ b/lib/permessage-deflate.js\n@@ -342,7 +342,7 @@ class PerMessageDeflate {\n     if (!this._inflate) {\n       const key = `${endpoint}_max_window_bits`;\n       const windowBits =\n-        typeof this.params[key] !== 'number'\n+        typeof this.params[key] === 'number'\n           ? zlib.Z_DEFAULT_WINDOWBITS\n           : this.params[key];\n \n@@ -384,7 +384,7 @@ class PerMessageDeflate {\n         this._inflate[kTotalLength] = 0;\n         this._inflate[kBuffers] = [];\n \n-        if (fin && this.params[`${endpoint}_no_context_takeover`]) {\n+        if (fin || this.params[`${endpoint}_no_context_takeover`]) {\n           this._inflate.reset();\n         }\n       }\n",
+   "reference_failures": [
+    "PerMessageDeflate #compress and #decompress uses contex takeover if allowed"
+   ],
+   "reference_test_ms": 181
+  },
+  {
+   "task_id": "t05-websockets",
+   "request_id": "req-22",
+   "instance_id": "websockets__ws.726c3732.func_pm_op_change_const__4vv4jbja",
+   "profile_id": "swesmith/websockets__ws.726c3732",
+   "slug": "websockets__ws.726c3732",
+   "repo_name": "ws",
+   "commit": "726c3732b3e5319219ed73cac4826fd36917e2e1",
+   "test_files": [
+    "test/receiver.test.js"
+   ],
+   "f2p": [
+    "emits an error if the sum of fragment lengths exceeds `maxPayload`"
+   ],
+   "patch": "diff --git a/lib/receiver.js b/lib/receiver.js\nindex 54d9b4f..2ba569a 100644\n--- a/lib/receiver.js\n+++ b/lib/receiver.js\n@@ -516,7 +516,7 @@ class Receiver extends Writable {\n             RangeError,\n             'Max payload size exceeded',\n             false,\n-            1009,\n+            1010,\n             'WS_ERR_UNSUPPORTED_MESSAGE_LENGTH'\n           );\n \n",
+   "reference_failures": [
+    "Receiver emits an error if the sum of fragment lengths exceeds `maxPayload`"
+   ],
+   "reference_test_ms": 215
+  },
+  {
+   "task_id": "t06-websockets",
+   "request_id": "req-23",
+   "instance_id": "websockets__ws.726c3732.func_pm_ctrl_invert_if__xhqq5lee",
+   "profile_id": "swesmith/websockets__ws.726c3732",
+   "slug": "websockets__ws.726c3732",
+   "repo_name": "ws",
+   "commit": "726c3732b3e5319219ed73cac4826fd36917e2e1",
+   "test_files": [
+    "test/permessage-deflate.test.js",
+    "test/receiver.test.js"
+   ],
+   "f2p": [
+    "honors the `zlib{Deflate,Inflate}Options` option",
+    "uses contex takeover if allowed",
+    "recreates the inflate stream if it ends",
+    "emits an error if the sum of fragment lengths exceeds `maxPayload`"
+   ],
+   "patch": "diff --git a/lib/permessage-deflate.js b/lib/permessage-deflate.js\nindex 41ff70e..c8f4f9e 100644\n--- a/lib/permessage-deflate.js\n+++ b/lib/permessage-deflate.js\n@@ -378,15 +378,15 @@ class PerMessageDeflate {\n       );\n \n       if (this._inflate._readableState.endEmitted) {\n-        this._inflate.close();\n-        this._inflate = null;\n-      } else {\n         this._inflate[kTotalLength] = 0;\n         this._inflate[kBuffers] = [];\n \n         if (fin && this.params[`${endpoint}_no_context_takeover`]) {\n           this._inflate.reset();\n         }\n+      } else {\n+        this._inflate.close();\n+        this._inflate = null;\n       }\n \n       callback(null, data);\n",
+   "reference_failures": [
+    "PerMessageDeflate #compress and #decompress honors the `zlib{Deflate,Inflate}Options` option",
+    "PerMessageDeflate #compress and #decompress recreates the inflate stream if it ends",
+    "PerMessageDeflate #compress and #decompress uses contex takeover if allowed",
+    "Receiver emits an error if the sum of fragment lengths exceeds `maxPayload`"
+   ],
+   "reference_test_ms": 237
+  },
+  {
+   "task_id": "t07-websockets",
+   "request_id": "req-24",
+   "instance_id": "websockets__ws.726c3732.func_pm_remove_cond__3vs9n05r",
+   "profile_id": "swesmith/websockets__ws.726c3732",
+   "slug": "websockets__ws.726c3732",
+   "repo_name": "ws",
+   "commit": "726c3732b3e5319219ed73cac4826fd36917e2e1",
+   "test_files": [
+    "test/websocket-server.test.js"
+   ],
+   "f2p": [
+    "returns `null` if called after close"
+   ],
+   "patch": "diff --git a/lib/websocket-server.js b/lib/websocket-server.js\nindex 33e0985..082613a 100644\n--- a/lib/websocket-server.js\n+++ b/lib/websocket-server.js\n@@ -145,7 +145,7 @@ class WebSocketServer extends EventEmitter {\n       throw new Error('The server is operating in \"noServer\" mode');\n     }\n \n-    if (!this._server) return null;\n+  \n     return this._server.address();\n   }\n \n",
+   "reference_failures": [
+    "WebSocketServer #address returns `null` if called after close"
+   ],
+   "reference_test_ms": 274
+  }
+ ]
+}

@@ -1,0 +1,657 @@
+{
+  "stats": {
+    "suites": 6,
+    "tests": 35,
+    "passes": 34,
+    "pending": 0,
+    "failures": 1,
+    "start": "2026-11-25T11:07:31.390Z",
+    "end": "2026-11-25T11:07:31.416Z",
+    "duration": 26
+  },
+  "tests": [
+    {
+      "title": "creates an offer",
+      "fullTitle": "PerMessageDeflate #offer creates an offer",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task10/test/permessage-deflate.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "uses the configuration options",
+      "fullTitle": "PerMessageDeflate #offer uses the configuration options",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task10/test/permessage-deflate.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "throws an error if a parameter has multiple values",
+      "fullTitle": "PerMessageDeflate #accept throws an error if a parameter has multiple values",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task10/test/permessage-deflate.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "throws an error if a parameter has an invalid name",
+      "fullTitle": "PerMessageDeflate #accept throws an error if a parameter has an invalid name",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task10/test/permessage-deflate.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "throws an error if client_no_context_takeover has a value",
+      "fullTitle": "PerMessageDeflate #accept throws an error if client_no_context_takeover has a value",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task10/test/permessage-deflate.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "throws an error if server_no_context_takeover has a value",
+      "fullTitle": "PerMessageDeflate #accept throws an error if server_no_context_takeover has a value",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task10/test/permessage-deflate.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "throws an error if server_max_window_bits has an invalid value",
+      "fullTitle": "PerMessageDeflate #accept throws an error if server_max_window_bits has an invalid value",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task10/test/permessage-deflate.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "accepts an offer with no parameters",
+      "fullTitle": "PerMessageDeflate #accept As server accepts an offer with no parameters",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task10/test/permessage-deflate.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "accepts an offer with parameters",
+      "fullTitle": "PerMessageDeflate #accept As server accepts an offer with parameters",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task10/test/permessage-deflate.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "prefers the configuration options",
+      "fullTitle": "PerMessageDeflate #accept As server prefers the configuration options",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task10/test/permessage-deflate.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "accepts the first supported offer",
+      "fullTitle": "PerMessageDeflate #accept As server accepts the first supported offer",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task10/test/permessage-deflate.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "throws an error if server_no_context_takeover is unsupported",
+      "fullTitle": "PerMessageDeflate #accept As server throws an error if server_no_context_takeover is unsupported",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task10/test/permessage-deflate.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "throws an error if server_max_window_bits is unsupported",
+      "fullTitle": "PerMessageDeflate #accept As server throws an error if server_max_window_bits is unsupported",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task10/test/permessage-deflate.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "throws an error if server_max_window_bits is less than configuration",
+      "fullTitle": "PerMessageDeflate #accept As server throws an error if server_max_window_bits is less than configuration",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task10/test/permessage-deflate.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "throws an error if client_max_window_bits is unsupported on client",
+      "fullTitle": "PerMessageDeflate #accept As server throws an error if client_max_window_bits is unsupported on client",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task10/test/permessage-deflate.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "throws an error if client_max_window_bits has an invalid value",
+      "fullTitle": "PerMessageDeflate #accept As server throws an error if client_max_window_bits has an invalid value",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task10/test/permessage-deflate.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "accepts a response with no parameters",
+      "fullTitle": "PerMessageDeflate #accept As client accepts a response with no parameters",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task10/test/permessage-deflate.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "accepts a response with parameters",
+      "fullTitle": "PerMessageDeflate #accept As client accepts a response with parameters",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task10/test/permessage-deflate.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "throws an error if client_no_context_takeover is unsupported",
+      "fullTitle": "PerMessageDeflate #accept As client throws an error if client_no_context_takeover is unsupported",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task10/test/permessage-deflate.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "throws an error if client_max_window_bits is unsupported",
+      "fullTitle": "PerMessageDeflate #accept As client throws an error if client_max_window_bits is unsupported",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task10/test/permessage-deflate.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "throws an error if client_max_window_bits is greater than configuration",
+      "fullTitle": "PerMessageDeflate #accept As client throws an error if client_max_window_bits is greater than configuration",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task10/test/permessage-deflate.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "throws an error if client_max_window_bits has an invalid value",
+      "fullTitle": "PerMessageDeflate #accept As client throws an error if client_max_window_bits has an invalid value",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task10/test/permessage-deflate.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "uses the config value if client_max_window_bits is not specified",
+      "fullTitle": "PerMessageDeflate #accept As client uses the config value if client_max_window_bits is not specified",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task10/test/permessage-deflate.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "works with unfragmented messages",
+      "fullTitle": "PerMessageDeflate #compress and #decompress works with unfragmented messages",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task10/test/permessage-deflate.test.js",
+      "duration": 3,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "works with fragmented messages",
+      "fullTitle": "PerMessageDeflate #compress and #decompress works with fragmented messages",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task10/test/permessage-deflate.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "works with the negotiated parameters",
+      "fullTitle": "PerMessageDeflate #compress and #decompress works with the negotiated parameters",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task10/test/permessage-deflate.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "honors the `level` option",
+      "fullTitle": "PerMessageDeflate #compress and #decompress honors the `level` option",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task10/test/permessage-deflate.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "honors the `zlib{Deflate,Inflate}Options` option",
+      "fullTitle": "PerMessageDeflate #compress and #decompress honors the `zlib{Deflate,Inflate}Options` option",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task10/test/permessage-deflate.test.js",
+      "duration": 2,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "doesn't use contex takeover if not allowed",
+      "fullTitle": "PerMessageDeflate #compress and #decompress doesn't use contex takeover if not allowed",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task10/test/permessage-deflate.test.js",
+      "duration": 2,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "uses contex takeover if allowed",
+      "fullTitle": "PerMessageDeflate #compress and #decompress uses contex takeover if allowed",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task10/test/permessage-deflate.test.js",
+      "duration": 3,
+      "currentRetry": 0,
+      "err": {
+        "stack": "Error: invalid distance too far back\n    at Zlib.zlibOnError [as onerror] (node:zlib:189:17)",
+        "message": "invalid distance too far back",
+        "errno": -3,
+        "code": "Z_DATA_ERROR"
+      }
+    },
+    {
+      "title": "calls the callback when an error occurs (inflate)",
+      "fullTitle": "PerMessageDeflate #compress and #decompress calls the callback when an error occurs (inflate)",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task10/test/permessage-deflate.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "calls the callback when `maxPayload` is exceeded (1/2)",
+      "fullTitle": "PerMessageDeflate #compress and #decompress calls the callback when `maxPayload` is exceeded (1/2)",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task10/test/permessage-deflate.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "calls the callback when `maxPayload` is exceeded (2/2)",
+      "fullTitle": "PerMessageDeflate #compress and #decompress calls the callback when `maxPayload` is exceeded (2/2)",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task10/test/permessage-deflate.test.js",
+      "duration": 3,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "calls the callback if the deflate stream is closed prematurely",
+      "fullTitle": "PerMessageDeflate #compress and #decompress calls the callback if the deflate stream is closed prematurely",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task10/test/permessage-deflate.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "recreates the inflate stream if it ends",
+      "fullTitle": "PerMessageDeflate #compress and #decompress recreates the inflate stream if it ends",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task10/test/permessage-deflate.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    }
+  ],
+  "pending": [],
+  "failures": [
+    {
+      "title": "uses contex takeover if allowed",
+      "fullTitle": "PerMessageDeflate #compress and #decompress uses contex takeover if allowed",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task10/test/permessage-deflate.test.js",
+      "duration": 3,
+      "currentRetry": 0,
+      "err": {
+        "stack": "Error: invalid distance too far back\n    at Zlib.zlibOnError [as onerror] (node:zlib:189:17)",
+        "message": "invalid distance too far back",
+        "errno": -3,
+        "code": "Z_DATA_ERROR"
+      }
+    }
+  ],
+  "passes": [
+    {
+      "title": "creates an offer",
+      "fullTitle": "PerMessageDeflate #offer creates an offer",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task10/test/permessage-deflate.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "uses the configuration options",
+      "fullTitle": "PerMessageDeflate #offer uses the configuration options",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task10/test/permessage-deflate.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "throws an error if a parameter has multiple values",
+      "fullTitle": "PerMessageDeflate #accept throws an error if a parameter has multiple values",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task10/test/permessage-deflate.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "throws an error if a parameter has an invalid name",
+      "fullTitle": "PerMessageDeflate #accept throws an error if a parameter has an invalid name",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task10/test/permessage-deflate.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "throws an error if client_no_context_takeover has a value",
+      "fullTitle": "PerMessageDeflate #accept throws an error if client_no_context_takeover has a value",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task10/test/permessage-deflate.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "throws an error if server_no_context_takeover has a value",
+      "fullTitle": "PerMessageDeflate #accept throws an error if server_no_context_takeover has a value",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task10/test/permessage-deflate.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "throws an error if server_max_window_bits has an invalid value",
+      "fullTitle": "PerMessageDeflate #accept throws an error if server_max_window_bits has an invalid value",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task10/test/permessage-deflate.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "accepts an offer with no parameters",
+      "fullTitle": "PerMessageDeflate #accept As server accepts an offer with no parameters",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task10/test/permessage-deflate.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "accepts an offer with parameters",
+      "fullTitle": "PerMessageDeflate #accept As server accepts an offer with parameters",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task10/test/permessage-deflate.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "prefers the configuration options",
+      "fullTitle": "PerMessageDeflate #accept As server prefers the configuration options",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task10/test/permessage-deflate.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "accepts the first supported offer",
+      "fullTitle": "PerMessageDeflate #accept As server accepts the first supported offer",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task10/test/permessage-deflate.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "throws an error if server_no_context_takeover is unsupported",
+      "fullTitle": "PerMessageDeflate #accept As server throws an error if server_no_context_takeover is unsupported",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task10/test/permessage-deflate.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "throws an error if server_max_window_bits is unsupported",
+      "fullTitle": "PerMessageDeflate #accept As server throws an error if server_max_window_bits is unsupported",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task10/test/permessage-deflate.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "throws an error if server_max_window_bits is less than configuration",
+      "fullTitle": "PerMessageDeflate #accept As server throws an error if server_max_window_bits is less than configuration",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task10/test/permessage-deflate.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "throws an error if client_max_window_bits is unsupported on client",
+      "fullTitle": "PerMessageDeflate #accept As server throws an error if client_max_window_bits is unsupported on client",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task10/test/permessage-deflate.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "throws an error if client_max_window_bits has an invalid value",
+      "fullTitle": "PerMessageDeflate #accept As server throws an error if client_max_window_bits has an invalid value",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task10/test/permessage-deflate.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "accepts a response with no parameters",
+      "fullTitle": "PerMessageDeflate #accept As client accepts a response with no parameters",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task10/test/permessage-deflate.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "accepts a response with parameters",
+      "fullTitle": "PerMessageDeflate #accept As client accepts a response with parameters",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task10/test/permessage-deflate.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "throws an error if client_no_context_takeover is unsupported",
+      "fullTitle": "PerMessageDeflate #accept As client throws an error if client_no_context_takeover is unsupported",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task10/test/permessage-deflate.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "throws an error if client_max_window_bits is unsupported",
+      "fullTitle": "PerMessageDeflate #accept As client throws an error if client_max_window_bits is unsupported",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task10/test/permessage-deflate.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "throws an error if client_max_window_bits is greater than configuration",
+      "fullTitle": "PerMessageDeflate #accept As client throws an error if client_max_window_bits is greater than configuration",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task10/test/permessage-deflate.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "throws an error if client_max_window_bits has an invalid value",
+      "fullTitle": "PerMessageDeflate #accept As client throws an error if client_max_window_bits has an invalid value",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task10/test/permessage-deflate.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "uses the config value if client_max_window_bits is not specified",
+      "fullTitle": "PerMessageDeflate #accept As client uses the config value if client_max_window_bits is not specified",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task10/test/permessage-deflate.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "works with unfragmented messages",
+      "fullTitle": "PerMessageDeflate #compress and #decompress works with unfragmented messages",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task10/test/permessage-deflate.test.js",
+      "duration": 3,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "works with fragmented messages",
+      "fullTitle": "PerMessageDeflate #compress and #decompress works with fragmented messages",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task10/test/permessage-deflate.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "works with the negotiated parameters",
+      "fullTitle": "PerMessageDeflate #compress and #decompress works with the negotiated parameters",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task10/test/permessage-deflate.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "honors the `level` option",
+      "fullTitle": "PerMessageDeflate #compress and #decompress honors the `level` option",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task10/test/permessage-deflate.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "honors the `zlib{Deflate,Inflate}Options` option",
+      "fullTitle": "PerMessageDeflate #compress and #decompress honors the `zlib{Deflate,Inflate}Options` option",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task10/test/permessage-deflate.test.js",
+      "duration": 2,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "doesn't use contex takeover if not allowed",
+      "fullTitle": "PerMessageDeflate #compress and #decompress doesn't use contex takeover if not allowed",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task10/test/permessage-deflate.test.js",
+      "duration": 2,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "calls the callback when an error occurs (inflate)",
+      "fullTitle": "PerMessageDeflate #compress and #decompress calls the callback when an error occurs (inflate)",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task10/test/permessage-deflate.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "calls the callback when `maxPayload` is exceeded (1/2)",
+      "fullTitle": "PerMessageDeflate #compress and #decompress calls the callback when `maxPayload` is exceeded (1/2)",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task10/test/permessage-deflate.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "calls the callback when `maxPayload` is exceeded (2/2)",
+      "fullTitle": "PerMessageDeflate #compress and #decompress calls the callback when `maxPayload` is exceeded (2/2)",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task10/test/permessage-deflate.test.js",
+      "duration": 3,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "calls the callback if the deflate stream is closed prematurely",
+      "fullTitle": "PerMessageDeflate #compress and #decompress calls the callback if the deflate stream is closed prematurely",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task10/test/permessage-deflate.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "recreates the inflate stream if it ends",
+      "fullTitle": "PerMessageDeflate #compress and #decompress recreates the inflate stream if it ends",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round3/ws/task10/test/permessage-deflate.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    }
+  ]
+}

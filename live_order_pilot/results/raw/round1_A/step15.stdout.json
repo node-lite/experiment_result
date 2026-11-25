@@ -1,0 +1,1087 @@
+{
+  "stats": {
+    "suites": 13,
+    "tests": 59,
+    "passes": 58,
+    "pending": 0,
+    "failures": 1,
+    "start": "2026-11-25T10:56:03.303Z",
+    "end": "2026-11-25T10:56:03.416Z",
+    "duration": 113
+  },
+  "tests": [
+    {
+      "title": "throws an error if no option object is passed",
+      "fullTitle": "WebSocketServer #ctor throws an error if no option object is passed",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits an error if http server bind fails",
+      "fullTitle": "WebSocketServer #ctor emits an error if http server bind fails",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 3,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "starts a server on a given port",
+      "fullTitle": "WebSocketServer #ctor starts a server on a given port",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 11,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "binds the server on any IPv6 address when available",
+      "fullTitle": "WebSocketServer #ctor binds the server on any IPv6 address when available",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "uses a precreated http server",
+      "fullTitle": "WebSocketServer #ctor uses a precreated http server",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 3,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "426s for non-Upgrade requests",
+      "fullTitle": "WebSocketServer #ctor 426s for non-Upgrade requests",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 3,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "uses a precreated http server listening on IPC",
+      "fullTitle": "WebSocketServer #ctor uses a precreated http server listening on IPC",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 3,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "throws an error if required options are not specified",
+      "fullTitle": "WebSocketServer #ctor options throws an error if required options are not specified",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "throws an error if mutually exclusive options are specified",
+      "fullTitle": "WebSocketServer #ctor options throws an error if mutually exclusive options are specified",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "exposes options passed to constructor",
+      "fullTitle": "WebSocketServer #ctor options exposes options passed to constructor",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "accepts the `maxPayload` option",
+      "fullTitle": "WebSocketServer #ctor options accepts the `maxPayload` option",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 3,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "honors the `WebSocket` option",
+      "fullTitle": "WebSocketServer #ctor options honors the `WebSocket` option",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 2,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "honors the `autoPong` option",
+      "fullTitle": "WebSocketServer #ctor options honors the `autoPong` option",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 2,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "returns the address of the server",
+      "fullTitle": "WebSocketServer #address returns the address of the server",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "throws an error when operating in \"noServer\" mode",
+      "fullTitle": "WebSocketServer #address throws an error when operating in \"noServer\" mode",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "returns `null` if called after close",
+      "fullTitle": "WebSocketServer #address returns `null` if called after close",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "err": {
+        "stack": "TypeError: Cannot read properties of null (reading 'address')\n    at WebSocketServer.address (lib/websocket-server.js:149:25)\n    at WebSocketServer.<anonymous> (test/websocket-server.test.js:259:34)\n    at Object.onceWrapper (node:events:631:28)\n    at WebSocketServer.emit (node:events:517:28)\n    at emitClose (lib/websocket-server.js:472:10)\n    at Server.<anonymous> (lib/websocket-server.js:202:9)\n    at Object.onceWrapper (node:events:631:28)\n    at Server.emit (node:events:517:28)\n    at emitCloseNT (node:net:2221:8)\n    at process.processTicksAndRejections (node:internal/process/task_queues:81:21)",
+        "message": "Cannot read properties of null (reading 'address')",
+        "uncaught": true
+      }
+    },
+    {
+      "title": "does not throw if called multiple times",
+      "fullTitle": "WebSocketServer #close does not throw if called multiple times",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "doesn't close a precreated server",
+      "fullTitle": "WebSocketServer #close doesn't close a precreated server",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "invokes the callback in noServer mode",
+      "fullTitle": "WebSocketServer #close invokes the callback in noServer mode",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "cleans event handlers on precreated server",
+      "fullTitle": "WebSocketServer #close cleans event handlers on precreated server",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits the 'close' event after the server closes",
+      "fullTitle": "WebSocketServer #close emits the 'close' event after the server closes",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits the 'close' event if client tracking is disabled",
+      "fullTitle": "WebSocketServer #close emits the 'close' event if client tracking is disabled",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "calls the callback if the server is already closed",
+      "fullTitle": "WebSocketServer #close calls the callback if the server is already closed",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits the 'close' event if the server is already closed",
+      "fullTitle": "WebSocketServer #close emits the 'close' event if the server is already closed",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "returns a list of connected clients",
+      "fullTitle": "WebSocketServer #clients returns a list of connected clients",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "can be disabled",
+      "fullTitle": "WebSocketServer #clients can be disabled",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 2,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "is updated when client terminates the connection",
+      "fullTitle": "WebSocketServer #clients is updated when client terminates the connection",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 2,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "is updated when client closes the connection",
+      "fullTitle": "WebSocketServer #clients is updated when client closes the connection",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 3,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "returns true when the path matches",
+      "fullTitle": "WebSocketServer #shouldHandle returns true when the path matches",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "returns false when the path doesn't match",
+      "fullTitle": "WebSocketServer #shouldHandle returns false when the path doesn't match",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "can be used for a pre-existing server",
+      "fullTitle": "WebSocketServer #handleUpgrade can be used for a pre-existing server",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 2,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "closes the connection when path doesn't match",
+      "fullTitle": "WebSocketServer #handleUpgrade closes the connection when path doesn't match",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "closes the connection when protocol version is Hixie-76",
+      "fullTitle": "WebSocketServer #handleUpgrade closes the connection when protocol version is Hixie-76",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 2,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "completes a WebSocket upgrade over any duplex stream",
+      "fullTitle": "WebSocketServer #handleUpgrade completes a WebSocket upgrade over any duplex stream",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 2,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "throws an error if called twice with the same socket",
+      "fullTitle": "WebSocketServer #completeUpgrade throws an error if called twice with the same socket",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 2,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "fails if the HTTP method is not GET",
+      "fullTitle": "WebSocketServer Connection establishing fails if the HTTP method is not GET",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "fails if the Upgrade header field value cannot be read",
+      "fullTitle": "WebSocketServer Connection establishing fails if the Upgrade header field value cannot be read",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "fails if the Upgrade header field value is not \"websocket\"",
+      "fullTitle": "WebSocketServer Connection establishing fails if the Upgrade header field value is not \"websocket\"",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "fails if the Sec-WebSocket-Key header is invalid (1/2)",
+      "fullTitle": "WebSocketServer Connection establishing fails if the Sec-WebSocket-Key header is invalid (1/2)",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "fails if the Sec-WebSocket-Key header is invalid (2/2)",
+      "fullTitle": "WebSocketServer Connection establishing fails if the Sec-WebSocket-Key header is invalid (2/2)",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "fails if the Sec-WebSocket-Version header is invalid (1/2)",
+      "fullTitle": "WebSocketServer Connection establishing fails if the Sec-WebSocket-Version header is invalid (1/2)",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "fails if the Sec-WebSocket-Version header is invalid (2/2)",
+      "fullTitle": "WebSocketServer Connection establishing fails if the Sec-WebSocket-Version header is invalid (2/2)",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "fails is the Sec-WebSocket-Protocol header is invalid",
+      "fullTitle": "WebSocketServer Connection establishing fails is the Sec-WebSocket-Protocol header is invalid",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 2,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "fails if the Sec-WebSocket-Extensions header is invalid",
+      "fullTitle": "WebSocketServer Connection establishing fails if the Sec-WebSocket-Extensions header is invalid",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits the 'wsClientError' event",
+      "fullTitle": "WebSocketServer Connection establishing emits the 'wsClientError' event",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "fails if the WebSocket server is closing or closed",
+      "fullTitle": "WebSocketServer Connection establishing fails if the WebSocket server is closing or closed",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "handles unsupported extensions",
+      "fullTitle": "WebSocketServer Connection establishing handles unsupported extensions",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 2,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "doesn't emit the 'connection' event if socket is closed prematurely",
+      "fullTitle": "WebSocketServer Connection establishing doesn't emit the 'connection' event if socket is closed prematurely",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "handles data passed along with the upgrade request",
+      "fullTitle": "WebSocketServer Connection establishing handles data passed along with the upgrade request",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits the 'headers' event",
+      "fullTitle": "WebSocketServer Connection establishing emits the 'headers' event",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 2,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "can reject client synchronously",
+      "fullTitle": "WebSocketServer Connection establishing `verifyClient` can reject client synchronously",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "can accept client synchronously",
+      "fullTitle": "WebSocketServer Connection establishing `verifyClient` can accept client synchronously",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 22,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "can accept client asynchronously",
+      "fullTitle": "WebSocketServer Connection establishing `verifyClient` can accept client asynchronously",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "can reject client asynchronously",
+      "fullTitle": "WebSocketServer Connection establishing `verifyClient` can reject client asynchronously",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "can reject client asynchronously w/ status code",
+      "fullTitle": "WebSocketServer Connection establishing `verifyClient` can reject client asynchronously w/ status code",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "can reject client asynchronously w/ custom headers",
+      "fullTitle": "WebSocketServer Connection establishing `verifyClient` can reject client asynchronously w/ custom headers",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "allows to select a subprotocol",
+      "fullTitle": "WebSocketServer Connection establishing `handleProtocols` allows to select a subprotocol",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "is disabled by default",
+      "fullTitle": "WebSocketServer permessage-deflate is disabled by default",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "uses configuration options",
+      "fullTitle": "WebSocketServer permessage-deflate uses configuration options",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    }
+  ],
+  "pending": [],
+  "failures": [
+    {
+      "title": "returns `null` if called after close",
+      "fullTitle": "WebSocketServer #address returns `null` if called after close",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "err": {
+        "stack": "TypeError: Cannot read properties of null (reading 'address')\n    at WebSocketServer.address (lib/websocket-server.js:149:25)\n    at WebSocketServer.<anonymous> (test/websocket-server.test.js:259:34)\n    at Object.onceWrapper (node:events:631:28)\n    at WebSocketServer.emit (node:events:517:28)\n    at emitClose (lib/websocket-server.js:472:10)\n    at Server.<anonymous> (lib/websocket-server.js:202:9)\n    at Object.onceWrapper (node:events:631:28)\n    at Server.emit (node:events:517:28)\n    at emitCloseNT (node:net:2221:8)\n    at process.processTicksAndRejections (node:internal/process/task_queues:81:21)",
+        "message": "Cannot read properties of null (reading 'address')",
+        "uncaught": true
+      }
+    }
+  ],
+  "passes": [
+    {
+      "title": "throws an error if no option object is passed",
+      "fullTitle": "WebSocketServer #ctor throws an error if no option object is passed",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits an error if http server bind fails",
+      "fullTitle": "WebSocketServer #ctor emits an error if http server bind fails",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 3,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "starts a server on a given port",
+      "fullTitle": "WebSocketServer #ctor starts a server on a given port",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 11,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "binds the server on any IPv6 address when available",
+      "fullTitle": "WebSocketServer #ctor binds the server on any IPv6 address when available",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "uses a precreated http server",
+      "fullTitle": "WebSocketServer #ctor uses a precreated http server",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 3,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "426s for non-Upgrade requests",
+      "fullTitle": "WebSocketServer #ctor 426s for non-Upgrade requests",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 3,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "uses a precreated http server listening on IPC",
+      "fullTitle": "WebSocketServer #ctor uses a precreated http server listening on IPC",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 3,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "throws an error if required options are not specified",
+      "fullTitle": "WebSocketServer #ctor options throws an error if required options are not specified",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "throws an error if mutually exclusive options are specified",
+      "fullTitle": "WebSocketServer #ctor options throws an error if mutually exclusive options are specified",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "exposes options passed to constructor",
+      "fullTitle": "WebSocketServer #ctor options exposes options passed to constructor",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "accepts the `maxPayload` option",
+      "fullTitle": "WebSocketServer #ctor options accepts the `maxPayload` option",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 3,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "honors the `WebSocket` option",
+      "fullTitle": "WebSocketServer #ctor options honors the `WebSocket` option",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 2,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "honors the `autoPong` option",
+      "fullTitle": "WebSocketServer #ctor options honors the `autoPong` option",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 2,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "returns the address of the server",
+      "fullTitle": "WebSocketServer #address returns the address of the server",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "throws an error when operating in \"noServer\" mode",
+      "fullTitle": "WebSocketServer #address throws an error when operating in \"noServer\" mode",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "does not throw if called multiple times",
+      "fullTitle": "WebSocketServer #close does not throw if called multiple times",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "doesn't close a precreated server",
+      "fullTitle": "WebSocketServer #close doesn't close a precreated server",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "invokes the callback in noServer mode",
+      "fullTitle": "WebSocketServer #close invokes the callback in noServer mode",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "cleans event handlers on precreated server",
+      "fullTitle": "WebSocketServer #close cleans event handlers on precreated server",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits the 'close' event after the server closes",
+      "fullTitle": "WebSocketServer #close emits the 'close' event after the server closes",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits the 'close' event if client tracking is disabled",
+      "fullTitle": "WebSocketServer #close emits the 'close' event if client tracking is disabled",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "calls the callback if the server is already closed",
+      "fullTitle": "WebSocketServer #close calls the callback if the server is already closed",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits the 'close' event if the server is already closed",
+      "fullTitle": "WebSocketServer #close emits the 'close' event if the server is already closed",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "returns a list of connected clients",
+      "fullTitle": "WebSocketServer #clients returns a list of connected clients",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "can be disabled",
+      "fullTitle": "WebSocketServer #clients can be disabled",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 2,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "is updated when client terminates the connection",
+      "fullTitle": "WebSocketServer #clients is updated when client terminates the connection",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 2,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "is updated when client closes the connection",
+      "fullTitle": "WebSocketServer #clients is updated when client closes the connection",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 3,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "returns true when the path matches",
+      "fullTitle": "WebSocketServer #shouldHandle returns true when the path matches",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "returns false when the path doesn't match",
+      "fullTitle": "WebSocketServer #shouldHandle returns false when the path doesn't match",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "can be used for a pre-existing server",
+      "fullTitle": "WebSocketServer #handleUpgrade can be used for a pre-existing server",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 2,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "closes the connection when path doesn't match",
+      "fullTitle": "WebSocketServer #handleUpgrade closes the connection when path doesn't match",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "closes the connection when protocol version is Hixie-76",
+      "fullTitle": "WebSocketServer #handleUpgrade closes the connection when protocol version is Hixie-76",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 2,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "completes a WebSocket upgrade over any duplex stream",
+      "fullTitle": "WebSocketServer #handleUpgrade completes a WebSocket upgrade over any duplex stream",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 2,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "throws an error if called twice with the same socket",
+      "fullTitle": "WebSocketServer #completeUpgrade throws an error if called twice with the same socket",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 2,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "fails if the HTTP method is not GET",
+      "fullTitle": "WebSocketServer Connection establishing fails if the HTTP method is not GET",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "fails if the Upgrade header field value cannot be read",
+      "fullTitle": "WebSocketServer Connection establishing fails if the Upgrade header field value cannot be read",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "fails if the Upgrade header field value is not \"websocket\"",
+      "fullTitle": "WebSocketServer Connection establishing fails if the Upgrade header field value is not \"websocket\"",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "fails if the Sec-WebSocket-Key header is invalid (1/2)",
+      "fullTitle": "WebSocketServer Connection establishing fails if the Sec-WebSocket-Key header is invalid (1/2)",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "fails if the Sec-WebSocket-Key header is invalid (2/2)",
+      "fullTitle": "WebSocketServer Connection establishing fails if the Sec-WebSocket-Key header is invalid (2/2)",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "fails if the Sec-WebSocket-Version header is invalid (1/2)",
+      "fullTitle": "WebSocketServer Connection establishing fails if the Sec-WebSocket-Version header is invalid (1/2)",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "fails if the Sec-WebSocket-Version header is invalid (2/2)",
+      "fullTitle": "WebSocketServer Connection establishing fails if the Sec-WebSocket-Version header is invalid (2/2)",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "fails is the Sec-WebSocket-Protocol header is invalid",
+      "fullTitle": "WebSocketServer Connection establishing fails is the Sec-WebSocket-Protocol header is invalid",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 2,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "fails if the Sec-WebSocket-Extensions header is invalid",
+      "fullTitle": "WebSocketServer Connection establishing fails if the Sec-WebSocket-Extensions header is invalid",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits the 'wsClientError' event",
+      "fullTitle": "WebSocketServer Connection establishing emits the 'wsClientError' event",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "fails if the WebSocket server is closing or closed",
+      "fullTitle": "WebSocketServer Connection establishing fails if the WebSocket server is closing or closed",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "handles unsupported extensions",
+      "fullTitle": "WebSocketServer Connection establishing handles unsupported extensions",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 2,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "doesn't emit the 'connection' event if socket is closed prematurely",
+      "fullTitle": "WebSocketServer Connection establishing doesn't emit the 'connection' event if socket is closed prematurely",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "handles data passed along with the upgrade request",
+      "fullTitle": "WebSocketServer Connection establishing handles data passed along with the upgrade request",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "emits the 'headers' event",
+      "fullTitle": "WebSocketServer Connection establishing emits the 'headers' event",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 2,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "can reject client synchronously",
+      "fullTitle": "WebSocketServer Connection establishing `verifyClient` can reject client synchronously",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "can accept client synchronously",
+      "fullTitle": "WebSocketServer Connection establishing `verifyClient` can accept client synchronously",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 22,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "can accept client asynchronously",
+      "fullTitle": "WebSocketServer Connection establishing `verifyClient` can accept client asynchronously",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "can reject client asynchronously",
+      "fullTitle": "WebSocketServer Connection establishing `verifyClient` can reject client asynchronously",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "can reject client asynchronously w/ status code",
+      "fullTitle": "WebSocketServer Connection establishing `verifyClient` can reject client asynchronously w/ status code",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "can reject client asynchronously w/ custom headers",
+      "fullTitle": "WebSocketServer Connection establishing `verifyClient` can reject client asynchronously w/ custom headers",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 0,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "allows to select a subprotocol",
+      "fullTitle": "WebSocketServer Connection establishing `handleProtocols` allows to select a subprotocol",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "is disabled by default",
+      "fullTitle": "WebSocketServer permessage-deflate is disabled by default",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "uses configuration options",
+      "fullTitle": "WebSocketServer permessage-deflate uses configuration options",
+      "file": "/mnt/Data/xingkun/node-lite/pilot/work/round1/ws/task15/test/websocket-server.test.js",
+      "duration": 1,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    }
+  ]
+}
