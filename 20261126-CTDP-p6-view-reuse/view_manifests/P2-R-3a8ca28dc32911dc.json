@@ -1,0 +1,28 @@
+{
+ "schema_version": 1,
+ "view_key": "3a8ca28dc32911dc",
+ "profile_id": "swesmith/foliojs__pdfkit.d0108157",
+ "safe_profile_id": "foliojs__pdfkit.d0108157",
+ "commit": "d0108157f13d763ad5287a2293436b5a1aecf055",
+ "node_version": "18",
+ "package_manager": "yarn",
+ "package_manager_version": "4.10.3",
+ "install_commands": [
+  "yarn install"
+ ],
+ "install_ms": 5561.689806170762,
+ "roots": [
+  {
+   "root": ".",
+   "node_modules_bytes": 172535774
+  }
+ ],
+ "overlay": [
+  {
+   "path": ".yarn/install-state.gz",
+   "sha256": "21e8f3126af0d00e81d8780de7201ead240b1996244530980b82811b2cadf5fb",
+   "bytes": 789122
+  }
+ ],
+ "total_bytes": 173324896
+}

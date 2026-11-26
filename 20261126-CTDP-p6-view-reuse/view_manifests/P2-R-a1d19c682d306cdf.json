@@ -1,0 +1,423 @@
+{
+ "schema_version": 1,
+ "view_key": "a1d19c682d306cdf",
+ "profile_id": "swesmith/redux-saga__redux-saga.a4ace10d",
+ "safe_profile_id": "redux-saga__redux-saga.a4ace10d",
+ "commit": "a4ace10dc3ff182828cd3ee7469f6667e08ceb62",
+ "node_version": "18",
+ "package_manager": "yarn",
+ "package_manager_version": "1.22.22",
+ "install_commands": [
+  "yarn install --frozen-lockfile"
+ ],
+ "install_ms": 22922.095318324864,
+ "roots": [
+  {
+   "root": ".",
+   "node_modules_bytes": 270358944
+  }
+ ],
+ "overlay": [
+  {
+   "path": "packages/babel-plugin-redux-saga/dist/babel-plugin-redux-saga.cjs.js",
+   "sha256": "3e5e416fb57a86fb85d2ee3aba715e8fecfad355002728e8718bd1c5bdf47e7e",
+   "bytes": 808
+  },
+  {
+   "path": "packages/babel-plugin-redux-saga/dist/babel-plugin-redux-saga.cjs.mjs",
+   "sha256": "41df3b9119de33a1eda8d852a645a7a999ca1928c2f4d83801a17fc7336502da",
+   "bytes": 55
+  },
+  {
+   "path": "packages/babel-plugin-redux-saga/dist/babel-plugin-redux-saga.esm.js",
+   "sha256": "e43a74f2ce0b11c01906cd8943c9f6c11dac1f026aaf94f415e66cea0f067734",
+   "bytes": 4630
+  },
+  {
+   "path": "packages/core/dist/redux-saga-core-effects.cjs.mjs",
+   "sha256": "57aeb2653963d7bddb5923397b993d33f335f25521acac213b277e303436ec3b",
+   "bytes": 55
+  },
+  {
+   "path": "packages/core/dist/redux-saga-core-effects.development.cjs.mjs",
+   "sha256": "5609fd51d532bc6910ca2807fdb5cbcbcee41c024c21c649f4bcced0e1cfe696",
+   "bytes": 67
+  },
+  {
+   "path": "packages/core/dist/redux-saga-core.cjs.d.mts",
+   "sha256": "ba409b9550daa8db678e6bad4bdd97e570863f52a2fd29d63b101bc8c6115d3f",
+   "bytes": 341
+  },
+  {
+   "path": "packages/core/dist/redux-saga-core.cjs.d.ts",
+   "sha256": "a9cc9c879f300207e22b0e774c6629b25e2dab6f8d37c08e6425299fa8755210",
+   "bytes": 305
+  },
+  {
+   "path": "packages/core/dist/redux-saga-core.cjs.default.d.ts",
+   "sha256": "a8563e57a71178da276c0dd501dcfba4d788b28551959a3a1f343c32cddd533c",
+   "bytes": 61
+  },
+  {
+   "path": "packages/core/dist/redux-saga-core.cjs.default.js",
+   "sha256": "75f9d80ad300a38a7a7783150110d60e3ef6e38fdc73da048e52f46b182e67be",
+   "bytes": 69
+  },
+  {
+   "path": "packages/core/dist/redux-saga-core.cjs.js",
+   "sha256": "3e5e416fb57a86fb85d2ee3aba715e8fecfad355002728e8718bd1c5bdf47e7e",
+   "bytes": 808
+  },
+  {
+   "path": "packages/core/dist/redux-saga-core.cjs.mjs",
+   "sha256": "c9557d7dc6cf62e78388930832b650960b2f095d1b3dd6d347cdd48303523d9b",
+   "bytes": 119
+  },
+  {
+   "path": "packages/core/dist/redux-saga-core.development.cjs.default.js",
+   "sha256": "7e0489b315c0db120234e0bb9f9fcec4f109336dc0b5c1f07be1a194248d1f08",
+   "bytes": 81
+  },
+  {
+   "path": "packages/core/dist/redux-saga-core.development.cjs.js",
+   "sha256": "3e5e416fb57a86fb85d2ee3aba715e8fecfad355002728e8718bd1c5bdf47e7e",
+   "bytes": 808
+  },
+  {
+   "path": "packages/core/dist/redux-saga-core.development.cjs.mjs",
+   "sha256": "6ebbc2ae1dd3c30d7e5b813d8019de984af8df65cb9e4b983825cd8027bfcce5",
+   "bytes": 143
+  },
+  {
+   "path": "packages/core/dist/redux-saga-core.development.esm.js",
+   "sha256": "77c934dd258152f2a76fd8808e5996719e35948ca47533e240cc8d7447359092",
+   "bytes": 362
+  },
+  {
+   "path": "packages/core/dist/redux-saga-core.esm.js",
+   "sha256": "77c934dd258152f2a76fd8808e5996719e35948ca47533e240cc8d7447359092",
+   "bytes": 362
+  },
+  {
+   "path": "packages/core/effects/dist/redux-saga-core-effects.cjs.d.mts",
+   "sha256": "5a1ff3235197d445e34529652acdcd56dc2cc83f7bbc7b61ca1bf2ca053d293e",
+   "bytes": 294
+  },
+  {
+   "path": "packages/core/effects/dist/redux-saga-core-effects.cjs.d.ts",
+   "sha256": "cdeedcdb13d1bad7432672a406ea33247ef4b990ac6c1550944e526d2babd1f6",
+   "bytes": 283
+  },
+  {
+   "path": "packages/core/effects/dist/redux-saga-core-effects.cjs.js",
+   "sha256": "9dc6a22acea22abbd3902934b111f8e14736fa62ca70189eccffae6983fef66b",
+   "bytes": 822
+  },
+  {
+   "path": "packages/core/effects/dist/redux-saga-core-effects.development.cjs.js",
+   "sha256": "9dc6a22acea22abbd3902934b111f8e14736fa62ca70189eccffae6983fef66b",
+   "bytes": 822
+  },
+  {
+   "path": "packages/core/effects/dist/redux-saga-core-effects.development.esm.js",
+   "sha256": "b92284924ca14bb0e67bbada9235e499ff41831c136e66985e116d308ecf9a39",
+   "bytes": 416
+  },
+  {
+   "path": "packages/core/effects/dist/redux-saga-core-effects.esm.js",
+   "sha256": "b92284924ca14bb0e67bbada9235e499ff41831c136e66985e116d308ecf9a39",
+   "bytes": 416
+  },
+  {
+   "path": "packages/deferred/dist/redux-saga-deferred.cjs.d.mts",
+   "sha256": "6102d9eff2cbf4b5b3950045e84a55a49cd42ea5f950dd52970a35f2c5bc7d4a",
+   "bytes": 353
+  },
+  {
+   "path": "packages/deferred/dist/redux-saga-deferred.cjs.d.ts",
+   "sha256": "b9bff6a7947c1b933f6f72b0ea194531e16b271a02fba2e3c6d51fbf00e93fe1",
+   "bytes": 309
+  },
+  {
+   "path": "packages/deferred/dist/redux-saga-deferred.cjs.default.d.ts",
+   "sha256": "a8563e57a71178da276c0dd501dcfba4d788b28551959a3a1f343c32cddd533c",
+   "bytes": 61
+  },
+  {
+   "path": "packages/deferred/dist/redux-saga-deferred.cjs.default.js",
+   "sha256": "f1d62b670cbbcde72bc142f2d1172997c621dd9d7366c75d69ebcc7d2eeecd85",
+   "bytes": 73
+  },
+  {
+   "path": "packages/deferred/dist/redux-saga-deferred.cjs.js",
+   "sha256": "3e5e416fb57a86fb85d2ee3aba715e8fecfad355002728e8718bd1c5bdf47e7e",
+   "bytes": 808
+  },
+  {
+   "path": "packages/deferred/dist/redux-saga-deferred.cjs.mjs",
+   "sha256": "d5875ab6e8dc5dbcc525b02f57747e0ec1b1e89f7318119cb9e8594bee15cc89",
+   "bytes": 127
+  },
+  {
+   "path": "packages/deferred/dist/redux-saga-deferred.esm.js",
+   "sha256": "97a93ffac6a2d7808a271bf43df37584e73d037e5b4ee9abef6c50b65300e3af",
+   "bytes": 318
+  },
+  {
+   "path": "packages/delay-p/dist/redux-saga-delay-p.cjs.d.mts",
+   "sha256": "163b4b68276a36dc77b2e21a8980973a1e699da4bc671a8d1f07e4eded154797",
+   "bytes": 348
+  },
+  {
+   "path": "packages/delay-p/dist/redux-saga-delay-p.cjs.d.ts",
+   "sha256": "cb6214548c021d088aa53d661d1ac3bf58b5d3dc429e8526dfc950553b630b84",
+   "bytes": 309
+  },
+  {
+   "path": "packages/delay-p/dist/redux-saga-delay-p.cjs.default.d.ts",
+   "sha256": "a8563e57a71178da276c0dd501dcfba4d788b28551959a3a1f343c32cddd533c",
+   "bytes": 61
+  },
+  {
+   "path": "packages/delay-p/dist/redux-saga-delay-p.cjs.default.js",
+   "sha256": "510d018ba425cdfa1b6c882d37ab7606188dc909350ad593ea24c8d4b4b585b1",
+   "bytes": 72
+  },
+  {
+   "path": "packages/delay-p/dist/redux-saga-delay-p.cjs.js",
+   "sha256": "3e5e416fb57a86fb85d2ee3aba715e8fecfad355002728e8718bd1c5bdf47e7e",
+   "bytes": 808
+  },
+  {
+   "path": "packages/delay-p/dist/redux-saga-delay-p.cjs.mjs",
+   "sha256": "21400a3fd04de437394fbe5505dd1aaeb6a0cdd5051f91f91e2eb6abda9083f9",
+   "bytes": 125
+  },
+  {
+   "path": "packages/delay-p/dist/redux-saga-delay-p.development.cjs.default.js",
+   "sha256": "dfaf2029fe805c9fbad00252b1b1b34695d1db8b89d28a4fd7f39898d222f8c1",
+   "bytes": 84
+  },
+  {
+   "path": "packages/delay-p/dist/redux-saga-delay-p.development.cjs.js",
+   "sha256": "3e5e416fb57a86fb85d2ee3aba715e8fecfad355002728e8718bd1c5bdf47e7e",
+   "bytes": 808
+  },
+  {
+   "path": "packages/delay-p/dist/redux-saga-delay-p.development.cjs.mjs",
+   "sha256": "3d2213bd37939742fa2c9fb99919cdbc78a0cd42844df2b1e0b39201726fa8e4",
+   "bytes": 149
+  },
+  {
+   "path": "packages/delay-p/dist/redux-saga-delay-p.development.esm.js",
+   "sha256": "b154d9042b5368592eb99eae346f12b35e4a1d894bfdfe3242c3b7ee5d67af5c",
+   "bytes": 618
+  },
+  {
+   "path": "packages/delay-p/dist/redux-saga-delay-p.esm.js",
+   "sha256": "b154d9042b5368592eb99eae346f12b35e4a1d894bfdfe3242c3b7ee5d67af5c",
+   "bytes": 618
+  },
+  {
+   "path": "packages/is/dist/redux-saga-is.cjs.d.mts",
+   "sha256": "a3ce1b59403a126f64ca204ab59cbbc405d8a99a7b45e5631a743d68d9b32149",
+   "bytes": 269
+  },
+  {
+   "path": "packages/is/dist/redux-saga-is.cjs.d.ts",
+   "sha256": "241ae4fd32b43b4c1fca370f5c8aa9d5ad49f5518f537b567f1a3a89d43b8dcc",
+   "bytes": 258
+  },
+  {
+   "path": "packages/is/dist/redux-saga-is.cjs.js",
+   "sha256": "3e5e416fb57a86fb85d2ee3aba715e8fecfad355002728e8718bd1c5bdf47e7e",
+   "bytes": 808
+  },
+  {
+   "path": "packages/is/dist/redux-saga-is.cjs.mjs",
+   "sha256": "66cf88c96303981b897014836e50771ef1d83562aa17e68dcc4b81ca3803182a",
+   "bytes": 45
+  },
+  {
+   "path": "packages/is/dist/redux-saga-is.esm.js",
+   "sha256": "fad5bf513cdb088b38827f627f5ade646bacf637d7df988bfc4125f0284cc36d",
+   "bytes": 1428
+  },
+  {
+   "path": "packages/redux-saga/dist/redux-saga-effects.cjs.mjs",
+   "sha256": "f35d5dbdefc84aa58aa9915f18aa4301aa0b4e5f7da63d96a9842d0b1f060b75",
+   "bytes": 50
+  },
+  {
+   "path": "packages/redux-saga/dist/redux-saga.cjs.d.mts",
+   "sha256": "ba490491e2a16f9b174e0a6ee80de066e8c55b5e1cd1605d11e946caed19fe51",
+   "bytes": 332
+  },
+  {
+   "path": "packages/redux-saga/dist/redux-saga.cjs.d.ts",
+   "sha256": "07d142b91dd87d87f9339038cd870846b4309bb8702430464cc423ddd886901d",
+   "bytes": 297
+  },
+  {
+   "path": "packages/redux-saga/dist/redux-saga.cjs.default.d.ts",
+   "sha256": "a8563e57a71178da276c0dd501dcfba4d788b28551959a3a1f343c32cddd533c",
+   "bytes": 61
+  },
+  {
+   "path": "packages/redux-saga/dist/redux-saga.cjs.default.js",
+   "sha256": "6e2fde437d2dff10c9b14aac04e9409aeb090c1a61853622406ccbedb7abdf43",
+   "bytes": 64
+  },
+  {
+   "path": "packages/redux-saga/dist/redux-saga.cjs.js",
+   "sha256": "3e5e416fb57a86fb85d2ee3aba715e8fecfad355002728e8718bd1c5bdf47e7e",
+   "bytes": 808
+  },
+  {
+   "path": "packages/redux-saga/dist/redux-saga.cjs.mjs",
+   "sha256": "8ae4c12a506e7202259ebb1b62e7004a11fb8be4d2acc2b94e61900d7dadcf5c",
+   "bytes": 109
+  },
+  {
+   "path": "packages/redux-saga/dist/redux-saga.esm.js",
+   "sha256": "9f89d90f3e16c618c25f0b73ca349248935f4e35e9bcf36d26c56a6563d2ca1f",
+   "bytes": 121
+  },
+  {
+   "path": "packages/redux-saga/effects/dist/redux-saga-effects.cjs.d.mts",
+   "sha256": "94bc87c1568a4467b6eea5b56afad20c563c949d10c5490e55c19f21ecf483a7",
+   "bytes": 286
+  },
+  {
+   "path": "packages/redux-saga/effects/dist/redux-saga-effects.cjs.d.ts",
+   "sha256": "e5e98681b5697104fb66382efa999638365cb0abcf8e4e72391efcf8a0a81ca7",
+   "bytes": 279
+  },
+  {
+   "path": "packages/redux-saga/effects/dist/redux-saga-effects.cjs.js",
+   "sha256": "9dc6a22acea22abbd3902934b111f8e14736fa62ca70189eccffae6983fef66b",
+   "bytes": 822
+  },
+  {
+   "path": "packages/redux-saga/effects/dist/redux-saga-effects.esm.js",
+   "sha256": "d7584f06c8026bc776ac6ec204f7732a7ebc60a3538583132a428264d3743458",
+   "bytes": 41
+  },
+  {
+   "path": "packages/simple-saga-monitor/dist/redux-saga-simple-saga-monitor.cjs.default.js",
+   "sha256": "294a636319101d16dae3eec0a2ec0e37908738a6d6d717984d0f36bad22cafef",
+   "bytes": 84
+  },
+  {
+   "path": "packages/simple-saga-monitor/dist/redux-saga-simple-saga-monitor.cjs.js",
+   "sha256": "3e5e416fb57a86fb85d2ee3aba715e8fecfad355002728e8718bd1c5bdf47e7e",
+   "bytes": 808
+  },
+  {
+   "path": "packages/simple-saga-monitor/dist/redux-saga-simple-saga-monitor.cjs.mjs",
+   "sha256": "0c3e0b430127df27f404994c10f05dfeda2d0b734b2c5320b4d84e4b1437330e",
+   "bytes": 149
+  },
+  {
+   "path": "packages/simple-saga-monitor/dist/redux-saga-simple-saga-monitor.esm.js",
+   "sha256": "3fac7f5b4d1cfc99b73cbaf1afd550a3fffecfc54f2da11fd2589fbebf765654",
+   "bytes": 3415
+  },
+  {
+   "path": "packages/simple-saga-monitor/dist/redux-saga-simple-saga-monitor.node.cjs.default.js",
+   "sha256": "e4f36a1a1378b07fa1533981470922c958fe512d2503539ad4900bedd3fc31e3",
+   "bytes": 89
+  },
+  {
+   "path": "packages/simple-saga-monitor/dist/redux-saga-simple-saga-monitor.node.cjs.js",
+   "sha256": "3e5e416fb57a86fb85d2ee3aba715e8fecfad355002728e8718bd1c5bdf47e7e",
+   "bytes": 808
+  },
+  {
+   "path": "packages/simple-saga-monitor/dist/redux-saga-simple-saga-monitor.node.cjs.mjs",
+   "sha256": "708e8f132b5ab3cb441db1a8dc59bf007473fb39d4d4bffb5a775833e87d31b4",
+   "bytes": 159
+  },
+  {
+   "path": "packages/simple-saga-monitor/dist/redux-saga-simple-saga-monitor.node.esm.js",
+   "sha256": "3fac7f5b4d1cfc99b73cbaf1afd550a3fffecfc54f2da11fd2589fbebf765654",
+   "bytes": 3415
+  },
+  {
+   "path": "packages/symbols/dist/redux-saga-symbols.cjs.d.mts",
+   "sha256": "dd9486b915b92d519ab47fad80af5cc5d62c710ead1f9d2a08c43be332cfa31a",
+   "bytes": 273
+  },
+  {
+   "path": "packages/symbols/dist/redux-saga-symbols.cjs.d.ts",
+   "sha256": "b5d265a56dd5318ffc3885e87b4668555a9b00ea43d0136def866f96c374f0d6",
+   "bytes": 266
+  },
+  {
+   "path": "packages/symbols/dist/redux-saga-symbols.cjs.js",
+   "sha256": "3e5e416fb57a86fb85d2ee3aba715e8fecfad355002728e8718bd1c5bdf47e7e",
+   "bytes": 808
+  },
+  {
+   "path": "packages/symbols/dist/redux-saga-symbols.cjs.mjs",
+   "sha256": "cfc2a599ebc6d02fb5677b213511cc566a0c1474089ca42927bbfe3c5b907be3",
+   "bytes": 50
+  },
+  {
+   "path": "packages/symbols/dist/redux-saga-symbols.esm.js",
+   "sha256": "1495204534645ab341537546574a957981b845cf45c110e8380d777bf0dc77a1",
+   "bytes": 623
+  },
+  {
+   "path": "packages/testing-utils/dist/redux-saga-testing-utils.cjs.d.mts",
+   "sha256": "4b765989ef482a821bda3479c80f428fedb73632a0b06d9617944151afa24e9c",
+   "bytes": 281
+  },
+  {
+   "path": "packages/testing-utils/dist/redux-saga-testing-utils.cjs.d.ts",
+   "sha256": "66385c87a8fc14079f8b2a6b028905011b0b90326bf047a42d9c578d5542db12",
+   "bytes": 274
+  },
+  {
+   "path": "packages/testing-utils/dist/redux-saga-testing-utils.cjs.js",
+   "sha256": "3e5e416fb57a86fb85d2ee3aba715e8fecfad355002728e8718bd1c5bdf47e7e",
+   "bytes": 808
+  },
+  {
+   "path": "packages/testing-utils/dist/redux-saga-testing-utils.cjs.mjs",
+   "sha256": "0d321b0817d71e4d38c47a1e1166c4fe11ca98e1c43657ab30839213ebdf5728",
+   "bytes": 56
+  },
+  {
+   "path": "packages/testing-utils/dist/redux-saga-testing-utils.esm.js",
+   "sha256": "99ac8411810f4f1032cabc9323736207644e3acc62605ce0c271b4c164416b48",
+   "bytes": 2258
+  },
+  {
+   "path": "packages/types/dist/redux-saga-types.cjs.d.mts",
+   "sha256": "d718d43d4b81ea00898bf3f86901b9c6481de6133046194651359810535bb36f",
+   "bytes": 273
+  },
+  {
+   "path": "packages/types/dist/redux-saga-types.cjs.d.ts",
+   "sha256": "dd4c3e4f81f955ae8917bacf9797ffeb39e0015174b06dbfffa878232038b426",
+   "bytes": 262
+  },
+  {
+   "path": "packages/types/dist/redux-saga-types.cjs.js",
+   "sha256": "3e5e416fb57a86fb85d2ee3aba715e8fecfad355002728e8718bd1c5bdf47e7e",
+   "bytes": 808
+  },
+  {
+   "path": "packages/types/dist/redux-saga-types.cjs.mjs",
+   "sha256": "e7abc386401ce6a0b1ca3c1361395234998aae3be6110980f625c322dcfcd6aa",
+   "bytes": 48
+  },
+  {
+   "path": "packages/types/dist/redux-saga-types.esm.js",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "bytes": 0
+  }
+ ],
+ "total_bytes": 270399213
+}

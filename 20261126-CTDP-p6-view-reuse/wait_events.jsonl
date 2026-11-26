@@ -1,0 +1,12 @@
+{"ts_ns": 19638118253, "event": "wait_start", "profile": "axios__axios.ef36347f", "run_id": "P2-R"}
+{"ts_ns": 30559262160, "event": "wait_end", "profile": "axios__axios.ef36347f", "wait_ms": 10921.136867, "run_id": "P2-R"}
+{"ts_ns": 32203042584, "event": "wait_start", "profile": "redux-saga__redux-saga.a4ace10d", "run_id": "P2-R"}
+{"ts_ns": 42588696473, "event": "wait_end", "profile": "redux-saga__redux-saga.a4ace10d", "wait_ms": 10385.641572, "run_id": "P2-R"}
+{"ts_ns": 46348380356, "event": "wait_start", "profile": "emotion-js__emotion.b882bcba", "run_id": "P2-R"}
+{"ts_ns": 100215475982, "event": "wait_end", "profile": "emotion-js__emotion.b882bcba", "wait_ms": 53867.076857, "run_id": "P2-R"}
+{"ts_ns": 16162114413, "event": "wait_start", "profile": "axios__axios.ef36347f", "run_id": "P6"}
+{"ts_ns": 24877779123, "event": "wait_end", "profile": "axios__axios.ef36347f", "wait_ms": 8715.657398, "run_id": "P6"}
+{"ts_ns": 26461398273, "event": "wait_start", "profile": "redux-saga__redux-saga.a4ace10d", "run_id": "P6"}
+{"ts_ns": 36081950121, "event": "wait_end", "profile": "redux-saga__redux-saga.a4ace10d", "wait_ms": 9620.538047, "run_id": "P6"}
+{"ts_ns": 39709213207, "event": "wait_start", "profile": "emotion-js__emotion.b882bcba", "run_id": "P6"}
+{"ts_ns": 102214744631, "event": "wait_end", "profile": "emotion-js__emotion.b882bcba", "wait_ms": 62505.520437, "run_id": "P6"}

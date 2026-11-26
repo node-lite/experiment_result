@@ -1,0 +1,1398 @@
+{
+ "schema_version": 1,
+ "view_key": "68aa1ac06c3f88b3",
+ "profile_id": "swesmith/advplyr__audiobookshelf.626596b1",
+ "safe_profile_id": "advplyr__audiobookshelf.626596b1",
+ "commit": "626596b192013ba9f5a011dd110e288124c95ebe",
+ "node_version": "18",
+ "package_manager": "npm",
+ "package_manager_version": null,
+ "install_commands": [
+  "npm ci",
+  "cd client && npm ci && npm run generate"
+ ],
+ "install_ms": 54385.45375876129,
+ "roots": [
+  {
+   "root": ".",
+   "node_modules_bytes": 64653208
+  },
+  {
+   "root": "client",
+   "node_modules_bytes": 279570836
+  }
+ ],
+ "overlay": [
+  {
+   "path": "client/dist/.nojekyll",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "bytes": 0
+  },
+  {
+   "path": "client/dist/200.html",
+   "sha256": "5ea891c98cb3cda10f09988c192c872ae46a008839a08271f89d1322eb26d0e4",
+   "bytes": 4136
+  },
+  {
+   "path": "client/dist/Logo.png",
+   "sha256": "2463e4f96353d42e030b895231bd0ad18980313e4bbe648e78ed1047391cecb9",
+   "bytes": 9231
+  },
+  {
+   "path": "client/dist/_nuxt/008dc86.js",
+   "sha256": "90bd0be1a22568241ca9a40ed067a825e9b871c4fbcf454e082e213077e11f5d",
+   "bytes": 7004
+  },
+  {
+   "path": "client/dist/_nuxt/031fc86.js",
+   "sha256": "957c9a2cb6213b46fc6a083d3976127786d1f84729ead8f38cd44d8627c9711f",
+   "bytes": 9373
+  },
+  {
+   "path": "client/dist/_nuxt/0368c0b.js",
+   "sha256": "418d7cad5412030c5a30ed8a945603415c4a5f9eabfe56c6902a903ddcd84160",
+   "bytes": 113670
+  },
+  {
+   "path": "client/dist/_nuxt/036b940.js",
+   "sha256": "363644b7a60560643f5b6bdfce48db6535a84ded545a3c80d7d116ad174db073",
+   "bytes": 2032
+  },
+  {
+   "path": "client/dist/_nuxt/03a3cd8.js",
+   "sha256": "9863435bb0ae9519731bc7190e0c3dc733d2c27e3304c8cc4ec125f7bbf94fd2",
+   "bytes": 12113
+  },
+  {
+   "path": "client/dist/_nuxt/0615f3d.js",
+   "sha256": "82913e4a6f6b213e2ee641f8d1f43c6a11d33b1200b8347cad12e5bfb09e149f",
+   "bytes": 3545
+  },
+  {
+   "path": "client/dist/_nuxt/064097a.js",
+   "sha256": "cc8bbe9675f1d7678ef0535cdaa387d056e5d559b0aefd0c33d125eb3b2a5985",
+   "bytes": 14188
+  },
+  {
+   "path": "client/dist/_nuxt/0710630.js",
+   "sha256": "8b96065ea72e34161e666c2f5f3e13246587feea794c8710b91104bd4aa661ed",
+   "bytes": 3580
+  },
+  {
+   "path": "client/dist/_nuxt/08b1593.js",
+   "sha256": "286eea3d9ac505e1d61f718951406493bb6b339309a069de95a644c90af7df3c",
+   "bytes": 64373
+  },
+  {
+   "path": "client/dist/_nuxt/0939d3c.js",
+   "sha256": "938ba5b63a82ff171a064981b657514f8038112c75796a0184e06544d4a7fb5f",
+   "bytes": 1625
+  },
+  {
+   "path": "client/dist/_nuxt/09bf7d8.js",
+   "sha256": "0446e83afdae26db45df0b60dff2f86797d7a573d97029b170638545a246793d",
+   "bytes": 2349
+  },
+  {
+   "path": "client/dist/_nuxt/09ce7d6.js",
+   "sha256": "449bc7ab632c2d4b99271acc684a36376c5b1aab62c4a34ea121176976d8bf71",
+   "bytes": 228618
+  },
+  {
+   "path": "client/dist/_nuxt/09f2402.js",
+   "sha256": "2cf2009fb757d6e23df0f29fd87c3cfaecce4a4185a02791f63505e6f783b2b4",
+   "bytes": 17513
+  },
+  {
+   "path": "client/dist/_nuxt/0a95d81.js",
+   "sha256": "868f349b63ea6d379a944486d5fabf78f4aff2e5332b391c9c3a8366bf5e38b5",
+   "bytes": 6814
+  },
+  {
+   "path": "client/dist/_nuxt/0ab4797.js",
+   "sha256": "922343f13c8a05f4629d6033372893aa0aed92c685b826a3fae8e032b66b26f8",
+   "bytes": 2886
+  },
+  {
+   "path": "client/dist/_nuxt/0abb6c4.js",
+   "sha256": "8261ea350051441de24cea75007d6cf268938a5709032a8eebb69fdc82e8fbee",
+   "bytes": 3745
+  },
+  {
+   "path": "client/dist/_nuxt/0b1e20a.js",
+   "sha256": "e8db5e57aff7816ec3ecb2ac0f231ba4e2f4fa9e3511e7da3ad8f21cddb63d0f",
+   "bytes": 6508
+  },
+  {
+   "path": "client/dist/_nuxt/0b45c967e6c44cadc19e.worker.js",
+   "sha256": "e29cff0b318f97b1aca727d99053dede1add65df4ba84921a368fe905ebf8eb0",
+   "bytes": 908351
+  },
+  {
+   "path": "client/dist/_nuxt/0c0558a.js",
+   "sha256": "e6050e08d97525a628f86c391378fbbdb7e63ddf3cccbbca6800f66e484b3e3d",
+   "bytes": 12497
+  },
+  {
+   "path": "client/dist/_nuxt/0c571a3.js",
+   "sha256": "c6dac75cec2743226c03c3168f181d7c87f8f6e25474560d9f8031520d089c4c",
+   "bytes": 5899
+  },
+  {
+   "path": "client/dist/_nuxt/0c709c2.js",
+   "sha256": "a2dffaaca0bf6569f720fab0060a73153c86c7965f17eb077f371806c332e3b6",
+   "bytes": 3909
+  },
+  {
+   "path": "client/dist/_nuxt/1102d87.js",
+   "sha256": "c67dcc64c57d5d37b1e4a2af44714a7c203f918fd7f6fd8a7b27d2d6a1a688c4",
+   "bytes": 16157
+  },
+  {
+   "path": "client/dist/_nuxt/117f421.js",
+   "sha256": "2d0a1fb8abbb14c7df33a1f4a619ee42435f3d2cb572cd1296defb6b263aaa85",
+   "bytes": 12064
+  },
+  {
+   "path": "client/dist/_nuxt/121fcc7.js",
+   "sha256": "1356ae137dda90d3b5ec3276c04a8c90e53489c06b2ae7a562d45d616fd15264",
+   "bytes": 70484
+  },
+  {
+   "path": "client/dist/_nuxt/1293a98.js",
+   "sha256": "42d483ea10315aa23cf2f1faaecde8d91a6569ffeff2a7e2d6df2230fe816e0c",
+   "bytes": 71776
+  },
+  {
+   "path": "client/dist/_nuxt/12aa054.js",
+   "sha256": "5c4c81891f2e217e1ec71e3099d0ca47c66f65096016caacdeca316db9e8bf09",
+   "bytes": 5125
+  },
+  {
+   "path": "client/dist/_nuxt/1359fcf.js",
+   "sha256": "648d049112d2fc421d6671af757b255e35ec6e025468aca1612a6c63abc972ad",
+   "bytes": 62817
+  },
+  {
+   "path": "client/dist/_nuxt/13ef984.js",
+   "sha256": "64cf68f50ef1de323d2ca0b82469d844df3bc3a298e26dfd4119e2f443a25b95",
+   "bytes": 1958
+  },
+  {
+   "path": "client/dist/_nuxt/15a1a03.js",
+   "sha256": "9b0c1e589e096aa0734245450cb10f3553d71d7f3d2cd88f8989d34245d11808",
+   "bytes": 22076
+  },
+  {
+   "path": "client/dist/_nuxt/162172e.js",
+   "sha256": "a41c57f11cd3fe1fff37b9870e662aa89123e05fec9854b22bd9afb674458602",
+   "bytes": 12558
+  },
+  {
+   "path": "client/dist/_nuxt/1633a9c.js",
+   "sha256": "83be6a4d5ff7bce14ceb1202770a64160810577edeb48db30f295c421fa399b4",
+   "bytes": 11563
+  },
+  {
+   "path": "client/dist/_nuxt/19fa580.js",
+   "sha256": "30f94b846a87c0f97287d11985fbaeb163a82b2b3d74be64166224824646458f",
+   "bytes": 259003
+  },
+  {
+   "path": "client/dist/_nuxt/1a32500.js",
+   "sha256": "a52c05e500926d2603201961699f40a0b7c34d8a37c9a9aac65c2518b78bea15",
+   "bytes": 13327
+  },
+  {
+   "path": "client/dist/_nuxt/1a8bdf8.js",
+   "sha256": "a25be0b3795f35c3faa8f229dcccd848a9d761ef3975bbd7f1e8d6747c29612a",
+   "bytes": 29695
+  },
+  {
+   "path": "client/dist/_nuxt/1bfbb52.js",
+   "sha256": "5d776e066654db44c63750fd99d4862d30a50ad0b1da5a2d03e1719fe35eea5e",
+   "bytes": 5500
+  },
+  {
+   "path": "client/dist/_nuxt/1d09f04.js",
+   "sha256": "ddf20e362d0559c6c734ed316ffe6efefa6b3e6dbb701c400e8e06337cbd91b0",
+   "bytes": 1919
+  },
+  {
+   "path": "client/dist/_nuxt/1e931eb.js",
+   "sha256": "ea5b315159ebdeeaa0b3fe623a4e50db9065c9bfd337a1aa7348d76bb6909d80",
+   "bytes": 45135
+  },
+  {
+   "path": "client/dist/_nuxt/1f41c14.js",
+   "sha256": "baf9a69f9e14d594133768cd3eeb7a8a3ded03fa1ef06c4ed399b1a7b075b4b4",
+   "bytes": 10314
+  },
+  {
+   "path": "client/dist/_nuxt/2031bf6.js",
+   "sha256": "b2b058ea12e4d2d4a32cade3bc3442202658169c5a5b05f20cb4e253425eef24",
+   "bytes": 70163
+  },
+  {
+   "path": "client/dist/_nuxt/2212675.js",
+   "sha256": "682d844f4ab86bc0662f36c83088cae5e053331e411775454785656a08cf6577",
+   "bytes": 38352
+  },
+  {
+   "path": "client/dist/_nuxt/22566de.js",
+   "sha256": "4914f834ae81126f3d202f78a987f2187f7303025dfb56a0bd5fc27509bf70d8",
+   "bytes": 11009
+  },
+  {
+   "path": "client/dist/_nuxt/25a4c6f.js",
+   "sha256": "3a7994a6011ab1c249001c6e0f37d55f34b98997c72f4b20668bda8b94d8c22d",
+   "bytes": 1468
+  },
+  {
+   "path": "client/dist/_nuxt/26e55c0.js",
+   "sha256": "680280ec84db8aed54d879ae20e7ec73adf7ca3defa92b0105e8fecf506045be",
+   "bytes": 898
+  },
+  {
+   "path": "client/dist/_nuxt/292fc6d.js",
+   "sha256": "985ae4463f721342a4e6605e6f258876dd9d6938ae6e3deb38b893e795a7a61e",
+   "bytes": 17656
+  },
+  {
+   "path": "client/dist/_nuxt/2de1482.js",
+   "sha256": "d24581008b15b8796aac3c148c658272b0b9d7017bac73cf03308c03b9fdfd9a",
+   "bytes": 18118
+  },
+  {
+   "path": "client/dist/_nuxt/2dfb99c.js",
+   "sha256": "1676fd125bf461791a8ac55eb8e5a79b5dd13cbc8b8f5fdc55a5b1261eb58cab",
+   "bytes": 16541
+  },
+  {
+   "path": "client/dist/_nuxt/3209660.js",
+   "sha256": "c6c8ba22799909d2738efdb1b89922b9a6743abaf58884781e1f748126c2dbf5",
+   "bytes": 7705
+  },
+  {
+   "path": "client/dist/_nuxt/336df8c.js",
+   "sha256": "3baa8091fb834f84d31687cccde06546489c23d9afd399436957952f12c2f9f2",
+   "bytes": 1850
+  },
+  {
+   "path": "client/dist/_nuxt/346d6b0.js",
+   "sha256": "864472a7dda0119436235706dd71d2439eaa24d33d3da34de2f1eda224b684be",
+   "bytes": 1065
+  },
+  {
+   "path": "client/dist/_nuxt/34f9297.js",
+   "sha256": "53762ed057435ba0517f17a122615bef0261e396baeb6c6047dc66348e306db0",
+   "bytes": 54213
+  },
+  {
+   "path": "client/dist/_nuxt/3654e93.js",
+   "sha256": "fdd0e325e600c95c4688f6e2ec5640ef0a051caa682b7d0ef2e752769f24435d",
+   "bytes": 5254
+  },
+  {
+   "path": "client/dist/_nuxt/3803ff2.js",
+   "sha256": "12504dfcd80ce3fd6e44b879f1a1a32d17ccdbf522498fd2cb7d1e6a89255728",
+   "bytes": 71783
+  },
+  {
+   "path": "client/dist/_nuxt/397938a.js",
+   "sha256": "a5c41aa676003703ef38c215c867ecb169b9911cc53aad23b0b681c6985ccdc1",
+   "bytes": 63128
+  },
+  {
+   "path": "client/dist/_nuxt/39d5579.js",
+   "sha256": "c1ec97e216d4f8f14355a591c06ab457d6181be6891f1090cfeb3d9f1718436c",
+   "bytes": 9303
+  },
+  {
+   "path": "client/dist/_nuxt/3bb3b7c.js",
+   "sha256": "efc06eb1d7518330d948939a72a1ecd99348a1efe6eda4804c039e874d55ea75",
+   "bytes": 4773
+  },
+  {
+   "path": "client/dist/_nuxt/3d87748.js",
+   "sha256": "d1c235f3eeaa7919a844b7f2e1fcd9be8ba2da3a564fda5936cba8c83448c595",
+   "bytes": 12806
+  },
+  {
+   "path": "client/dist/_nuxt/3e009ea.js",
+   "sha256": "c5cba7492fa98501fbd233500d03d936887a6d519e1d5dfe0e987d180242bfd3",
+   "bytes": 566
+  },
+  {
+   "path": "client/dist/_nuxt/441dedb.js",
+   "sha256": "aa0ec184a8bd7edab046fc317c777a3c734e1665fc6adf47cd0e3424b60d57df",
+   "bytes": 5641
+  },
+  {
+   "path": "client/dist/_nuxt/46d4517.js",
+   "sha256": "4797a2f21b3def9c8944899bf7a544f629d8fe685511f807ef306a49bb20ef16",
+   "bytes": 3075
+  },
+  {
+   "path": "client/dist/_nuxt/494fa12.js",
+   "sha256": "8f993c213f934878295d8ee7b169d10e8eb67046f298c0945f92c4272236791d",
+   "bytes": 6905
+  },
+  {
+   "path": "client/dist/_nuxt/4bf58ea.js",
+   "sha256": "0c72859269608b1252a07dde6fd35511f085c4ecd37382c9bb6b9d473c65b477",
+   "bytes": 25551
+  },
+  {
+   "path": "client/dist/_nuxt/4c54e86.js",
+   "sha256": "83776556d9d63e50a8ec43cee8ded992d9899c8201803b779c788cd41760b5c4",
+   "bytes": 105
+  },
+  {
+   "path": "client/dist/_nuxt/4cbebda.js",
+   "sha256": "f846b446b8d01b348b356740b296db3d9203a05efbb6933ce4c00e731c65b01d",
+   "bytes": 96418
+  },
+  {
+   "path": "client/dist/_nuxt/52b9d32.js",
+   "sha256": "0777f3e554364ba90199f26dc11a7f75192722c7e0716cd7d2f85d6429bdc143",
+   "bytes": 8788
+  },
+  {
+   "path": "client/dist/_nuxt/554a7cb.js",
+   "sha256": "5b8e8e5ca787ad375e3f1b66d44522eb5b326b9f01594433330b2b85a7199b70",
+   "bytes": 1719
+  },
+  {
+   "path": "client/dist/_nuxt/55cf807.js",
+   "sha256": "542af2de5a7d8af3938db08e77a2bae351ab569df6d3427354c46037bf466230",
+   "bytes": 5229
+  },
+  {
+   "path": "client/dist/_nuxt/57f3996.js",
+   "sha256": "717325dd87dfd1ef13810d6cf1d1f1e679950e6ed56de6ab48a4df8662ed2881",
+   "bytes": 68356
+  },
+  {
+   "path": "client/dist/_nuxt/59af7f0.js",
+   "sha256": "9e9f6786ba0eae28e6fdbfc7d9a88341130226844b35a636f1d870253c490124",
+   "bytes": 71277
+  },
+  {
+   "path": "client/dist/_nuxt/59cc7e1.js",
+   "sha256": "3ffb063557e50e0fdf9e790a5f83fa4c0d3b7af1b719f29f3967dc1b1434738a",
+   "bytes": 5754
+  },
+  {
+   "path": "client/dist/_nuxt/5a32f45.js",
+   "sha256": "97191a57275e91706b04e0f8d5f55fa181eea2ecb9c925a92faaf950170067fe",
+   "bytes": 9551
+  },
+  {
+   "path": "client/dist/_nuxt/5c4b0e6.js",
+   "sha256": "44e9dd6132b5cb3f850f430d42c82adf2ff53bd1b0eaa6d57d9d58f01767f520",
+   "bytes": 13439
+  },
+  {
+   "path": "client/dist/_nuxt/5cb463d.js",
+   "sha256": "59c243c944d5550353ce9d4602c64cca71b3494bf9bdda84a985907230c70f20",
+   "bytes": 20182
+  },
+  {
+   "path": "client/dist/_nuxt/5ccd8b5.js",
+   "sha256": "35f0d2a62d634099050079713501380e4235d11d88d7acc1554c4f2a6ee936aa",
+   "bytes": 823
+  },
+  {
+   "path": "client/dist/_nuxt/5f6f265.js",
+   "sha256": "515463c9526d7a771307a033fa7774ccae7754fdb0167d4cc0ec5cc467b8fc68",
+   "bytes": 82916
+  },
+  {
+   "path": "client/dist/_nuxt/604780a.js",
+   "sha256": "22cc05bede314126b4a9bb49017a1ed7ab2e5319dfb00ad58c9fbfbd8a14880f",
+   "bytes": 5101
+  },
+  {
+   "path": "client/dist/_nuxt/640045b.js",
+   "sha256": "7c5b5c1fc0933af969fdbd0ca5687de56cf88a342186db6929eb8205b9e0df32",
+   "bytes": 5746
+  },
+  {
+   "path": "client/dist/_nuxt/64475a5.js",
+   "sha256": "35804c6a6e6c945c813f776998b85a23df94a1a80a6eb44fe9783043acc4a21a",
+   "bytes": 13447
+  },
+  {
+   "path": "client/dist/_nuxt/66dd6c9.js",
+   "sha256": "b1311f6084c09892577ce3369a7abd07a874403364b11821c4a03b5bcac6e989",
+   "bytes": 4786
+  },
+  {
+   "path": "client/dist/_nuxt/671f39a.js",
+   "sha256": "5b66259c4b3403a8025245e263265e2b132b1f4cdc3601f7d2848580333966c7",
+   "bytes": 70400
+  },
+  {
+   "path": "client/dist/_nuxt/67cfa70.js",
+   "sha256": "27c67ff75ce3175f0bb72f113d888db5affc50218dccb01eec8b75fd1463ee69",
+   "bytes": 8148
+  },
+  {
+   "path": "client/dist/_nuxt/68e6367.js",
+   "sha256": "1708710f7929462f096b246ae78e9e96303530040f59ac9d9c0da62ec9fabc62",
+   "bytes": 21209
+  },
+  {
+   "path": "client/dist/_nuxt/6af9a32.js",
+   "sha256": "74b1e338c39bb00b31eb07212ff085285c1080ca41b071bc412ca7a9a1a7567a",
+   "bytes": 3158
+  },
+  {
+   "path": "client/dist/_nuxt/6d4be2d.js",
+   "sha256": "71828015c5b0985198647d75836cdee08b9524e917dadd39ddffc01726d9ae83",
+   "bytes": 5407
+  },
+  {
+   "path": "client/dist/_nuxt/6f1ae69.js",
+   "sha256": "8e8c9620171ad8024faddc90c7d7e56265eeeac321a0699a9bf85eb2d3d82f98",
+   "bytes": 3960
+  },
+  {
+   "path": "client/dist/_nuxt/6f1fbf7.js",
+   "sha256": "2dca9e15c73df9a077c35db0eb28ddb318f96dd8be38d8b70f2d9f44a49d4663",
+   "bytes": 10933
+  },
+  {
+   "path": "client/dist/_nuxt/701fff9.js",
+   "sha256": "9a629a73774877c012c783b2bd030b1a3037f72380abecb358c6ad1426893608",
+   "bytes": 11198
+  },
+  {
+   "path": "client/dist/_nuxt/70e1616.js",
+   "sha256": "952afed2fa9f47c9c99dc5c0faba8e69357dc9e738454cee39c0cf77fb56f627",
+   "bytes": 38918
+  },
+  {
+   "path": "client/dist/_nuxt/71985aa.js",
+   "sha256": "58f92333596ccd12cab83bd698f17709952f9763a3b80b129c35bc46e8efba8f",
+   "bytes": 7657
+  },
+  {
+   "path": "client/dist/_nuxt/71bf771.js",
+   "sha256": "fdf961aa1d796170487910bd88f309ee1f7900ffaf9e8c98d540a7898eb895e7",
+   "bytes": 8016
+  },
+  {
+   "path": "client/dist/_nuxt/72e77ef.js",
+   "sha256": "8085e002b477f14028ccd3550d177d099f0840a6f399dc7c3df2e7272e8816cf",
+   "bytes": 1105
+  },
+  {
+   "path": "client/dist/_nuxt/7352be7.js",
+   "sha256": "81c468bd357bda3d6363dbf11bbb0827f9077a7a7695ac89d9aac943c9823d82",
+   "bytes": 71807
+  },
+  {
+   "path": "client/dist/_nuxt/7395a19.js",
+   "sha256": "e598f3b9bff7b6fe7b5c89a49e8a441eb048bd577f2add70da681c3419bbcda5",
+   "bytes": 2539
+  },
+  {
+   "path": "client/dist/_nuxt/75d4e32.js",
+   "sha256": "660331c72ec2c5466707c207089367feb5cf16b7d762f17094c39520111b83f2",
+   "bytes": 29808
+  },
+  {
+   "path": "client/dist/_nuxt/7749365.js",
+   "sha256": "b6431a16a414d4fcc4229fb3ed641907ec63c2232238e5317515a107c22d0f9f",
+   "bytes": 5077
+  },
+  {
+   "path": "client/dist/_nuxt/7930cad.js",
+   "sha256": "862af2ff63f81fa3d4491eb70964745647f8549ac217990fa8e279d7785776f6",
+   "bytes": 33582
+  },
+  {
+   "path": "client/dist/_nuxt/7993ab2.js",
+   "sha256": "d1646bdf7a451cca669e3002ee6c3279c161055eb9a76e04589fa510c12c7646",
+   "bytes": 37441
+  },
+  {
+   "path": "client/dist/_nuxt/79aeb8e.js",
+   "sha256": "47033b46bfb653e60b3f7813fa9eefca6376dbf918e9841f24cfacc062e41f95",
+   "bytes": 361046
+  },
+  {
+   "path": "client/dist/_nuxt/79f2cad.js",
+   "sha256": "59689b984aa31daa23f693a0b17a2b8b94be293bf10258bbe2d3aabfdee5f2a8",
+   "bytes": 16935
+  },
+  {
+   "path": "client/dist/_nuxt/7a7f48f.js",
+   "sha256": "0dc53457af750e7d1cd06475232d1338c6c14bfb84681cd18917129ea8675ae6",
+   "bytes": 1927
+  },
+  {
+   "path": "client/dist/_nuxt/7ae58dc.js",
+   "sha256": "9723eb6b8e6def6d178f91f1e4daaeadec7fd00f7199dbc47de1ee9a8e73df1c",
+   "bytes": 7890
+  },
+  {
+   "path": "client/dist/_nuxt/7b0612e.js",
+   "sha256": "2010bde83b32789cda14ea1cff01224961ae09fc8a58c4775837e4fdcb511403",
+   "bytes": 614846
+  },
+  {
+   "path": "client/dist/_nuxt/7b53c7c.js",
+   "sha256": "717dde06f441d3138a475c9dfbf04d24c8c50ad250c3e97b24b9ba805a4c8b9b",
+   "bytes": 54017
+  },
+  {
+   "path": "client/dist/_nuxt/7b563d6.js",
+   "sha256": "2db8d25d34ce20bea18d61068d49ac5cb27029c5c8e2b8422522b838416a9862",
+   "bytes": 56463
+  },
+  {
+   "path": "client/dist/_nuxt/7bd8928.js",
+   "sha256": "2bad2925207d990bf488dab8485f09127f76be6df551ab0d31d54a1db44a2b73",
+   "bytes": 14428
+  },
+  {
+   "path": "client/dist/_nuxt/7d3cc84.js",
+   "sha256": "66cf1b6e80204edad41b189ee44c2fba27698f89cb67d11e9b7032c8d6ec9814",
+   "bytes": 38201
+  },
+  {
+   "path": "client/dist/_nuxt/7d70bc8.js",
+   "sha256": "70380cfb47dca3fc5d86d139c903117be64769c7629db3a7c30c8eb168bc69e5",
+   "bytes": 3113
+  },
+  {
+   "path": "client/dist/_nuxt/7ddc790.js",
+   "sha256": "cedc68d2ceddd5442c4dad9126a27260fe71699f7f09e25bc3ea1ca9b81c4927",
+   "bytes": 1167
+  },
+  {
+   "path": "client/dist/_nuxt/7f614cd.js",
+   "sha256": "b566f8a14fffb220eb9e8b1fe696c3dd766d5bff510f88eca9772f3b7daab5ef",
+   "bytes": 71543
+  },
+  {
+   "path": "client/dist/_nuxt/81ded06.js",
+   "sha256": "20ac9cdb52b04635b6a05946ddd4da33237326d6593658f32504e4c9daf45450",
+   "bytes": 4264
+  },
+  {
+   "path": "client/dist/_nuxt/8299657.js",
+   "sha256": "aa85f3b5e1aaaf16fc5e834be3a3370d81f7bf34820b8ff1e495d1ec87203337",
+   "bytes": 4581
+  },
+  {
+   "path": "client/dist/_nuxt/8572523.js",
+   "sha256": "3a9e831f1dda108013966adc3b1e13d432b89883498a31993e2dda6d5c19801d",
+   "bytes": 2913
+  },
+  {
+   "path": "client/dist/_nuxt/8584733.js",
+   "sha256": "ce10a9763a1712c5a6b03ebc9a3d542f49308351d3b79083c493f69e3d472485",
+   "bytes": 5297
+  },
+  {
+   "path": "client/dist/_nuxt/8654632.js",
+   "sha256": "bf9dcc74e855c5e7a4fc1397cb6ccb0adcb484ea71b5d87772747107a1778b71",
+   "bytes": 12410
+  },
+  {
+   "path": "client/dist/_nuxt/86957da.js",
+   "sha256": "b0598c256a8ba25d5dc4146cdb57f5ae3c6258fd6a7e005bb6dc237eae481d79",
+   "bytes": 19581
+  },
+  {
+   "path": "client/dist/_nuxt/869b05a.js",
+   "sha256": "609dfaf2a7bf84e76a38e3898c35d39dd11bab398f30eb4d9df97290f4c7cd7c",
+   "bytes": 6082
+  },
+  {
+   "path": "client/dist/_nuxt/86afcba.js",
+   "sha256": "0cff84a16e321e7d92ccbebb58f26f16f1fecaf3ad7ef912569f38b75d11f66d",
+   "bytes": 27094
+  },
+  {
+   "path": "client/dist/_nuxt/870d26e.js",
+   "sha256": "65783da438a8653aee0655e145a7dde429a2d6bb2a33b6e2d59a8f88f343dca8",
+   "bytes": 7783
+  },
+  {
+   "path": "client/dist/_nuxt/87bbad3.js",
+   "sha256": "63b23a77df288126a5bfb2452997294574fb517d2bd4367cbb04894813e00dd5",
+   "bytes": 19878
+  },
+  {
+   "path": "client/dist/_nuxt/8a19fc8.js",
+   "sha256": "ebdd9acfdc8d86ccb527041e3eb4cd11ca04daca91f964dc5958e84e8b2b5382",
+   "bytes": 5875
+  },
+  {
+   "path": "client/dist/_nuxt/8e75cca.js",
+   "sha256": "0825c04bea133331e891044903986e5c6bfdfe57f37a50c09a5de2552d4790bb",
+   "bytes": 5178
+  },
+  {
+   "path": "client/dist/_nuxt/90229cd.js",
+   "sha256": "bc4029da8c750206ab3130c7235e8947a32b1cb9d942ccacb4b282ce8a454a13",
+   "bytes": 9361
+  },
+  {
+   "path": "client/dist/_nuxt/916c5fd.js",
+   "sha256": "7d8d58be88233b51776f03965b22aeb92de8858b742cd4eff5aff32613f3de0e",
+   "bytes": 15394
+  },
+  {
+   "path": "client/dist/_nuxt/92275b2.js",
+   "sha256": "db49af86fa68730d4d792c8a9b8d36be0eda7cbfbe7e43c0ad0cf9a60fd53401",
+   "bytes": 4753
+  },
+  {
+   "path": "client/dist/_nuxt/9302054.js",
+   "sha256": "b7fce87c09c30dc4451781433e0b7ec7d2477d3c7a6f2081f6232a0f665f3102",
+   "bytes": 8570
+  },
+  {
+   "path": "client/dist/_nuxt/93cbac1.js",
+   "sha256": "0705d1e6654f7472d31540bdbad5f489469627352c7cb959c1a66831fa3a4926",
+   "bytes": 23465
+  },
+  {
+   "path": "client/dist/_nuxt/93f575b.js",
+   "sha256": "d18697b57fe6f5f14b272308bba5e4bc9a129eade57136f283252e9381ce63e4",
+   "bytes": 44299
+  },
+  {
+   "path": "client/dist/_nuxt/9418a8c.js",
+   "sha256": "bbd951c6bf2ecad3ef5141ea33a2ed73eecc46fe96a97d62dc2553fadaec3937",
+   "bytes": 3640
+  },
+  {
+   "path": "client/dist/_nuxt/943f490.js",
+   "sha256": "251c9e8a36724fd2374ff3a7a75b7dab134f06a3e9127c80980d8695ad54d39b",
+   "bytes": 2786
+  },
+  {
+   "path": "client/dist/_nuxt/96682b4.js",
+   "sha256": "ac3c5639979c46e43722e6921a1244f0c509db0f46124367f7a1b45fe0efc935",
+   "bytes": 7860
+  },
+  {
+   "path": "client/dist/_nuxt/96e56f2.js",
+   "sha256": "f2032add6a46134c5a2119a96f12a1358b7cf48fc6a950944edd1507ddfab355",
+   "bytes": 6575
+  },
+  {
+   "path": "client/dist/_nuxt/97041d4.js",
+   "sha256": "0978cae9c2709494dc48b3a2462465ff69da97e106994cb402c1aa232f5641b0",
+   "bytes": 6307
+  },
+  {
+   "path": "client/dist/_nuxt/9bc3f42.js",
+   "sha256": "54bb370843212e7e61a652cc4d8badb5a1f4dd12506e328deb916a1020776301",
+   "bytes": 75116
+  },
+  {
+   "path": "client/dist/_nuxt/9c5a6ee.js",
+   "sha256": "5923989939f88bcb74cda05f9b3543778d548523d6ec249bf55a4f58ba50fc19",
+   "bytes": 3772
+  },
+  {
+   "path": "client/dist/_nuxt/9cdec9d.js",
+   "sha256": "66885121ee6b85320383e22d9125bbc196d07ff357d5b55091fd9a386a4dbf20",
+   "bytes": 11344
+  },
+  {
+   "path": "client/dist/_nuxt/9dc8fb5.js",
+   "sha256": "765071fcf007e2821163fe68d5d34be542ae85ad245f1e51f34a53cdbc8670cd",
+   "bytes": 10941
+  },
+  {
+   "path": "client/dist/_nuxt/9e2951a.js",
+   "sha256": "f294cdacefee6ab50294731147596c629493e47a83d02c52a97e16534d99562e",
+   "bytes": 61943
+  },
+  {
+   "path": "client/dist/_nuxt/9e2dd72.js",
+   "sha256": "206580965a1dc46258d7c90385fe94d43b23ef5ef098cbdcb65b0a514bd0ffec",
+   "bytes": 73714
+  },
+  {
+   "path": "client/dist/_nuxt/LICENSES",
+   "sha256": "80f843de4e62c95f6e0c3c96f38b7a8539c7370eec5f068041fe2fb991e11847",
+   "bytes": 3369
+  },
+  {
+   "path": "client/dist/_nuxt/a000f3c.js",
+   "sha256": "b40486e5b3d9e1bdfa8867ca9fb9c1e527f14b3a1c3898c4f67fe9fe0f63682c",
+   "bytes": 17904
+  },
+  {
+   "path": "client/dist/_nuxt/a3b19fc.js",
+   "sha256": "536af4e1a3996c2fc80778b78f5d7c184bc048696f388bdc539443f35b6e8288",
+   "bytes": 10777
+  },
+  {
+   "path": "client/dist/_nuxt/a4f6572.js",
+   "sha256": "a7bfb7295a0b252a5b77e17c50d93d96830cdc36c32bb3052979f26bb393c49b",
+   "bytes": 59679
+  },
+  {
+   "path": "client/dist/_nuxt/a6f2335.js",
+   "sha256": "ff3a7e79e24201d89540866a11734654790438ce0520ffca5531a27a6319ae0f",
+   "bytes": 26839
+  },
+  {
+   "path": "client/dist/_nuxt/a9d0344.js",
+   "sha256": "4af83741222a58126bc117613b333e08b08df8ee2f2d94bd6162a5233a4cc48b",
+   "bytes": 1833
+  },
+  {
+   "path": "client/dist/_nuxt/aa5f80e.js",
+   "sha256": "401e9dd5cc1d96ffd3f826310e526aa25131e8bf7e33827eb8b8c253f6d61af4",
+   "bytes": 9225
+  },
+  {
+   "path": "client/dist/_nuxt/ada06a6.js",
+   "sha256": "8a84c11d34d0c5ddf7833c46ab3a91209ea5482068d8a4336c5c9b3d35b3ce8d",
+   "bytes": 6081
+  },
+  {
+   "path": "client/dist/_nuxt/adadf69.js",
+   "sha256": "a35ac9eb40aa8685896fd35b23cf169907104714a64e97181ff0b5bb3997ca08",
+   "bytes": 5867
+  },
+  {
+   "path": "client/dist/_nuxt/af217ce.js",
+   "sha256": "eef2e35837cbf99c0638a3a1017d966550f1f0266b46a033f25d153cc22c1d3c",
+   "bytes": 34192
+  },
+  {
+   "path": "client/dist/_nuxt/b076d01.js",
+   "sha256": "88b309324d38c8f2ce9d94688935f60358f442bc2e6adb15351ad393214b87fd",
+   "bytes": 8726
+  },
+  {
+   "path": "client/dist/_nuxt/b112c39.js",
+   "sha256": "a7055af422bbc5111ffbf937dc8edf87039ade7bec1fdda6951b993a3e410b9b",
+   "bytes": 26299
+  },
+  {
+   "path": "client/dist/_nuxt/b13350e.js",
+   "sha256": "80615b7a7b08af3a27b5051654d44b032d60e38c6c2ec1f226c258e2eda6c0c4",
+   "bytes": 8536
+  },
+  {
+   "path": "client/dist/_nuxt/b1ed9c9.js",
+   "sha256": "5a1632228fa663e8251976613f4546d4c1dd4d616654d3f44bc1438ac339014b",
+   "bytes": 5219
+  },
+  {
+   "path": "client/dist/_nuxt/b2a5b20.js",
+   "sha256": "93d1d6bd5dc5dd8a0f6fc0fd419faa6eafe7e5401d704f02e6c6e98a22421b25",
+   "bytes": 3539
+  },
+  {
+   "path": "client/dist/_nuxt/b35021e.js",
+   "sha256": "f313e046a4f5ff5480dd7eee564eb9d7d4e744ca1aeb6a4872b3254311cec50c",
+   "bytes": 2168
+  },
+  {
+   "path": "client/dist/_nuxt/b366283.js",
+   "sha256": "00937dd7a89f792ca7cbd2218643a298bf297d58494480ed3652edbf80500233",
+   "bytes": 6199
+  },
+  {
+   "path": "client/dist/_nuxt/b67df36.js",
+   "sha256": "9851687cd3f81dab42eb3cb53825babf6b78b53276159b9d58bf687b9be94584",
+   "bytes": 2954
+  },
+  {
+   "path": "client/dist/_nuxt/b7d3b51.js",
+   "sha256": "34833ec5b2a7218bec5c7f40411d6589b1be219ab98ff8428ab83d86ed6dd2cd",
+   "bytes": 7618
+  },
+  {
+   "path": "client/dist/_nuxt/b7dffa3.js",
+   "sha256": "c946a44159f758da0d00f84dc814471e09bfce25c95a9ccf3630d6cc892bbec8",
+   "bytes": 17551
+  },
+  {
+   "path": "client/dist/_nuxt/ba26c97.js",
+   "sha256": "95ee365fc17681d35c850228d20f6e656982e0adae57c3620318da93ad86aca4",
+   "bytes": 2315
+  },
+  {
+   "path": "client/dist/_nuxt/bb22b1c.js",
+   "sha256": "89357a535e6630cea990b6a9f0983afd9986b6474431fc1fbd6a75fa2f7ee39d",
+   "bytes": 42994
+  },
+  {
+   "path": "client/dist/_nuxt/bbda6a2.js",
+   "sha256": "7d3b751dd0fc3425265c87a59c4bc8c205784a203937f66f7a560c2d35dbd0d6",
+   "bytes": 71414
+  },
+  {
+   "path": "client/dist/_nuxt/bcc19aa.js",
+   "sha256": "035862c6f2b947bb7f0e868da5e7d2ef34c96475970efcb3eb4b3380153a3111",
+   "bytes": 20510
+  },
+  {
+   "path": "client/dist/_nuxt/be85cdf.js",
+   "sha256": "c77c723dc76c9bfcd89a42c9f51cce3293e341b3d67ec22ab5a21f4b8e6faf5d",
+   "bytes": 8011
+  },
+  {
+   "path": "client/dist/_nuxt/beddb91.js",
+   "sha256": "9daa296c99f7c1acd4c2e44c401bfe3e9bbeba6c831d105750125bea56bb51c7",
+   "bytes": 21746
+  },
+  {
+   "path": "client/dist/_nuxt/c17e6b0.js",
+   "sha256": "9503aa9f696810512f6b9ab17f3621741577760568c0e5f9de7e2bb55aeab565",
+   "bytes": 23919
+  },
+  {
+   "path": "client/dist/_nuxt/c2a6f0a.js",
+   "sha256": "29669acecaee77717c3954a3b8590ae597b0e220c427aea5c5d8cd93d2433375",
+   "bytes": 62101
+  },
+  {
+   "path": "client/dist/_nuxt/c33f358.js",
+   "sha256": "38ee02f5bfc1755fada36889b647eaeff82480ca3cd3f70edaf2bac27c12d104",
+   "bytes": 15108
+  },
+  {
+   "path": "client/dist/_nuxt/c54b86d.js",
+   "sha256": "901de387c1dd9eb24dd0d360981f2a080aeb4f90bf981c594574419caf4913b2",
+   "bytes": 11597
+  },
+  {
+   "path": "client/dist/_nuxt/c5cfd0a.js",
+   "sha256": "58312be732279e48e43a81e56886f4f1002fdfe047e8438e8fd2565aa5402378",
+   "bytes": 9709
+  },
+  {
+   "path": "client/dist/_nuxt/c79b08f.js",
+   "sha256": "6361a34e6b7e452b6c2432bbd587166eed913bd647f7efb700cf2c8a29696993",
+   "bytes": 27925
+  },
+  {
+   "path": "client/dist/_nuxt/c7a90f6.js",
+   "sha256": "40eaf282f2ef35f5215b4966bb09312645a05021552f6ce5b2c330999572fb6d",
+   "bytes": 105
+  },
+  {
+   "path": "client/dist/_nuxt/cc056e1.js",
+   "sha256": "6048dcfff52e3d74776b0f12b00c112965ce3b9289f6442c67f8d01f50ab1c68",
+   "bytes": 1380708
+  },
+  {
+   "path": "client/dist/_nuxt/cdaeacd.js",
+   "sha256": "9cdecb6bf3a33cec41a49083b21f9d890a7094a271db19c7c26e505a5612aa64",
+   "bytes": 447
+  },
+  {
+   "path": "client/dist/_nuxt/ce6867d.js",
+   "sha256": "5f92b9b1e1da747f0379b3a5b6971b43c554fd1bfd689c6d4dfb7af0cd44b416",
+   "bytes": 40479
+  },
+  {
+   "path": "client/dist/_nuxt/d01e4c1.js",
+   "sha256": "9a77c1214582d155988e0250570e17c96ca716a575e263c21f5f0cad82378627",
+   "bytes": 7194
+  },
+  {
+   "path": "client/dist/_nuxt/d3c5c1f.js",
+   "sha256": "54f37bd19efadc2dbe9961b06a209291c5bb591c2df7c38cfeaa9d6d481a717a",
+   "bytes": 11256
+  },
+  {
+   "path": "client/dist/_nuxt/d461368.js",
+   "sha256": "7172580d6ea44cef4235f4bd58b90f64d79d2fca6f5c1688c8fcfc26212bfcb6",
+   "bytes": 9253
+  },
+  {
+   "path": "client/dist/_nuxt/d48f553.js",
+   "sha256": "478b565319f940ab9d2c7b245fb4e3fa2da5824ca0dc252eb80e64905c471acb",
+   "bytes": 5522
+  },
+  {
+   "path": "client/dist/_nuxt/d508cc2.js",
+   "sha256": "93917f1c74887e259ab1db25b72e1cb6e25c5c61564e128f38ae44a36207a41a",
+   "bytes": 22795
+  },
+  {
+   "path": "client/dist/_nuxt/d8f6e03.js",
+   "sha256": "7ee6521645e41283c21e74146d4d00e1ab07ffede045f7f06114192c4d7470ad",
+   "bytes": 12855
+  },
+  {
+   "path": "client/dist/_nuxt/d99c111.js",
+   "sha256": "8c12b8f1042415341bda9b36777d87d7b660a1b62b001bc80279496536310974",
+   "bytes": 3037
+  },
+  {
+   "path": "client/dist/_nuxt/dabb1d7.js",
+   "sha256": "2abce1ac13d8070e237dccfdd77517d1163a0164ced597d8da08990c036990c9",
+   "bytes": 805
+  },
+  {
+   "path": "client/dist/_nuxt/dae6fde.js",
+   "sha256": "30bbeef605ef93a0c8d79a0eefe777866a65e627b1cf6f374999221bc5fd9bd6",
+   "bytes": 658
+  },
+  {
+   "path": "client/dist/_nuxt/dc99485.js",
+   "sha256": "936e6ad049cfa3ead6981caaaeba2a2a09a35dc11e58a68ab8eb9740ea255e80",
+   "bytes": 26211
+  },
+  {
+   "path": "client/dist/_nuxt/dcabece.js",
+   "sha256": "ec7143873b84acde9b175923a5efa3c29d3b5ed3f303445f93f0b0e5f7460934",
+   "bytes": 6145
+  },
+  {
+   "path": "client/dist/_nuxt/dd082d2.js",
+   "sha256": "98f18f0bfbf78b10c8f1b4073c1b4933a95dd85e2a007ae646b11262d3aaeef2",
+   "bytes": 7222
+  },
+  {
+   "path": "client/dist/_nuxt/dd4e1f0.js",
+   "sha256": "b6be184c75bff23096a57810dc591553a8f6e82ec2899c8be246b5f8f864bc7e",
+   "bytes": 22934
+  },
+  {
+   "path": "client/dist/_nuxt/de5fd27.js",
+   "sha256": "8bd58a2388d89763c4fa3c095c86d0b66063816749bf8c5e968207d145b02356",
+   "bytes": 567
+  },
+  {
+   "path": "client/dist/_nuxt/e3ee918.js",
+   "sha256": "164d1116ea34e61a372f93be7d67e1435db6438214f9af63855847ff9ebf14b8",
+   "bytes": 76893
+  },
+  {
+   "path": "client/dist/_nuxt/e555591.js",
+   "sha256": "d81742084a39a1246fda42807471ed6ba65ca55dde5fa3399a7ec3705f17d452",
+   "bytes": 88035
+  },
+  {
+   "path": "client/dist/_nuxt/e6ef9ec.js",
+   "sha256": "7447259919fa98d42ea999630b190585fa6dabef5190f968de7bad8ce2e9f503",
+   "bytes": 69308
+  },
+  {
+   "path": "client/dist/_nuxt/ec1fe5e.js",
+   "sha256": "8e6bad6cd1eb006914d40342e668ff6c3b82b1cb5d76d64ae442186032737c77",
+   "bytes": 20112
+  },
+  {
+   "path": "client/dist/_nuxt/ec69d45.js",
+   "sha256": "552056b5726a7d811bf5f652a0725cee60757754d94e39d70e80f1336352a35c",
+   "bytes": 7888
+  },
+  {
+   "path": "client/dist/_nuxt/ecf7cec.js",
+   "sha256": "7b14a4cc9ae0cee6df20d23befee6b2cec99052836b35d79572d8ee496bef69f",
+   "bytes": 74606
+  },
+  {
+   "path": "client/dist/_nuxt/ed8be92.js",
+   "sha256": "c94539a38f5fb3b8d0fe3ef1dc7ab51f06b160109421fb55dec467b72342fa7c",
+   "bytes": 6033
+  },
+  {
+   "path": "client/dist/_nuxt/edac674.js",
+   "sha256": "f94ad46e956affa0313874acc182f9268a70cd7c10116dcec687f9e1d4c68cde",
+   "bytes": 10045
+  },
+  {
+   "path": "client/dist/_nuxt/ef507e2.js",
+   "sha256": "0e851f3db5ab7f4244e895406d041bcb91d0bc867c785cd24346ae83e3f025ce",
+   "bytes": 5088
+  },
+  {
+   "path": "client/dist/_nuxt/ef707de.js",
+   "sha256": "989048be1099500235425e56fc677ce836034c484d3e18dedee507617988e6eb",
+   "bytes": 12211
+  },
+  {
+   "path": "client/dist/_nuxt/f0d9e99.js",
+   "sha256": "e17eb9411009e498f4b64e2f5d1dd0b2c7aa92c6582b0085330827092fefd7da",
+   "bytes": 1122
+  },
+  {
+   "path": "client/dist/_nuxt/f13f856.js",
+   "sha256": "6c337eed430441dd5e91decd0caf967e0ab1c1fc9611050e2c662e2694655878",
+   "bytes": 4128
+  },
+  {
+   "path": "client/dist/_nuxt/f151a3f.js",
+   "sha256": "b49706aee96cfc8e2d7c54c0709a02584bdc34155a88ba242caf9752dae8ac56",
+   "bytes": 21982
+  },
+  {
+   "path": "client/dist/_nuxt/f2517d7.js",
+   "sha256": "6af10499593c740bc4deb867df1b013b88ffda3d66cb54490af6ff96b255e1ba",
+   "bytes": 526702
+  },
+  {
+   "path": "client/dist/_nuxt/fa3a2a0.js",
+   "sha256": "72a15af42aa1eb5031e9332daca9d6a63896511aee1c8e56c8b52622b3aa9fb7",
+   "bytes": 21902
+  },
+  {
+   "path": "client/dist/_nuxt/fb60e31.js",
+   "sha256": "fcf06681f0b3ed8588e9ade0006e0547d69756eb95fa377c79be6f9e44944594",
+   "bytes": 86092
+  },
+  {
+   "path": "client/dist/_nuxt/fcba546.js",
+   "sha256": "efcb9dfeb12a594bc491a2e79d25d913f03717c31a971e429a4d067e86ee62e0",
+   "bytes": 40636
+  },
+  {
+   "path": "client/dist/_nuxt/fd5efb6.js",
+   "sha256": "a758581ae9c6f7fe2de51dfbdc9318fa2d0deb4a86c2ee0acf7cddff1517aa42",
+   "bytes": 20319
+  },
+  {
+   "path": "client/dist/_nuxt/fdb6f1f.js",
+   "sha256": "203062a4e681c46a1ca7c9ae206ccbb94de25cea92d8c27a174e8053b14fb538",
+   "bytes": 99972
+  },
+  {
+   "path": "client/dist/_nuxt/fdf17e3.js",
+   "sha256": "35f26c2bbd86bb380f8535e28aec0aba96d823b504ae9e1a095c6c3eefc5b5bb",
+   "bytes": 26358
+  },
+  {
+   "path": "client/dist/_nuxt/fec875d.js",
+   "sha256": "2af4d9ea7fcfe1782bad2c1b4834d86466fd2513f33881915936f194b598f590",
+   "bytes": 3156
+  },
+  {
+   "path": "client/dist/_nuxt/ff10626.js",
+   "sha256": "30ffc1904434c30af258d95e3e68fed7264bae42273b1f2dcbc284e06df16526",
+   "bytes": 5223
+  },
+  {
+   "path": "client/dist/_nuxt/ffc75ad.js",
+   "sha256": "bf51956691ef6a02e86c63e4e663e7a511920ba2cddda33e510e0cb697303655",
+   "bytes": 70629
+  },
+  {
+   "path": "client/dist/_nuxt/fonts/MaterialSymbolsRounded.dae4c83.woff2",
+   "sha256": "02593ed5d9160c2299a447fd950dc8aeb85aef24d1c22040480f8d6d663f49d0",
+   "bytes": 426732
+  },
+  {
+   "path": "client/dist/_nuxt/fonts/SourceSansPro-Light.e7208e0.ttf",
+   "sha256": "7a7c2fba49f03d651268f0afcde934af7e1d2bef57787f8ca3f44f0064ff7ef8",
+   "bytes": 246624
+  },
+  {
+   "path": "client/dist/_nuxt/fonts/SourceSansPro-Regular.47dbe58.ttf",
+   "sha256": "e0acaced3f5686390c4c2ed8d3b447c725660252d1a20a71fdab5110a435c463",
+   "bytes": 248132
+  },
+  {
+   "path": "client/dist/_nuxt/fonts/SourceSansPro-SemiBold.c1b4f41.ttf",
+   "sha256": "c263e4612b3cf54dc5ba91c086e10aa60756fe6cda2cdf2494ed616124452eae",
+   "bytes": 247892
+  },
+  {
+   "path": "client/dist/_nuxt/fonts/UbuntuMono-Regular.c8ca9c5.ttf",
+   "sha256": "3b83b9ca3a1186b4bf8fbcbc8078b360bdb78a77a859f8eeabc9b14fb165da9a",
+   "bytes": 189892
+  },
+  {
+   "path": "client/dist/_nuxt/fonts/absicons.25aa078.ttf",
+   "sha256": "cf2a0a7b78d9c6e8ed69670f7f1ef7f444916c047200dab8587ccc56854315b5",
+   "bytes": 5348
+  },
+  {
+   "path": "client/dist/_nuxt/fonts/absicons.b1a6dd1.woff",
+   "sha256": "6d2944687dad39c8ec21031b48acf7d284fc4f4d55b92c72bd217b20191b7e08",
+   "bytes": 5424
+  },
+  {
+   "path": "client/dist/_nuxt/fonts/absicons.d8367ca.eot",
+   "sha256": "d3de0dbd7085a1b9cd88757b75e083c92dbf7dfdf510ec1d50969a96514b18a1",
+   "bytes": 5516
+  },
+  {
+   "path": "client/dist/_nuxt/img/absicons.49dc9ff.svg",
+   "sha256": "2a09097c685ca24b93b495e187e12e9508121f5708f1cd941a2f1e4e3030a636",
+   "bytes": 13228
+  },
+  {
+   "path": "client/dist/_nuxt/img/icon.d3d4aef.svg",
+   "sha256": "560baf46422e3ff516d249b449bd331d6b257f1099a130150e10845a8c922a69",
+   "bytes": 2458
+  },
+  {
+   "path": "client/dist/_nuxt/img/wood_default.6d366e7.jpg",
+   "sha256": "6b7471156e1e84db9f801e2080c3eee66ef54c7b42b9973337aec4fd05d4550c",
+   "bytes": 116707
+  },
+  {
+   "path": "client/dist/_nuxt/manifest.2f7e41c6.json",
+   "sha256": "33ee44b18eda7ec4b2784df60b6fdc350d03c9f8efdfc0ab0d7dd2b20ef0a8b1",
+   "bytes": 416
+  },
+  {
+   "path": "client/dist/account/index.html",
+   "sha256": "5ea891c98cb3cda10f09988c192c872ae46a008839a08271f89d1322eb26d0e4",
+   "bytes": 4136
+  },
+  {
+   "path": "client/dist/batch/index.html",
+   "sha256": "5ea891c98cb3cda10f09988c192c872ae46a008839a08271f89d1322eb26d0e4",
+   "bytes": 4136
+  },
+  {
+   "path": "client/dist/book_placeholder.jpg",
+   "sha256": "963dae4e7550dfb83e3f7e2886f151d0f7560edd220990a6c6efb1ea557d182a",
+   "bytes": 107910
+  },
+  {
+   "path": "client/dist/config/api-keys/index.html",
+   "sha256": "5ea891c98cb3cda10f09988c192c872ae46a008839a08271f89d1322eb26d0e4",
+   "bytes": 4136
+  },
+  {
+   "path": "client/dist/config/authentication/index.html",
+   "sha256": "5ea891c98cb3cda10f09988c192c872ae46a008839a08271f89d1322eb26d0e4",
+   "bytes": 4136
+  },
+  {
+   "path": "client/dist/config/backups/index.html",
+   "sha256": "5ea891c98cb3cda10f09988c192c872ae46a008839a08271f89d1322eb26d0e4",
+   "bytes": 4136
+  },
+  {
+   "path": "client/dist/config/email/index.html",
+   "sha256": "5ea891c98cb3cda10f09988c192c872ae46a008839a08271f89d1322eb26d0e4",
+   "bytes": 4136
+  },
+  {
+   "path": "client/dist/config/index.html",
+   "sha256": "5ea891c98cb3cda10f09988c192c872ae46a008839a08271f89d1322eb26d0e4",
+   "bytes": 4136
+  },
+  {
+   "path": "client/dist/config/item-metadata-utils/custom-metadata-providers/index.html",
+   "sha256": "5ea891c98cb3cda10f09988c192c872ae46a008839a08271f89d1322eb26d0e4",
+   "bytes": 4136
+  },
+  {
+   "path": "client/dist/config/item-metadata-utils/genres/index.html",
+   "sha256": "5ea891c98cb3cda10f09988c192c872ae46a008839a08271f89d1322eb26d0e4",
+   "bytes": 4136
+  },
+  {
+   "path": "client/dist/config/item-metadata-utils/index.html",
+   "sha256": "5ea891c98cb3cda10f09988c192c872ae46a008839a08271f89d1322eb26d0e4",
+   "bytes": 4136
+  },
+  {
+   "path": "client/dist/config/item-metadata-utils/tags/index.html",
+   "sha256": "5ea891c98cb3cda10f09988c192c872ae46a008839a08271f89d1322eb26d0e4",
+   "bytes": 4136
+  },
+  {
+   "path": "client/dist/config/libraries/index.html",
+   "sha256": "5ea891c98cb3cda10f09988c192c872ae46a008839a08271f89d1322eb26d0e4",
+   "bytes": 4136
+  },
+  {
+   "path": "client/dist/config/log/index.html",
+   "sha256": "5ea891c98cb3cda10f09988c192c872ae46a008839a08271f89d1322eb26d0e4",
+   "bytes": 4136
+  },
+  {
+   "path": "client/dist/config/notifications/index.html",
+   "sha256": "5ea891c98cb3cda10f09988c192c872ae46a008839a08271f89d1322eb26d0e4",
+   "bytes": 4136
+  },
+  {
+   "path": "client/dist/config/rss-feeds/index.html",
+   "sha256": "5ea891c98cb3cda10f09988c192c872ae46a008839a08271f89d1322eb26d0e4",
+   "bytes": 4136
+  },
+  {
+   "path": "client/dist/config/sessions/index.html",
+   "sha256": "5ea891c98cb3cda10f09988c192c872ae46a008839a08271f89d1322eb26d0e4",
+   "bytes": 4136
+  },
+  {
+   "path": "client/dist/config/stats/index.html",
+   "sha256": "5ea891c98cb3cda10f09988c192c872ae46a008839a08271f89d1322eb26d0e4",
+   "bytes": 4136
+  },
+  {
+   "path": "client/dist/config/users/index.html",
+   "sha256": "5ea891c98cb3cda10f09988c192c872ae46a008839a08271f89d1322eb26d0e4",
+   "bytes": 4136
+  },
+  {
+   "path": "client/dist/favicon.ico",
+   "sha256": "9b9fefaac67efc160014bb8939f5e40ee219023c0b17cc416d2add2ec2dc15b6",
+   "bytes": 1411
+  },
+  {
+   "path": "client/dist/fonts/MaterialSymbolsRounded.woff2",
+   "sha256": "02593ed5d9160c2299a447fd950dc8aeb85aef24d1c22040480f8d6d663f49d0",
+   "bytes": 426732
+  },
+  {
+   "path": "client/dist/fonts/Source_Sans_Pro/OFL.txt",
+   "sha256": "8ce06420e0277f1b28f514473263688414965ffdc13c3de4f1f0547a6d45f10b",
+   "bytes": 4420
+  },
+  {
+   "path": "client/dist/fonts/Source_Sans_Pro/SourceSansPro-Light.ttf",
+   "sha256": "7a7c2fba49f03d651268f0afcde934af7e1d2bef57787f8ca3f44f0064ff7ef8",
+   "bytes": 246624
+  },
+  {
+   "path": "client/dist/fonts/Source_Sans_Pro/SourceSansPro-Regular.ttf",
+   "sha256": "e0acaced3f5686390c4c2ed8d3b447c725660252d1a20a71fdab5110a435c463",
+   "bytes": 248132
+  },
+  {
+   "path": "client/dist/fonts/Source_Sans_Pro/SourceSansPro-SemiBold.ttf",
+   "sha256": "c263e4612b3cf54dc5ba91c086e10aa60756fe6cda2cdf2494ed616124452eae",
+   "bytes": 247892
+  },
+  {
+   "path": "client/dist/fonts/Ubuntu_Mono/UFL.txt",
+   "sha256": "2f0015108d68627bd788d313f529c21ff4da2c2c42a5e1f3883acc83480f9002",
+   "bytes": 4673
+  },
+  {
+   "path": "client/dist/fonts/Ubuntu_Mono/UbuntuMono-Regular.ttf",
+   "sha256": "3b83b9ca3a1186b4bf8fbcbc8078b360bdb78a77a859f8eeabc9b14fb165da9a",
+   "bytes": 189892
+  },
+  {
+   "path": "client/dist/fonts/absicons/absicons.eot",
+   "sha256": "d3de0dbd7085a1b9cd88757b75e083c92dbf7dfdf510ec1d50969a96514b18a1",
+   "bytes": 5516
+  },
+  {
+   "path": "client/dist/fonts/absicons/absicons.svg",
+   "sha256": "2a09097c685ca24b93b495e187e12e9508121f5708f1cd941a2f1e4e3030a636",
+   "bytes": 13228
+  },
+  {
+   "path": "client/dist/fonts/absicons/absicons.ttf",
+   "sha256": "cf2a0a7b78d9c6e8ed69670f7f1ef7f444916c047200dab8587ccc56854315b5",
+   "bytes": 5348
+  },
+  {
+   "path": "client/dist/fonts/absicons/absicons.woff",
+   "sha256": "6d2944687dad39c8ec21031b48acf7d284fc4f4d55b92c72bd217b20191b7e08",
+   "bytes": 5424
+  },
+  {
+   "path": "client/dist/icon.svg",
+   "sha256": "560baf46422e3ff516d249b449bd331d6b257f1099a130150e10845a8c922a69",
+   "bytes": 2458
+  },
+  {
+   "path": "client/dist/icon192.png",
+   "sha256": "f84f31434f4e0c4b4527229574f0c947a443431d94403cd74ce417b566b6a6f3",
+   "bytes": 6439
+  },
+  {
+   "path": "client/dist/icon48.png",
+   "sha256": "8e16c33c13bc95fefc613630bc738e5afedf31714201bdfb89c96f6f9459cc6b",
+   "bytes": 1212
+  },
+  {
+   "path": "client/dist/icon64.png",
+   "sha256": "349c825c603bc804c7c4009483e1479dd631d78b44f0ec3671803c69e8443130",
+   "bytes": 2722
+  },
+  {
+   "path": "client/dist/index.html",
+   "sha256": "5ea891c98cb3cda10f09988c192c872ae46a008839a08271f89d1322eb26d0e4",
+   "bytes": 4136
+  },
+  {
+   "path": "client/dist/ios_icon.png",
+   "sha256": "ff08eeaa38b54bdb542817f86a2908f623c59aab3b127795d903ed61d73d98d6",
+   "bytes": 33633
+  },
+  {
+   "path": "client/dist/libarchive/wasm-gen/libarchive.js",
+   "sha256": "b690b218bf706d0ecbdbbebf484efc3c220d9ecca5400c9e13d2f2fcff624500",
+   "bytes": 119100
+  },
+  {
+   "path": "client/dist/libarchive/wasm-gen/libarchive.wasm",
+   "sha256": "1d942643025444dbac71bec0f5228f87e071f6c189375771b10f9e38a5b040d8",
+   "bytes": 896488
+  },
+  {
+   "path": "client/dist/libarchive/worker-bundle.js",
+   "sha256": "6d877180bf0cfcb96e2f0fa04df0a562ca6e94be95b96d40d533628441023890",
+   "bytes": 86588
+  },
+  {
+   "path": "client/dist/libs/marked/LICENSE",
+   "sha256": "dd923de9769808b2820f68a2ea9d90b62d9348709e13ee95c234e4acc6d3ee09",
+   "bytes": 2941
+  },
+  {
+   "path": "client/dist/libs/marked/index.js",
+   "sha256": "af7542959c115fc26ac9fe16304ea394c45a07b0cffd2d5947de01315d9fd816",
+   "bytes": 47939
+  },
+  {
+   "path": "client/dist/login/index.html",
+   "sha256": "5ea891c98cb3cda10f09988c192c872ae46a008839a08271f89d1322eb26d0e4",
+   "bytes": 4136
+  },
+  {
+   "path": "client/dist/oops/index.html",
+   "sha256": "5ea891c98cb3cda10f09988c192c872ae46a008839a08271f89d1322eb26d0e4",
+   "bytes": 4136
+  },
+  {
+   "path": "client/dist/robots.txt",
+   "sha256": "6b2e90e50ef8b070bd8eaa058ebf49befd7b26d496f3c4549ba637d031fdf685",
+   "bytes": 27
+  },
+  {
+   "path": "client/dist/sw.js",
+   "sha256": "8dd7aa98304d2bf0a76aabaf4e17c7c7472cbb2a28293c32854ad96b52568014",
+   "bytes": 3575
+  },
+  {
+   "path": "client/dist/textures/wood_default.jpg",
+   "sha256": "6b7471156e1e84db9f801e2080c3eee66ef54c7b42b9973337aec4fd05d4550c",
+   "bytes": 116707
+  },
+  {
+   "path": "client/dist/upload/index.html",
+   "sha256": "5ea891c98cb3cda10f09988c192c872ae46a008839a08271f89d1322eb26d0e4",
+   "bytes": 4136
+  },
+  {
+   "path": "client/static/sw.js",
+   "sha256": "8dd7aa98304d2bf0a76aabaf4e17c7c7472cbb2a28293c32854ad96b52568014",
+   "bytes": 3575
+  }
+ ],
+ "total_bytes": 357152173
+}

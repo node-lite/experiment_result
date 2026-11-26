@@ -1,0 +1,22 @@
+{
+ "schema_version": 1,
+ "view_key": "230e740499ef8298",
+ "profile_id": "swesmith/caolan__async.23dbf76a",
+ "safe_profile_id": "caolan__async.23dbf76a",
+ "commit": "23dbf76aeb04c7c3dd56276115b277e3fa9dd5cc",
+ "node_version": "18",
+ "package_manager": "npm",
+ "package_manager_version": null,
+ "install_commands": [
+  "npm install"
+ ],
+ "install_ms": 4018.353641964495,
+ "roots": [
+  {
+   "root": ".",
+   "node_modules_bytes": 79875739
+  }
+ ],
+ "overlay": [],
+ "total_bytes": 79875739
+}

@@ -1,0 +1,3 @@
+comparison,old_makespan_s,new_makespan_s,speedup
+"P3 (old, no reuse) -> P3-R",639.294478614,240.87689422,2.6540298964088826
+"P4 (old, no reuse) -> P6 (reuse)",582.377165616,223.034791816,2.611149412493686

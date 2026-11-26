@@ -1,0 +1,5 @@
+{
+ "hostname": "hydu8x5090gpu",
+ "cpu_count": 384,
+ "note": "single worker, no cgroup/bandwidth limits"
+}

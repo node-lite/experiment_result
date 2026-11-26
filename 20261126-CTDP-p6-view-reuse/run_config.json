@@ -1,0 +1,16 @@
+{
+ "seed": 20261126,
+ "methods": [
+  "P0-R",
+  "P2-R",
+  "P3-R",
+  "P6"
+ ],
+ "tasks": 30,
+ "profiles": 8,
+ "view_capacity": 8,
+ "background_workers": 2,
+ "p5_r": "NOT RUN",
+ "full": "NOT RUN",
+ "cas": "pre-populated public artifact store"
+}

@@ -1,0 +1,22 @@
+{
+ "schema_version": 1,
+ "view_key": "906aece67ab61b01",
+ "profile_id": "swesmith/iamkun__dayjs.c8a26460",
+ "safe_profile_id": "iamkun__dayjs.c8a26460",
+ "commit": "c8a26460d89a2ee9a7d3b9cafa124ea856ee883f",
+ "node_version": "18",
+ "package_manager": "npm",
+ "package_manager_version": null,
+ "install_commands": [
+  "npm install"
+ ],
+ "install_ms": 13977.781391702592,
+ "roots": [
+  {
+   "root": ".",
+   "node_modules_bytes": 185440715
+  }
+ ],
+ "overlay": [],
+ "total_bytes": 185440715
+}

@@ -1,0 +1,22 @@
+{
+ "schema_version": 1,
+ "view_key": "7764c5a8c6539034",
+ "profile_id": "swesmith/websockets__ws.726c3732",
+ "safe_profile_id": "websockets__ws.726c3732",
+ "commit": "726c3732b3e5319219ed73cac4826fd36917e2e1",
+ "node_version": "18",
+ "package_manager": "npm",
+ "package_manager_version": null,
+ "install_commands": [
+  "npm install"
+ ],
+ "install_ms": 2121.6976325958967,
+ "roots": [
+  {
+   "root": ".",
+   "node_modules_bytes": 45310481
+  }
+ ],
+ "overlay": [],
+ "total_bytes": 45310481
+}
