@@ -1,0 +1,8 @@
+{
+ "correctness": true,
+ "overlap": true,
+ "strong_baselines": false,
+ "p5": false,
+ "full": false,
+ "gate": "PARTIAL"
+}

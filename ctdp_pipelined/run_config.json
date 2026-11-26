@@ -1,0 +1,18 @@
+{
+ "seed": 20261126,
+ "methods": [
+  "P0",
+  "P1",
+  "P2",
+  "P3",
+  "P4"
+ ],
+ "p5": "NOT RUN",
+ "tasks": 30,
+ "foreground_slots": 1,
+ "prefetch_workers": 2,
+ "lookahead": "all-known profiles, first task priority",
+ "cache": "per-run empty native cache; CTDP CAS pre-populated as public artifact store",
+ "time_boundary": "run start -> last bg job + cleanup",
+ "capacity": null
+}
