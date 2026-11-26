@@ -1,7 +1,7 @@
 import csv, hashlib, json, shutil, tarfile
 from pathlib import Path
 BASE=Path('/mnt/Data/xingkun/node-lite/rg_cdb')
-DEST=Path('/mnt/Data/xingkun/node-lite/experiment_result/resource_graph_costdb')
+DEST=Path('/mnt/Data/xingkun/node-lite/experiment_result/20261126-components-speedup-test')
 CTDP_EXP=BASE/'code'
 
 def sha(p):
@@ -149,7 +149,7 @@ with open(DEST/'protocol_changes.jsonl','w') as f:
       {'change':'CostDB calibration reused Phase 4 prior','reason':'本轮未重新校准'}]:
         f.write(json.dumps(x)+'\n')
 (DEST/'reproduction.md').write_text('# Reproduction\n\n## 1. View/context\n`views/` 由 `code/prep_views2.py` 生成（真实 CTDP M 安装）；`ctdp-only` 与 `ctdp-async-out` 提供本地 CAS registry。\n\n## 2. Run\n```bash\ncd /mnt/Data/xingkun/node-lite/rg_cdb/code\npython3 precheck_tasks.py\npython3 run_experiments.py --seed 20261126 --capacity 2\n```\n\n## 3. Analyze\n```bash\npython3 analyze_rg.py\n.venv/bin/python figures_rg.py  # 或 /mnt/Data/xingkun/node-lite/ctdp_only/.venv/bin/python\npython3 report_rg.py\npython3 export_rg.py\n```\n\n## 4. Limits\nPilot only: 8 profiles, 30 tasks, 1 seed, capacity 2; no 100-pair repeats, 500-task, 3-seed Full.\n')
-(DEST/'README.md').write_text('# experiment_result/resource_graph_costdb\n\nPilot-only RG + CostDB experiments. See `final_report.md` and `analysis/`.\n\n- 8 profiles / 30 real SWE-smith tasks / 1 seed / capacity 2\n- RG0/RG1/RG2, C0–C4, A0–A3\n- Full (64 profiles / 500 tasks / 3 seeds / 100 pairs) NOT RUN; status PARTIAL.\n')
+(DEST/'README.md').write_text('# experiment_result/20261126-components-speedup-test\n\nPilot-only RG + CostDB experiments. See `final_report.md` and `analysis/`.\n\n- 8 profiles / 30 real SWE-smith tasks / 1 seed / capacity 2\n- RG0/RG1/RG2, C0–C4, A0–A3\n- Full (64 profiles / 500 tasks / 3 seeds / 100 pairs) NOT RUN; status PARTIAL.\n')
 # explicit NOT RUN / auxiliary files
 open(DEST/'pair_runs.jsonl','w').write(json.dumps({'status':'NOT RUN','reason':'Pilot only; 100 pairs x 3 independent repeats not executed; observed transitions are in transition_runs.jsonl'})+'\n')
 open(DEST/'costdb_calibration_runs.jsonl','w').write(json.dumps({'status':'NOT RUN','reason':'CostDB reused from Phase 4 frozen prior; no fresh calibration this round'})+'\n')
