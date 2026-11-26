@@ -1,0 +1,6 @@
+component,logical_bytes,block_bytes
+cas,3640212663,3695149056
+ctdp_native_cache,8251557691,9991696384
+b1_cache,4571731487,5568634880
+b2_cache,4572111465,5568983040
+m_fallback_cache,0,0

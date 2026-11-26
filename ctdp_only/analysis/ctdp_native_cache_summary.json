@@ -1,0 +1,65 @@
+[
+ {
+  "manager": "bun",
+  "variant": null,
+  "version": "1.2.18",
+  "status": "success",
+  "cache_bytes": 1270200274,
+  "cache_root": "/mnt/Data/xingkun/node-lite/ctdp_only/ctdp-out/native-cache/bun/1.2.18",
+  "imported": 469
+ },
+ {
+  "manager": "bun",
+  "variant": null,
+  "version": "1.3.7",
+  "status": "success",
+  "cache_bytes": 1813294094,
+  "cache_root": "/mnt/Data/xingkun/node-lite/ctdp_only/ctdp-out/native-cache/bun/1.3.7",
+  "imported": 1587
+ },
+ {
+  "manager": "npm",
+  "variant": null,
+  "version": "10.9.8",
+  "status": "success",
+  "cache_bytes": 997713,
+  "cache_root": "/mnt/Data/xingkun/node-lite/ctdp_only/ctdp-out/native-cache/npm/10.9.8",
+  "imported": 3545
+ },
+ {
+  "manager": "pnpm",
+  "variant": null,
+  "version": "9.15.0",
+  "status": "partial",
+  "cache_bytes": 0,
+  "cache_root": "/mnt/Data/xingkun/node-lite/ctdp_only/ctdp-out/native-cache/pnpm/9.15.0",
+  "imported": 0
+ },
+ {
+  "manager": "yarn",
+  "variant": "berry",
+  "version": "3.2.3",
+  "status": "success",
+  "cache_bytes": 352899723,
+  "cache_root": "/mnt/Data/xingkun/node-lite/ctdp_only/ctdp-out/native-cache/yarn-berry/3.2.3",
+  "imported": 3033
+ },
+ {
+  "manager": "yarn",
+  "variant": "berry",
+  "version": "4.10.3",
+  "status": "partial",
+  "cache_bytes": 151037091,
+  "cache_root": "/mnt/Data/xingkun/node-lite/ctdp_only/ctdp-out/native-cache/yarn-berry/4.10.3",
+  "imported": 250
+ },
+ {
+  "manager": "yarn",
+  "variant": "classic",
+  "version": "1.22.22",
+  "status": "success",
+  "cache_bytes": 313230206,
+  "cache_root": "/mnt/Data/xingkun/node-lite/ctdp_only/ctdp-out/native-cache/yarn-classic/1.22.22",
+  "imported": 1589
+ }
+]

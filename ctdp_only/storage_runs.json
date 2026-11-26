@@ -1,0 +1,23 @@
+{
+ "cas": {
+  "logical": 3640212663,
+  "blocks": 3695149056
+ },
+ "ctdp_native_cache": {
+  "logical": 8251557691,
+  "blocks": 9991696384
+ },
+ "b1_cache": {
+  "logical": 4571731487,
+  "blocks": 5568634880
+ },
+ "b2_cache": {
+  "logical": 4572111465,
+  "blocks": 5568983040
+ },
+ "m_fallback_cache": {
+  "logical": 0,
+  "blocks": 0
+ },
+ "warm_cache_managers": 7
+}

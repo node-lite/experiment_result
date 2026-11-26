@@ -1,0 +1,6 @@
+{
+ "success_count": 6,
+ "external_artifact_miss_count": 1,
+ "native_or_system_dependency_failure_count": 1,
+ "other_failure_count": 2
+}

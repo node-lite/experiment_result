@@ -1,0 +1,38 @@
+{
+ "seed": 20261126,
+ "methods": [
+  "B0",
+  "B1",
+  "B2",
+  "M"
+ ],
+ "rounds": 2,
+ "method_order": [
+  "B0",
+  "B1",
+  "B2",
+  "M"
+ ],
+ "concurrency": 1,
+ "timeout_s": 1800,
+ "order": [
+  "swesmith/advplyr__audiobookshelf.626596b1",
+  "swesmith/emotion-js__emotion.b882bcba",
+  "swesmith/iamkun__dayjs.c8a26460",
+  "swesmith/websockets__ws.726c3732",
+  "swesmith/GitbookIO__gitbook.81f8ddcf",
+  "swesmith/redux-saga__redux-saga.a4ace10d",
+  "swesmith/umijs__qiankun.693cdde7",
+  "swesmith/axios__axios.ef36347f",
+  "swesmith/OpenCut-app__OpenCut.e84c0cfd",
+  "swesmith/foliojs__pdfkit.d0108157"
+ ],
+ "seed_policy": "random.Random(seed).shuffle over the pilot profile list; same order all methods/rounds",
+ "cache_policy": {
+  "B0": "empty cache per task, deleted after",
+  "B1": "shared native cache per PM/version, starts empty per run",
+  "B2": "prewarmed shared native cache, starts empty per run",
+  "M": "CTDP native caches + local CAS registry"
+ },
+ "profiles": 10
+}

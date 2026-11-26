@@ -1,0 +1,7 @@
+{"type": "dependency_set_mismatch", "method": "M", "round": "1", "profile_id": "swesmith/websockets__ws.726c3732", "dep_count": "10", "ref_dep_count": "267", "reason": "repo .npmrc package-lock=false; local registry packument lacks dependency metadata"}
+{"type": "dependency_set_mismatch", "method": "M", "round": "2", "profile_id": "swesmith/websockets__ws.726c3732", "dep_count": "10", "ref_dep_count": "267", "reason": "repo .npmrc package-lock=false; local registry packument lacks dependency metadata"}
+{"type": "ctdp_validator", "profile_id": "swesmith/axios__axios.ef36347f", "status": "native_or_system_dependency_failure", "outbound_requests": 0}
+{"type": "ctdp_validator", "profile_id": "swesmith/umijs__qiankun.693cdde7", "status": "external_artifact_miss", "outbound_requests": 0}
+{"type": "ctdp_validator", "profile_id": "swesmith/emotion-js__emotion.b882bcba", "status": "other_failure", "outbound_requests": 0}
+{"type": "ctdp_validator", "profile_id": "swesmith/GitbookIO__gitbook.81f8ddcf", "status": "other_failure", "outbound_requests": 0}
+{"type": "round2_outlier", "profile_id": "swesmith/GitbookIO__gitbook.81f8ddcf", "method": "B2", "round1_ms": 6906.813399866223, "round2_ms": 126384.08711738884}

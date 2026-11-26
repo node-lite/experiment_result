@@ -1,0 +1,12 @@
+{
+ "workspace_node_modules_dirs": 0,
+ "b0_cache_dirs_left": 0,
+ "b1_cache_bytes": 4571731487,
+ "b2_cache_bytes": 4572111465,
+ "m_cas_bytes": 3640212663,
+ "m_native_cache_bytes": 8250552341,
+ "m_local_artifact_requests": 9060,
+ "cas_blob_files": 10212,
+ "unique_artifacts": 10487,
+ "note": "B0 caches are deleted after each task; no node_modules is retained in the workspace tree"
+}

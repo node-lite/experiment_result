@@ -1,0 +1,7 @@
+{"stage":"discover","rc":0,"wall_ms":17419,"rx_bytes":60529594,"tx_bytes":3790408}
+{"stage":"resolve","rc":0,"wall_ms":10261,"rx_bytes":97033592,"tx_bytes":6752887}
+{"stage":"normalize","rc":0,"wall_ms":10345,"rx_bytes":6547457,"tx_bytes":620901}
+{"stage":"aggregate","rc":0,"wall_ms":516,"rx_bytes":595404,"tx_bytes":6789}
+{"stage":"prefetch","rc":0,"wall_ms":403662,"rx_bytes":6047536046,"tx_bytes":114289944}
+{"stage":"warm-cache","rc":0,"wall_ms":285438,"rx_bytes":68252150,"tx_bytes":26157219}
+{"stage":"validate","rc":0,"wall_ms":111613,"rx_bytes":237840291,"tx_bytes":15682451}

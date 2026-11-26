@@ -1,0 +1,26 @@
+{
+ "CTDP": {
+  "head": "f7357454e749fa53989e2e548319f835adf4c121",
+  "branch": "main",
+  "dirty": "?? experiments/"
+ },
+ "NodeLite-Schduler": {
+  "head": "be8b8f5015cccb2d3f4c06098879f50b3b4b9b50",
+  "branch": "main",
+  "dirty": ""
+ },
+ "experiment_result": {
+  "head": "f2f8e63ff6ec6dd73c066e2f74939e09156ed35c",
+  "branch": "main",
+  "dirty": "?? ctdp_only/"
+ },
+ "pilot_code_sha256": {
+  "run_pilot.py": "d11e6527f60a79f8f3aa1bdef9b91059998a502cab94450b2a7fc6e8f2440fe9",
+  "export_deliverable.py": "5a27661359249de4de8acb76a16c9e1b9487814dff67ba8f1afdc9b587d650aa",
+  "proxy.py": "ab771d17f814c1af562ebbf700c5bbe826ece1c534205738c80cd9f019030d49",
+  "analyze.py": "7945154860c57d65e571de9330281bb29954764da2a8bdec625d2f63d328c016",
+  "report.py": "99a9e73aca05c4be748030af2c323f9a93a24506ad5ab9feea290d253460d098",
+  "figures.py": "59d462832abc083875a442d8a625a2a4bca82410d187fc86c94d449276718d7f",
+  "runner.py": "ac95dbe07d30e96da3a3e46d0b24643399b71ee1502ff473d3b6b64abe55059b"
+ }
+}

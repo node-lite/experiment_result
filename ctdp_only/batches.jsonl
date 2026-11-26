@@ -1,0 +1,9 @@
+{"method": "B0", "round": 1, "phase": "install", "batch_wall_ms": 228674.8134177178, "task_count": 10}
+{"method": "B0", "round": 2, "phase": "install", "batch_wall_ms": 232561.41627207398, "task_count": 10}
+{"method": "B1", "round": 1, "phase": "install", "batch_wall_ms": 223026.99493430555, "task_count": 10}
+{"method": "B1", "round": 2, "phase": "install", "batch_wall_ms": 151898.8048043102, "task_count": 10}
+{"method": "B2", "round": 0, "phase": "prewarm", "batch_wall_ms": 227228.04183326662, "task_count": 10}
+{"method": "B2", "round": 1, "phase": "install", "batch_wall_ms": 163749.23033546656, "task_count": 10}
+{"method": "B2", "round": 2, "phase": "install", "batch_wall_ms": 279095.31921427697, "task_count": 10}
+{"method": "M", "round": 1, "phase": "install", "batch_wall_ms": 149264.42345324904, "task_count": 10}
+{"method": "M", "round": 2, "phase": "install", "batch_wall_ms": 150220.63695359975, "task_count": 10}

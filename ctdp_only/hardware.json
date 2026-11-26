@@ -1,0 +1,18 @@
+{
+ "hostname": "hydu8x5090gpu",
+ "cpu_count": 384,
+ "cpu_model": "AMD EPYC 9J14 96-Core Processor",
+ "memory_kb": 792102896,
+ "disk": "/dev/sda         44T   41T  1.2T  98% /mnt/Data",
+ "kernel": "7.0.0-34-generic",
+ "python": "3.12.3",
+ "node_18": "v18.20.8",
+ "node_20": "v20.19.5",
+ "node_22": "v22.23.2",
+ "npm_18": "10.8.2",
+ "npm_20": "10.8.2",
+ "npm_22": "10.9.8",
+ "docker": "permission denied while trying to connect to the docker API at unix:///var/run/docker.sock",
+ "unshare": "unshare: unshare failed: Operation not permitted",
+ "filesystem": "ext2/ext3"
+}
