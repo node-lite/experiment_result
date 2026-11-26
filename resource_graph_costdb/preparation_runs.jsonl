@@ -1,0 +1,4 @@
+{"module": "CTDP", "stage": "main_10profiles_total", "wall_ms": 839254, "source": "ctdp_only/logs/ctdp_prep/stages.jsonl"}
+{"module": "CTDP", "stage": "async_single_profile_estimate", "wall_ms": 30000, "source": "ctdp-async-out logs"}
+{"module": "CTDP", "stage": "A0_B2_prewarm_7profiles", "wall_ms": 158702, "source": "ctdp_only/preparation_runs.jsonl"}
+{"module": "CTDP", "stage": "A0_B2_prewarm_async", "wall_ms": 5100, "source": "measured this run"}

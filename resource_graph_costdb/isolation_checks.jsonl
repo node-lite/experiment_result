@@ -1,0 +1,1 @@
+{"workspace_retained": false, "cache_capacity": 2, "cache_policy": "LRU per dependency-view key", "note": "each task workspace removed after execution; caches only retain prepared dependency views"}

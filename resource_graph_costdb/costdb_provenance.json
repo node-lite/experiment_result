@@ -1,0 +1,7 @@
+{
+ "schema_version": 1,
+ "calibration_environment": "env:7a9cda66bc6b151a7886 (historical)",
+ "recalibrated_this_round": false,
+ "calibration_cost": "not measured / external prior",
+ "note": "predicted_ms includes build/invalidation costs; TaskRunner only exercises dependency_view + tests"
+}

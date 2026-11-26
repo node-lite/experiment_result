@@ -1,0 +1,6 @@
+{"change": "Full -> Pilot", "reason": "\u8d44\u6e90\u4e0e\u65f6\u95f4\u9884\u7b97\uff1b\u672a\u58f0\u79f0 Full"}
+{"change": "500 tasks -> 30 tasks", "reason": "Pilot \u9636\u6bb5"}
+{"change": "3 seeds -> 1 seed", "reason": "Pilot \u9636\u6bb5"}
+{"change": "100 pairs x3 -> observed transitions only", "reason": "\u672a\u505a\u72ec\u7acb pair \u91cd\u590d"}
+{"change": "RG2 capacity 2", "reason": "\u4e0e RG1 \u540c\u9884\u7b97"}
+{"change": "CostDB calibration reused Phase 4 prior", "reason": "\u672c\u8f6e\u672a\u91cd\u65b0\u6821\u51c6"}

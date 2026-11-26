@@ -1,0 +1,229 @@
+{
+ "source": "experiment_result/phase4/all_pair_predictions.csv",
+ "pairs": {
+  "swesmith/advplyr__audiobookshelf.626596b1|swesmith/axios__axios.ef36347f": {
+   "predicted_ms": 238092.628357,
+   "shared_object_count": 1
+  },
+  "swesmith/advplyr__audiobookshelf.626596b1|swesmith/caolan__async.23dbf76a": {
+   "predicted_ms": 44553.125455,
+   "shared_object_count": 1
+  },
+  "swesmith/advplyr__audiobookshelf.626596b1|swesmith/emotion-js__emotion.b882bcba": {
+   "predicted_ms": 230758.115812,
+   "shared_object_count": 1
+  },
+  "swesmith/advplyr__audiobookshelf.626596b1|swesmith/foliojs__pdfkit.d0108157": {
+   "predicted_ms": 134868.506478,
+   "shared_object_count": 1
+  },
+  "swesmith/advplyr__audiobookshelf.626596b1|swesmith/iamkun__dayjs.c8a26460": {
+   "predicted_ms": 141322.876906,
+   "shared_object_count": 1
+  },
+  "swesmith/advplyr__audiobookshelf.626596b1|swesmith/redux-saga__redux-saga.a4ace10d": {
+   "predicted_ms": 133988.364361,
+   "shared_object_count": 1
+  },
+  "swesmith/advplyr__audiobookshelf.626596b1|swesmith/websockets__ws.726c3732": {
+   "predicted_ms": 37218.61291,
+   "shared_object_count": 1
+  },
+  "swesmith/axios__axios.ef36347f|swesmith/advplyr__audiobookshelf.626596b1": {
+   "predicted_ms": 75116.812787,
+   "shared_object_count": 1
+  },
+  "swesmith/axios__axios.ef36347f|swesmith/caolan__async.23dbf76a": {
+   "predicted_ms": 32064.978165,
+   "shared_object_count": 2
+  },
+  "swesmith/axios__axios.ef36347f|swesmith/emotion-js__emotion.b882bcba": {
+   "predicted_ms": 237926.245549,
+   "shared_object_count": 1
+  },
+  "swesmith/axios__axios.ef36347f|swesmith/foliojs__pdfkit.d0108157": {
+   "predicted_ms": 138421.137699,
+   "shared_object_count": 1
+  },
+  "swesmith/axios__axios.ef36347f|swesmith/iamkun__dayjs.c8a26460": {
+   "predicted_ms": 132413.002018,
+   "shared_object_count": 2
+  },
+  "swesmith/axios__axios.ef36347f|swesmith/redux-saga__redux-saga.a4ace10d": {
+   "predicted_ms": 137572.429229,
+   "shared_object_count": 1
+  },
+  "swesmith/axios__axios.ef36347f|swesmith/websockets__ws.726c3732": {
+   "predicted_ms": 37224.405376,
+   "shared_object_count": 1
+  },
+  "swesmith/caolan__async.23dbf76a|swesmith/advplyr__audiobookshelf.626596b1": {
+   "predicted_ms": 75111.02032,
+   "shared_object_count": 1
+  },
+  "swesmith/caolan__async.23dbf76a|swesmith/axios__axios.ef36347f": {
+   "predicted_ms": 225598.688601,
+   "shared_object_count": 2
+  },
+  "swesmith/caolan__async.23dbf76a|swesmith/emotion-js__emotion.b882bcba": {
+   "predicted_ms": 230758.115812,
+   "shared_object_count": 1
+  },
+  "swesmith/caolan__async.23dbf76a|swesmith/foliojs__pdfkit.d0108157": {
+   "predicted_ms": 134837.072831,
+   "shared_object_count": 1
+  },
+  "swesmith/caolan__async.23dbf76a|swesmith/iamkun__dayjs.c8a26460": {
+   "predicted_ms": 128828.93715,
+   "shared_object_count": 2
+  },
+  "swesmith/caolan__async.23dbf76a|swesmith/redux-saga__redux-saga.a4ace10d": {
+   "predicted_ms": 133988.364361,
+   "shared_object_count": 1
+  },
+  "swesmith/caolan__async.23dbf76a|swesmith/websockets__ws.726c3732": {
+   "predicted_ms": 37218.61291,
+   "shared_object_count": 1
+  },
+  "swesmith/emotion-js__emotion.b882bcba|swesmith/advplyr__audiobookshelf.626596b1": {
+   "predicted_ms": 75116.812787,
+   "shared_object_count": 1
+  },
+  "swesmith/emotion-js__emotion.b882bcba|swesmith/axios__axios.ef36347f": {
+   "predicted_ms": 245260.758094,
+   "shared_object_count": 1
+  },
+  "swesmith/emotion-js__emotion.b882bcba|swesmith/caolan__async.23dbf76a": {
+   "predicted_ms": 44558.917921,
+   "shared_object_count": 1
+  },
+  "swesmith/emotion-js__emotion.b882bcba|swesmith/foliojs__pdfkit.d0108157": {
+   "predicted_ms": 125864.330649,
+   "shared_object_count": 2
+  },
+  "swesmith/emotion-js__emotion.b882bcba|swesmith/iamkun__dayjs.c8a26460": {
+   "predicted_ms": 144906.941774,
+   "shared_object_count": 1
+  },
+  "swesmith/emotion-js__emotion.b882bcba|swesmith/redux-saga__redux-saga.a4ace10d": {
+   "predicted_ms": 125078.489473,
+   "shared_object_count": 2
+  },
+  "swesmith/emotion-js__emotion.b882bcba|swesmith/websockets__ws.726c3732": {
+   "predicted_ms": 24730.46562,
+   "shared_object_count": 2
+  },
+  "swesmith/foliojs__pdfkit.d0108157|swesmith/advplyr__audiobookshelf.626596b1": {
+   "predicted_ms": 75148.246434,
+   "shared_object_count": 1
+  },
+  "swesmith/foliojs__pdfkit.d0108157|swesmith/axios__axios.ef36347f": {
+   "predicted_ms": 245260.758094,
+   "shared_object_count": 1
+  },
+  "swesmith/foliojs__pdfkit.d0108157|swesmith/caolan__async.23dbf76a": {
+   "predicted_ms": 44558.917921,
+   "shared_object_count": 1
+  },
+  "swesmith/foliojs__pdfkit.d0108157|swesmith/emotion-js__emotion.b882bcba": {
+   "predicted_ms": 225432.305793,
+   "shared_object_count": 2
+  },
+  "swesmith/foliojs__pdfkit.d0108157|swesmith/iamkun__dayjs.c8a26460": {
+   "predicted_ms": 144906.941774,
+   "shared_object_count": 1
+  },
+  "swesmith/foliojs__pdfkit.d0108157|swesmith/redux-saga__redux-saga.a4ace10d": {
+   "predicted_ms": 125078.489473,
+   "shared_object_count": 2
+  },
+  "swesmith/foliojs__pdfkit.d0108157|swesmith/websockets__ws.726c3732": {
+   "predicted_ms": 24730.46562,
+   "shared_object_count": 2
+  },
+  "swesmith/iamkun__dayjs.c8a26460|swesmith/advplyr__audiobookshelf.626596b1": {
+   "predicted_ms": 75116.812787,
+   "shared_object_count": 1
+  },
+  "swesmith/iamkun__dayjs.c8a26460|swesmith/axios__axios.ef36347f": {
+   "predicted_ms": 232766.818338,
+   "shared_object_count": 2
+  },
+  "swesmith/iamkun__dayjs.c8a26460|swesmith/caolan__async.23dbf76a": {
+   "predicted_ms": 32064.978165,
+   "shared_object_count": 2
+  },
+  "swesmith/iamkun__dayjs.c8a26460|swesmith/emotion-js__emotion.b882bcba": {
+   "predicted_ms": 237926.245549,
+   "shared_object_count": 1
+  },
+  "swesmith/iamkun__dayjs.c8a26460|swesmith/foliojs__pdfkit.d0108157": {
+   "predicted_ms": 138421.137699,
+   "shared_object_count": 1
+  },
+  "swesmith/iamkun__dayjs.c8a26460|swesmith/redux-saga__redux-saga.a4ace10d": {
+   "predicted_ms": 137572.429229,
+   "shared_object_count": 1
+  },
+  "swesmith/iamkun__dayjs.c8a26460|swesmith/websockets__ws.726c3732": {
+   "predicted_ms": 37224.405376,
+   "shared_object_count": 1
+  },
+  "swesmith/redux-saga__redux-saga.a4ace10d|swesmith/advplyr__audiobookshelf.626596b1": {
+   "predicted_ms": 75116.812787,
+   "shared_object_count": 1
+  },
+  "swesmith/redux-saga__redux-saga.a4ace10d|swesmith/axios__axios.ef36347f": {
+   "predicted_ms": 245260.758094,
+   "shared_object_count": 1
+  },
+  "swesmith/redux-saga__redux-saga.a4ace10d|swesmith/caolan__async.23dbf76a": {
+   "predicted_ms": 44558.917921,
+   "shared_object_count": 1
+  },
+  "swesmith/redux-saga__redux-saga.a4ace10d|swesmith/emotion-js__emotion.b882bcba": {
+   "predicted_ms": 225432.305793,
+   "shared_object_count": 2
+  },
+  "swesmith/redux-saga__redux-saga.a4ace10d|swesmith/foliojs__pdfkit.d0108157": {
+   "predicted_ms": 125864.330649,
+   "shared_object_count": 2
+  },
+  "swesmith/redux-saga__redux-saga.a4ace10d|swesmith/iamkun__dayjs.c8a26460": {
+   "predicted_ms": 144906.941774,
+   "shared_object_count": 1
+  },
+  "swesmith/redux-saga__redux-saga.a4ace10d|swesmith/websockets__ws.726c3732": {
+   "predicted_ms": 24730.46562,
+   "shared_object_count": 2
+  },
+  "swesmith/websockets__ws.726c3732|swesmith/advplyr__audiobookshelf.626596b1": {
+   "predicted_ms": 75111.02032,
+   "shared_object_count": 1
+  },
+  "swesmith/websockets__ws.726c3732|swesmith/axios__axios.ef36347f": {
+   "predicted_ms": 238092.628357,
+   "shared_object_count": 1
+  },
+  "swesmith/websockets__ws.726c3732|swesmith/caolan__async.23dbf76a": {
+   "predicted_ms": 44553.125455,
+   "shared_object_count": 1
+  },
+  "swesmith/websockets__ws.726c3732|swesmith/emotion-js__emotion.b882bcba": {
+   "predicted_ms": 218264.176056,
+   "shared_object_count": 2
+  },
+  "swesmith/websockets__ws.726c3732|swesmith/foliojs__pdfkit.d0108157": {
+   "predicted_ms": 122280.265781,
+   "shared_object_count": 2
+  },
+  "swesmith/websockets__ws.726c3732|swesmith/iamkun__dayjs.c8a26460": {
+   "predicted_ms": 141322.876906,
+   "shared_object_count": 1
+  },
+  "swesmith/websockets__ws.726c3732|swesmith/redux-saga__redux-saga.a4ace10d": {
+   "predicted_ms": 121494.424605,
+   "shared_object_count": 2
+  }
+ }
+}

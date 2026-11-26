@@ -1,0 +1,15 @@
+{
+ "dependency_view_key": [
+  "package_manager",
+  "variant",
+  "pm_version",
+  "node_abi",
+  "lock_hash"
+ ],
+ "reuse_conditions": {
+  "ready": "identity match and object state ready",
+  "dirty": "reset or rebuild",
+  "invalid": "switch/materialize",
+  "unknown": "rebuild"
+ }
+}

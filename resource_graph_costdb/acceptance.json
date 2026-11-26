@@ -1,0 +1,15 @@
+{
+ "A1": "PARTIAL",
+ "A2": "PASS (pilot)",
+ "A3": "PARTIAL",
+ "A4": "PARTIAL",
+ "A5": "PASS (pilot)",
+ "A6": "PARTIAL",
+ "A7": "NOT RUN",
+ "A8": "PARTIAL",
+ "A9": "PARTIAL",
+ "A10": "PASS (pilot)",
+ "A11": "PARTIAL",
+ "A12": "PARTIAL",
+ "overall": "PARTIAL - Pilot only; Full 64 profiles/500 tasks/3 seeds/100 pairs not run"
+}

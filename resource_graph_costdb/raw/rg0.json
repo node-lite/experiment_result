@@ -1,0 +1,1880 @@
+{
+ "run_id": "rg0",
+ "mode": "ctpd_fresh",
+ "policy": "fifo",
+ "seed": 20261126,
+ "capacity": 2,
+ "makespan_ms": 601349.5331630111,
+ "attempted": 30,
+ "valid": 30,
+ "env_total_ms": 491223.9288398996,
+ "test_total_ms": 68102.62633301318,
+ "cleanup_total_ms": 41864.39247149974,
+ "decision_total_ms": 1.098431646823883,
+ "cache_hits": 0,
+ "cache_misses": 30,
+ "evictions": 0,
+ "records": [
+  {
+   "run_id": "rg0",
+   "task_id": "iamkun__dayjs.c8a26460.func_pm_remove_ternary__4rbx3wue",
+   "profile_id": "swesmith/iamkun__dayjs.c8a26460",
+   "mode": "ctpd_fresh",
+   "index": 0,
+   "cache_key": null,
+   "cache_hit": false,
+   "install_ok": true,
+   "patch_ok": true,
+   "ready": true,
+   "valid": true,
+   "env_ms": 12599.953121505678,
+   "patch_ms": 0,
+   "test_ms": 1923.4464364126325,
+   "cleanup_ms": 676.6759362071753,
+   "task_ms": 15200.075494125485,
+   "rc": 1,
+   "passes": 44,
+   "failures": [
+    "UTC Offset get utc offset with a negative valid string value, format: HH:mm",
+    "UTC Offset get utc offset with a negative valid string value, format: HHmm"
+   ],
+   "stderr": "rent.\nYou can add a runtime option to disable the check or this warning:\nSee https://handlebarsjs.com/api-reference/runtime-options.html#options-to-control-prototype-access for details\nTest Suites: 1 failed, 1 total\nTests:       2 failed, 44 passed, 46 total\nSnapshots:   0 total\nTime:        1.739s\n",
+   "commands": [
+    {
+     "root": ".",
+     "command": "npm install",
+     "rc": 0,
+     "ms": 12477.870045229793
+    }
+   ],
+   "log": "/mnt/Data/xingkun/node-lite/rg_cdb/logs/rg0",
+   "policy": "fifo",
+   "decision_ms": 0.03618467599153519,
+   "predicted_ms": null
+  },
+  {
+   "run_id": "rg0",
+   "task_id": "axios__axios.ef36347f.func_pm_op_break_chains__s1nfrrub",
+   "profile_id": "swesmith/axios__axios.ef36347f",
+   "mode": "ctpd_fresh",
+   "index": 1,
+   "cache_key": null,
+   "cache_hit": false,
+   "install_ok": true,
+   "patch_ok": true,
+   "ready": true,
+   "valid": true,
+   "env_ms": 8424.02568552643,
+   "patch_ms": 0,
+   "test_ms": 170.54977640509605,
+   "cleanup_ms": 960.6799613684416,
+   "task_ms": 9555.255423299968,
+   "rc": 1,
+   "passes": 0,
+   "failures": [
+    "helpers::parseProtocol should parse protocol part if it exists"
+   ],
+   "stderr": "",
+   "commands": [
+    {
+     "root": ".",
+     "command": "npm install",
+     "rc": 0,
+     "ms": 8301.678829826415
+    }
+   ],
+   "log": "/mnt/Data/xingkun/node-lite/rg_cdb/logs/rg0",
+   "policy": "fifo",
+   "decision_ms": 0.08655153214931488,
+   "predicted_ms": 232766.818338
+  },
+  {
+   "run_id": "rg0",
+   "task_id": "redux-saga__redux-saga.a4ace10d.func_pm_op_flip__u40ziouc",
+   "profile_id": "swesmith/redux-saga__redux-saga.a4ace10d",
+   "mode": "ctpd_fresh",
+   "index": 2,
+   "cache_key": null,
+   "cache_hit": false,
+   "install_ok": true,
+   "patch_ok": true,
+   "ready": true,
+   "valid": true,
+   "env_ms": 6896.193268708885,
+   "patch_ms": 0,
+   "test_ms": 1578.1942624598742,
+   "cleanup_ms": 1024.3009980767965,
+   "task_ms": 9498.688529245555,
+   "rc": 1,
+   "passes": 8,
+   "failures": [
+    "joining multiple tasks"
+   ],
+   "stderr": "34 |   })\n      535 | })\n      536 |\n\n      at toEqual (packages/core/__tests__/interpreter/forkjoin.js:533:20)\n\nTest Suites: 1 failed, 1 total\nTests:       1 failed, 8 passed, 9 total\nSnapshots:   0 total\nTime:        1.215 s\nTest results written to: ../02-redux-saga__redux-saga.a4ace10d.jest.json\n",
+   "commands": [
+    {
+     "root": ".",
+     "command": "yarn install --frozen-lockfile",
+     "rc": 0,
+     "ms": 6615.696741268039
+    }
+   ],
+   "log": "/mnt/Data/xingkun/node-lite/rg_cdb/logs/rg0",
+   "policy": "fifo",
+   "decision_ms": 0.029454007744789124,
+   "predicted_ms": 137572.429229
+  },
+  {
+   "run_id": "rg0",
+   "task_id": "emotion-js__emotion.b882bcba.func_pm_op_swap__tsrbgi8f",
+   "profile_id": "swesmith/emotion-js__emotion.b882bcba",
+   "mode": "ctpd_fresh",
+   "index": 3,
+   "cache_key": null,
+   "cache_hit": false,
+   "install_ok": true,
+   "patch_ok": true,
+   "ready": true,
+   "valid": true,
+   "env_ms": 39419.77083031088,
+   "patch_ms": 0,
+   "test_ms": 4146.673719398677,
+   "cleanup_ms": 4918.11291500926,
+   "task_ms": 48484.55746471882,
+   "rc": 1,
+   "passes": 14,
+   "failures": [
+    "toHaveStyleRule matches styles on the focus, hover targets",
+    "toHaveStyleRule matches styles on the nested component or html element",
+    "toHaveStyleRule matches target styles by regex",
+    "toHaveStyleRule matches styles with target and media options"
+   ],
+   "stderr": "dex.js:326:15)\n      at Object.toHaveStyleRule (packages/jest/test/matchers.test.js:233:18)\n\nTest Suites: 1 failed, 1 total\nTests:       4 failed, 1 skipped, 14 passed, 19 total\nSnapshots:   1 passed, 1 total\nTime:        3.549 s\nTest results written to: ../03-emotion-js__emotion.b882bcba.jest.json\n",
+   "commands": [
+    {
+     "root": ".",
+     "command": "yarn install",
+     "rc": 0,
+     "ms": 39297.86460939795
+    }
+   ],
+   "log": "/mnt/Data/xingkun/node-lite/rg_cdb/logs/rg0",
+   "policy": "fifo",
+   "decision_ms": 0.04028063267469406,
+   "predicted_ms": 225432.305793
+  },
+  {
+   "run_id": "rg0",
+   "task_id": "caolan__async.23dbf76a.func_pm_remove_assign__l9rab472",
+   "profile_id": "swesmith/caolan__async.23dbf76a",
+   "mode": "ctpd_fresh",
+   "index": 4,
+   "cache_key": null,
+   "cache_hit": false,
+   "install_ok": true,
+   "patch_ok": true,
+   "ready": true,
+   "valid": true,
+   "env_ms": 3942.5376933068037,
+   "patch_ms": 0,
+   "test_ms": 5180.433738045394,
+   "cleanup_ms": 456.3076924532652,
+   "task_ms": 9579.279123805463,
+   "rc": 1,
+   "passes": 14,
+   "failures": [
+    "retry should not require a callback"
+   ],
+   "stderr": "",
+   "commands": [
+    {
+     "root": ".",
+     "command": "npm install",
+     "rc": 0,
+     "ms": 3849.739612080157
+    }
+   ],
+   "log": "/mnt/Data/xingkun/node-lite/rg_cdb/logs/rg0",
+   "policy": "fifo",
+   "decision_ms": 0.052179209887981415,
+   "predicted_ms": 44558.917921
+  },
+  {
+   "run_id": "rg0",
+   "task_id": "redux-saga__redux-saga.a4ace10d.func_pm_op_flip__olg7yj1o",
+   "profile_id": "swesmith/redux-saga__redux-saga.a4ace10d",
+   "mode": "ctpd_fresh",
+   "index": 5,
+   "cache_key": null,
+   "cache_hit": false,
+   "install_ok": true,
+   "patch_ok": true,
+   "ready": true,
+   "valid": true,
+   "env_ms": 7999.85680077225,
+   "patch_ms": 0,
+   "test_ms": 16905.285927467048,
+   "cleanup_ms": 1165.6584283336997,
+   "task_ms": 26070.801156572998,
+   "rc": 1,
+   "passes": 0,
+   "failures": [
+    "effectMiddlewares - single",
+    "effectMiddlewares - multiple",
+    "effectMiddlewares - nested task"
+   ],
+   "stderr": "tion rootReducer(state, action) {\n\n      at Object.test (packages/core/__tests__/interpreter/effectMiddlewares.js:140:1)\n\nTest Suites: 1 failed, 1 total\nTests:       3 failed, 3 total\nSnapshots:   0 total\nTime:        16.386 s\nTest results written to: ../05-redux-saga__redux-saga.a4ace10d.jest.json\n",
+   "commands": [
+    {
+     "root": ".",
+     "command": "yarn install --frozen-lockfile",
+     "rc": 0,
+     "ms": 7674.278383143246
+    }
+   ],
+   "log": "/mnt/Data/xingkun/node-lite/rg_cdb/logs/rg0",
+   "policy": "fifo",
+   "decision_ms": 0.032248906791210175,
+   "predicted_ms": 133988.364361
+  },
+  {
+   "run_id": "rg0",
+   "task_id": "iamkun__dayjs.c8a26460.func_pm_arg_swap__6hisryjb",
+   "profile_id": "swesmith/iamkun__dayjs.c8a26460",
+   "mode": "ctpd_fresh",
+   "index": 6,
+   "cache_key": null,
+   "cache_hit": false,
+   "install_ok": true,
+   "patch_ok": true,
+   "ready": true,
+   "valid": true,
+   "env_ms": 13054.408725351095,
+   "patch_ms": 0,
+   "test_ms": 1667.4422174692154,
+   "cleanup_ms": 669.7531417012215,
+   "task_ms": 15391.604084521532,
+   "rc": 1,
+   "passes": 0,
+   "failures": [
+    "Serbian cyrillic locale relative time in past and future"
+   ],
+   "stderr": "y\" of its parent.\nYou can add a runtime option to disable the check or this warning:\nSee https://handlebarsjs.com/api-reference/runtime-options.html#options-to-control-prototype-access for details\nTest Suites: 1 failed, 1 total\nTests:       1 failed, 1 total\nSnapshots:   0 total\nTime:        1.489s\n",
+   "commands": [
+    {
+     "root": ".",
+     "command": "npm install",
+     "rc": 0,
+     "ms": 12931.63292389363
+    }
+   ],
+   "log": "/mnt/Data/xingkun/node-lite/rg_cdb/logs/rg0",
+   "policy": "fifo",
+   "decision_ms": 0.05445163697004318,
+   "predicted_ms": 144906.941774
+  },
+  {
+   "run_id": "rg0",
+   "task_id": "redux-saga__redux-saga.a4ace10d.func_pm_op_change_const__mpwmnwh5",
+   "profile_id": "swesmith/redux-saga__redux-saga.a4ace10d",
+   "mode": "ctpd_fresh",
+   "index": 7,
+   "cache_key": null,
+   "cache_hit": false,
+   "install_ok": true,
+   "patch_ok": true,
+   "ready": true,
+   "valid": true,
+   "env_ms": 7125.072268769145,
+   "patch_ms": 0,
+   "test_ms": 1623.071989044547,
+   "cleanup_ms": 1029.703350737691,
+   "task_ms": 9777.847608551383,
+   "rc": 1,
+   "passes": 1,
+   "failures": [
+    "effectMiddlewares - single",
+    "effectMiddlewares - nested task"
+   ],
+   "stderr": "ernal/middleware.js:38:24)\n      at Object.run (packages/core/__tests__/interpreter/effectMiddlewares.js:173:27)\n\nTest Suites: 1 failed, 1 total\nTests:       2 failed, 1 passed, 3 total\nSnapshots:   0 total\nTime:        1.25 s\nTest results written to: ../07-redux-saga__redux-saga.a4ace10d.jest.json\n",
+   "commands": [
+    {
+     "root": ".",
+     "command": "yarn install --frozen-lockfile",
+     "rc": 0,
+     "ms": 6854.863524436951
+    }
+   ],
+   "log": "/mnt/Data/xingkun/node-lite/rg_cdb/logs/rg0",
+   "policy": "fifo",
+   "decision_ms": 0.026831403374671936,
+   "predicted_ms": 137572.429229
+  },
+  {
+   "run_id": "rg0",
+   "task_id": "iamkun__dayjs.c8a26460.func_pm_remove_ternary__yuewbuu5",
+   "profile_id": "swesmith/iamkun__dayjs.c8a26460",
+   "mode": "ctpd_fresh",
+   "index": 8,
+   "cache_key": null,
+   "cache_hit": false,
+   "install_ok": true,
+   "patch_ok": true,
+   "ready": true,
+   "valid": true,
+   "env_ms": 11741.67466070503,
+   "patch_ms": 0,
+   "test_ms": 1779.7073787078261,
+   "cleanup_ms": 667.5155982375145,
+   "task_ms": 14188.89763765037,
+   "rc": 1,
+   "passes": 4,
+   "failures": [
+    "Add Time days (DST)",
+    "Diff (DST)"
+   ],
+   "stderr": "parent.\nYou can add a runtime option to disable the check or this warning:\nSee https://handlebarsjs.com/api-reference/runtime-options.html#options-to-control-prototype-access for details\nTest Suites: 1 failed, 1 total\nTests:       2 failed, 4 passed, 6 total\nSnapshots:   0 total\nTime:        1.599s\n",
+   "commands": [
+    {
+     "root": ".",
+     "command": "npm install",
+     "rc": 0,
+     "ms": 11640.58567211032
+    }
+   ],
+   "log": "/mnt/Data/xingkun/node-lite/rg_cdb/logs/rg0",
+   "policy": "fifo",
+   "decision_ms": 0.02567935734987259,
+   "predicted_ms": 144906.941774
+  },
+  {
+   "run_id": "rg0",
+   "task_id": "emotion-js__emotion.b882bcba.func_pm_op_swap__63f0sbfq",
+   "profile_id": "swesmith/emotion-js__emotion.b882bcba",
+   "mode": "ctpd_fresh",
+   "index": 9,
+   "cache_key": null,
+   "cache_hit": false,
+   "install_ok": true,
+   "patch_ok": true,
+   "ready": true,
+   "valid": true,
+   "env_ms": 41362.26884368807,
+   "patch_ms": 0,
+   "test_ms": 3509.923756122589,
+   "cleanup_ms": 4134.074911475182,
+   "task_ms": 49006.26751128584,
+   "rc": 1,
+   "passes": 16,
+   "failures": [
+    "toHaveStyleRule matches proper style for css",
+    "toHaveStyleRule matches styles for a component used as selector"
+   ],
+   "stderr": "dex.js:326:15)\n      at Object.toHaveStyleRule (packages/jest/test/matchers.test.js:278:30)\n\nTest Suites: 1 failed, 1 total\nTests:       2 failed, 1 skipped, 16 passed, 19 total\nSnapshots:   1 passed, 1 total\nTime:        3.004 s\nTest results written to: ../09-emotion-js__emotion.b882bcba.jest.json\n",
+   "commands": [
+    {
+     "root": ".",
+     "command": "yarn install",
+     "rc": 0,
+     "ms": 41241.07305146754
+    }
+   ],
+   "log": "/mnt/Data/xingkun/node-lite/rg_cdb/logs/rg0",
+   "policy": "fifo",
+   "decision_ms": 0.024828128516674042,
+   "predicted_ms": 237926.245549
+  },
+  {
+   "run_id": "rg0",
+   "task_id": "foliojs__pdfkit.d0108157.func_pm_remove_cond__zzmbphiq",
+   "profile_id": "swesmith/foliojs__pdfkit.d0108157",
+   "mode": "ctpd_fresh",
+   "index": 10,
+   "cache_key": null,
+   "cache_hit": false,
+   "install_ok": true,
+   "patch_ok": true,
+   "ready": true,
+   "valid": true,
+   "env_ms": 3523.268080316484,
+   "patch_ms": 0,
+   "test_ms": 1814.5355945453048,
+   "cleanup_ms": 417.6601003855467,
+   "task_ms": 5755.463775247335,
+   "rc": 1,
+   "passes": 14,
+   "failures": [
+    "Markings accessible document identified as accessible"
+   ],
+   "stderr": "     589 |     });\n      590 |   });\n      591 |\n\n      at Object.toContainChunk (tests/unit/markings.spec.js:588:23)\n\nTest Suites: 1 failed, 1 total\nTests:       1 failed, 14 passed, 15 total\nSnapshots:   0 total\nTime:        1.45 s\nTest results written to: ../10-foliojs__pdfkit.d0108157.jest.json\n",
+   "commands": [
+    {
+     "root": ".",
+     "command": "yarn install",
+     "rc": 0,
+     "ms": 3460.674657486379
+    }
+   ],
+   "log": "/mnt/Data/xingkun/node-lite/rg_cdb/logs/rg0",
+   "policy": "fifo",
+   "decision_ms": 0.027011148631572723,
+   "predicted_ms": 125864.330649
+  },
+  {
+   "run_id": "rg0",
+   "task_id": "caolan__async.23dbf76a.func_pm_op_change_const__vvd4d1op",
+   "profile_id": "swesmith/caolan__async.23dbf76a",
+   "mode": "ctpd_fresh",
+   "index": 11,
+   "cache_key": null,
+   "cache_hit": false,
+   "install_ok": true,
+   "patch_ok": true,
+   "ready": true,
+   "valid": true,
+   "env_ms": 3382.673696614802,
+   "patch_ms": 0,
+   "test_ms": 4296.75783123821,
+   "cleanup_ms": 420.7189753651619,
+   "task_ms": 8100.150503218174,
+   "rc": 1,
+   "passes": 24,
+   "failures": [
+    "auto auto results"
+   ],
+   "stderr": "",
+   "commands": [
+    {
+     "root": ".",
+     "command": "npm install",
+     "rc": 0,
+     "ms": 3310.2156529203057
+    }
+   ],
+   "log": "/mnt/Data/xingkun/node-lite/rg_cdb/logs/rg0",
+   "policy": "fifo",
+   "decision_ms": 0.025678426027297974,
+   "predicted_ms": 44558.917921
+  },
+  {
+   "run_id": "rg0",
+   "task_id": "emotion-js__emotion.b882bcba.func_pm_remove_loop__lbnwexea",
+   "profile_id": "swesmith/emotion-js__emotion.b882bcba",
+   "mode": "ctpd_fresh",
+   "index": 12,
+   "cache_key": null,
+   "cache_hit": false,
+   "install_ok": true,
+   "patch_ok": true,
+   "ready": true,
+   "valid": true,
+   "env_ms": 37718.527829274535,
+   "patch_ms": 0,
+   "test_ms": 4172.9301903396845,
+   "cleanup_ms": 7177.076879888773,
+   "task_ms": 49068.53489950299,
+   "rc": 1,
+   "passes": 47,
+   "failures": [
+    "enzyme with prop containing css element in fragment"
+   ],
+   "stderr": "iled from 1 test suite. Inspect your code changes or re-run jest with `-u` to update them.\n\nTest Suites: 1 failed, 1 total\nTests:       1 failed, 47 passed, 48 total\nSnapshots:   1 failed, 46 passed, 47 total\nTime:        3.583 s\nTest results written to: ../12-emotion-js__emotion.b882bcba.jest.json\n",
+   "commands": [
+    {
+     "root": ".",
+     "command": "yarn install",
+     "rc": 0,
+     "ms": 37596.798059530556
+    }
+   ],
+   "log": "/mnt/Data/xingkun/node-lite/rg_cdb/logs/rg0",
+   "policy": "fifo",
+   "decision_ms": 0.02581905573606491,
+   "predicted_ms": 230758.115812
+  },
+  {
+   "run_id": "rg0",
+   "task_id": "advplyr__audiobookshelf.626596b1.func_pm_remove_cond__nzdn0d6q",
+   "profile_id": "swesmith/advplyr__audiobookshelf.626596b1",
+   "mode": "ctpd_fresh",
+   "index": 13,
+   "cache_key": null,
+   "cache_hit": false,
+   "install_ok": true,
+   "patch_ok": true,
+   "ready": true,
+   "valid": true,
+   "env_ms": 48784.14500225335,
+   "patch_ms": 0,
+   "test_ms": 287.79028076678514,
+   "cleanup_ms": 1577.4178709834814,
+   "task_ms": 50649.35315400362,
+   "rc": 1,
+   "passes": 15,
+   "failures": [
+    "Logger setLogLevel should change the log level and log the new level"
+   ],
+   "stderr": "",
+   "commands": [
+    {
+     "root": ".",
+     "command": "npm ci",
+     "rc": 0,
+     "ms": 2658.1485774368048
+    },
+    {
+     "root": "client",
+     "command": "cd client && npm ci && npm run generate",
+     "rc": 0,
+     "ms": 45893.10326706618
+    }
+   ],
+   "log": "/mnt/Data/xingkun/node-lite/rg_cdb/logs/rg0",
+   "policy": "fifo",
+   "decision_ms": 0.0796997919678688,
+   "predicted_ms": 75116.812787
+  },
+  {
+   "run_id": "rg0",
+   "task_id": "websockets__ws.726c3732.func_pm_remove_cond__juu420kd",
+   "profile_id": "swesmith/websockets__ws.726c3732",
+   "mode": "ctpd_fresh",
+   "index": 14,
+   "cache_key": null,
+   "cache_hit": false,
+   "install_ok": true,
+   "patch_ok": true,
+   "ready": true,
+   "valid": true,
+   "env_ms": 1708.0756546929479,
+   "patch_ms": 0,
+   "test_ms": 171.2820464745164,
+   "cleanup_ms": 156.0667958110571,
+   "task_ms": 2035.4244969785213,
+   "rc": 1,
+   "passes": 0,
+   "failures": [
+    "bufferUtil concat never returns uninitialized data"
+   ],
+   "stderr": "",
+   "commands": [
+    {
+     "root": ".",
+     "command": "npm install",
+     "rc": 0,
+     "ms": 1683.1395626068115
+    }
+   ],
+   "log": "/mnt/Data/xingkun/node-lite/rg_cdb/logs/rg0",
+   "policy": "fifo",
+   "decision_ms": 0.027251429855823517,
+   "predicted_ms": 37218.61291
+  },
+  {
+   "run_id": "rg0",
+   "task_id": "emotion-js__emotion.b882bcba.func_pm_op_flip__pj0bxo8q",
+   "profile_id": "swesmith/emotion-js__emotion.b882bcba",
+   "mode": "ctpd_fresh",
+   "index": 15,
+   "cache_key": null,
+   "cache_hit": false,
+   "install_ok": true,
+   "patch_ok": true,
+   "ready": true,
+   "valid": true,
+   "env_ms": 35191.27967674285,
+   "patch_ms": 0,
+   "test_ms": 4094.996130093932,
+   "cleanup_ms": 4375.580668449402,
+   "task_ms": 43661.856475286186,
+   "rc": 1,
+   "passes": 15,
+   "failures": [
+    "toHaveStyleRule enzyme supports enzyme `mount` method",
+    "toHaveStyleRule enzyme supports enzyme `shallow` method",
+    "toHaveStyleRule enzyme supports styled components"
+   ],
+   "stderr": ".forEach (<anonymous>)\n      at Object.forEach (packages/jest/test/matchers.test.js:378:39)\n\nTest Suites: 1 failed, 1 total\nTests:       3 failed, 1 skipped, 15 passed, 19 total\nSnapshots:   1 passed, 1 total\nTime:        3.508 s\nTest results written to: ../15-emotion-js__emotion.b882bcba.jest.json\n",
+   "commands": [
+    {
+     "root": ".",
+     "command": "yarn install",
+     "rc": 0,
+     "ms": 35066.99086818844
+    }
+   ],
+   "log": "/mnt/Data/xingkun/node-lite/rg_cdb/logs/rg0",
+   "policy": "fifo",
+   "decision_ms": 0.02533756196498871,
+   "predicted_ms": 218264.176056
+  },
+  {
+   "run_id": "rg0",
+   "task_id": "websockets__ws.726c3732.func_pm_ctrl_invert_if__xfxyos1y",
+   "profile_id": "swesmith/websockets__ws.726c3732",
+   "mode": "ctpd_fresh",
+   "index": 16,
+   "cache_key": null,
+   "cache_hit": false,
+   "install_ok": true,
+   "patch_ok": true,
+   "ready": true,
+   "valid": true,
+   "env_ms": 2041.2054071202874,
+   "patch_ms": 0,
+   "test_ms": 1517.6175981760025,
+   "cleanup_ms": 173.6421911045909,
+   "task_ms": 3732.465196400881,
+   "rc": 1,
+   "passes": 184,
+   "failures": [
+    "WebSocket WHATWG API emulation supports the `addEventListener` method"
+   ],
+   "stderr": "",
+   "commands": [
+    {
+     "root": ".",
+     "command": "npm install",
+     "rc": 0,
+     "ms": 2008.631519973278
+    }
+   ],
+   "log": "/mnt/Data/xingkun/node-lite/rg_cdb/logs/rg0",
+   "policy": "fifo",
+   "decision_ms": 0.04728231579065323,
+   "predicted_ms": 24730.46562
+  },
+  {
+   "run_id": "rg0",
+   "task_id": "advplyr__audiobookshelf.626596b1.func_pm_remove_loop__s7cqke8r",
+   "profile_id": "swesmith/advplyr__audiobookshelf.626596b1",
+   "mode": "ctpd_fresh",
+   "index": 17,
+   "cache_key": null,
+   "cache_hit": false,
+   "install_ok": true,
+   "patch_ok": true,
+   "ready": true,
+   "valid": true,
+   "env_ms": 48353.555761277676,
+   "patch_ms": 0,
+   "test_ms": 349.5682096108794,
+   "cleanup_ms": 1823.6380135640502,
+   "task_ms": 50526.761984452605,
+   "rc": 1,
+   "passes": 15,
+   "failures": [
+    "Logger setLogLevel should change the log level and log the new level"
+   ],
+   "stderr": "",
+   "commands": [
+    {
+     "root": ".",
+     "command": "npm ci",
+     "rc": 0,
+     "ms": 2654.901542700827
+    },
+    {
+     "root": "client",
+     "command": "cd client && npm ci && npm run generate",
+     "rc": 0,
+     "ms": 45468.55223365128
+    }
+   ],
+   "log": "/mnt/Data/xingkun/node-lite/rg_cdb/logs/rg0",
+   "policy": "fifo",
+   "decision_ms": 0.024638138711452484,
+   "predicted_ms": 75111.02032
+  },
+  {
+   "run_id": "rg0",
+   "task_id": "axios__axios.ef36347f.func_pm_op_flip__xpvglp2e",
+   "profile_id": "swesmith/axios__axios.ef36347f",
+   "mode": "ctpd_fresh",
+   "index": 18,
+   "cache_key": null,
+   "cache_hit": false,
+   "install_ok": true,
+   "patch_ok": true,
+   "ready": true,
+   "valid": true,
+   "env_ms": 9226.645003072917,
+   "patch_ms": 0,
+   "test_ms": 214.03438597917557,
+   "cleanup_ms": 948.6633203923702,
+   "task_ms": 10389.342709444463,
+   "rc": 1,
+   "passes": 36,
+   "failures": [
+    "AxiosHeaders normalize() should support auto-formatting"
+   ],
+   "stderr": "",
+   "commands": [
+    {
+     "root": ".",
+     "command": "npm install",
+     "rc": 0,
+     "ms": 9078.310339711607
+    }
+   ],
+   "log": "/mnt/Data/xingkun/node-lite/rg_cdb/logs/rg0",
+   "policy": "fifo",
+   "decision_ms": 0.07297936826944351,
+   "predicted_ms": 238092.628357
+  },
+  {
+   "run_id": "rg0",
+   "task_id": "foliojs__pdfkit.d0108157.func_pm_remove_assign__9f6pmdmf",
+   "profile_id": "swesmith/foliojs__pdfkit.d0108157",
+   "mode": "ctpd_fresh",
+   "index": 19,
+   "cache_key": null,
+   "cache_hit": false,
+   "install_ok": true,
+   "patch_ok": true,
+   "ready": true,
+   "valid": true,
+   "env_ms": 4208.409504033625,
+   "patch_ms": 0,
+   "test_ms": 2151.9668009132147,
+   "cleanup_ms": 486.70436907559633,
+   "task_ms": 6847.080674022436,
+   "rc": 1,
+   "passes": 14,
+   "failures": [
+    "Markings accessible document identified as accessible"
+   ],
+   "stderr": "    589 |     });\n      590 |   });\n      591 |\n\n      at Object.toContainChunk (tests/unit/markings.spec.js:588:23)\n\nTest Suites: 1 failed, 1 total\nTests:       1 failed, 14 passed, 15 total\nSnapshots:   0 total\nTime:        1.726 s\nTest results written to: ../19-foliojs__pdfkit.d0108157.jest.json\n",
+   "commands": [
+    {
+     "root": ".",
+     "command": "yarn install",
+     "rc": 0,
+     "ms": 4135.068033821881
+    }
+   ],
+   "log": "/mnt/Data/xingkun/node-lite/rg_cdb/logs/rg0",
+   "policy": "fifo",
+   "decision_ms": 0.030707567930221558,
+   "predicted_ms": 138421.137699
+  },
+  {
+   "run_id": "rg0",
+   "task_id": "iamkun__dayjs.c8a26460.func_pm_ternary_swap__t0v6jked",
+   "profile_id": "swesmith/iamkun__dayjs.c8a26460",
+   "mode": "ctpd_fresh",
+   "index": 20,
+   "cache_key": null,
+   "cache_hit": false,
+   "install_ok": true,
+   "patch_ok": true,
+   "ready": true,
+   "valid": true,
+   "env_ms": 13442.250237800181,
+   "patch_ms": 0,
+   "test_ms": 2273.09965249151,
+   "cleanup_ms": 758.0791590735316,
+   "task_ms": 16473.429049365222,
+   "rc": 1,
+   "passes": 42,
+   "failures": [
+    "UTC Offset get utc offset with a negative valid string value, format: HH:mm",
+    "UTC Offset get utc offset with a positive valid string value, format: HH:mm",
+    "UTC Offset get utc offset with a negative valid string value, format: HHmm",
+    "UTC Offset get utc offset with a positive valid string value, format: HHmm"
+   ],
+   "stderr": "rent.\nYou can add a runtime option to disable the check or this warning:\nSee https://handlebarsjs.com/api-reference/runtime-options.html#options-to-control-prototype-access for details\nTest Suites: 1 failed, 1 total\nTests:       4 failed, 42 passed, 46 total\nSnapshots:   0 total\nTime:        2.061s\n",
+   "commands": [
+    {
+     "root": ".",
+     "command": "npm install",
+     "rc": 0,
+     "ms": 13323.603328317404
+    }
+   ],
+   "log": "/mnt/Data/xingkun/node-lite/rg_cdb/logs/rg0",
+   "policy": "fifo",
+   "decision_ms": 0.025037676095962524,
+   "predicted_ms": 144906.941774
+  },
+  {
+   "run_id": "rg0",
+   "task_id": "foliojs__pdfkit.d0108157.func_pm_op_break_chains__bfbsu48h",
+   "profile_id": "swesmith/foliojs__pdfkit.d0108157",
+   "mode": "ctpd_fresh",
+   "index": 21,
+   "cache_key": null,
+   "cache_hit": false,
+   "install_ok": true,
+   "patch_ok": true,
+   "ready": true,
+   "valid": true,
+   "env_ms": 4244.603684172034,
+   "patch_ms": 0,
+   "test_ms": 2010.6302537024021,
+   "cleanup_ms": 489.0203131362796,
+   "task_ms": 6744.254251010716,
+   "rc": 1,
+   "passes": 0,
+   "failures": [
+    "Gradient Multiple stops"
+   ],
+   "stderr": " '10 0 obj',\n      43 |       `<<\n      44 | /FunctionType 3\n\n      at Object.toContainChunk (tests/unit/gradient.spec.js:41:21)\n\nTest Suites: 1 failed, 1 total\nTests:       1 failed, 1 total\nSnapshots:   0 total\nTime:        1.587 s\nTest results written to: ../21-foliojs__pdfkit.d0108157.jest.json\n",
+   "commands": [
+    {
+     "root": ".",
+     "command": "yarn install",
+     "rc": 0,
+     "ms": 4171.722342260182
+    }
+   ],
+   "log": "/mnt/Data/xingkun/node-lite/rg_cdb/logs/rg0",
+   "policy": "fifo",
+   "decision_ms": 0.0264802947640419,
+   "predicted_ms": 138421.137699
+  },
+  {
+   "run_id": "rg0",
+   "task_id": "websockets__ws.726c3732.func_pm_op_flip__ibar295b",
+   "profile_id": "swesmith/websockets__ws.726c3732",
+   "mode": "ctpd_fresh",
+   "index": 22,
+   "cache_key": null,
+   "cache_hit": false,
+   "install_ok": true,
+   "patch_ok": true,
+   "ready": true,
+   "valid": true,
+   "env_ms": 2002.623506821692,
+   "patch_ms": 0,
+   "test_ms": 197.04156834632158,
+   "cleanup_ms": 169.66156102716923,
+   "task_ms": 2369.326636195183,
+   "rc": 1,
+   "passes": 19,
+   "failures": [
+    "Sender #send compresses data if compress option is enabled"
+   ],
+   "stderr": "",
+   "commands": [
+    {
+     "root": ".",
+     "command": "npm install",
+     "rc": 0,
+     "ms": 1973.7452762201428
+    }
+   ],
+   "log": "/mnt/Data/xingkun/node-lite/rg_cdb/logs/rg0",
+   "policy": "fifo",
+   "decision_ms": 0.02298504114151001,
+   "predicted_ms": 24730.46562
+  },
+  {
+   "run_id": "rg0",
+   "task_id": "websockets__ws.726c3732.func_pm_op_change_const__4vv4jbja",
+   "profile_id": "swesmith/websockets__ws.726c3732",
+   "mode": "ctpd_fresh",
+   "index": 23,
+   "cache_key": null,
+   "cache_hit": false,
+   "install_ok": true,
+   "patch_ok": true,
+   "ready": true,
+   "valid": true,
+   "env_ms": 2043.6210595071316,
+   "patch_ms": 0,
+   "test_ms": 246.94315157830715,
+   "cleanup_ms": 150.1499405130744,
+   "task_ms": 2440.714151598513,
+   "rc": 1,
+   "passes": 51,
+   "failures": [
+    "Receiver emits an error if the sum of fragment lengths exceeds `maxPayload`"
+   ],
+   "stderr": "",
+   "commands": [
+    {
+     "root": ".",
+     "command": "npm install",
+     "rc": 0,
+     "ms": 2015.5857531353831
+    }
+   ],
+   "log": "/mnt/Data/xingkun/node-lite/rg_cdb/logs/rg0",
+   "policy": "fifo",
+   "decision_ms": 0.02805236726999283,
+   "predicted_ms": 0.0
+  },
+  {
+   "run_id": "rg0",
+   "task_id": "axios__axios.ef36347f.func_pm_remove_ternary__mjf5cz7g",
+   "profile_id": "swesmith/axios__axios.ef36347f",
+   "mode": "ctpd_fresh",
+   "index": 24,
+   "cache_key": null,
+   "cache_hit": false,
+   "install_ok": true,
+   "patch_ok": true,
+   "ready": true,
+   "valid": true,
+   "env_ms": 8973.738041706383,
+   "patch_ms": 0,
+   "test_ms": 739.1167217865586,
+   "cleanup_ms": 984.159073792398,
+   "task_ms": 10697.01383728534,
+   "rc": 102,
+   "passes": 11,
+   "failures": [
+    "supports http with nodejs should support IPv4 literal strings",
+    "supports http with nodejs should support IPv6 literal strings",
+    "supports http with nodejs should throw an error if the timeout property is not parsable as a number",
+    "supports http with nodejs should parse the timeout property",
+    "supports http with nodejs should respect the timeout property",
+    "supports http with nodejs should respect the timeoutErrorMessage property",
+    "supports http with nodejs should allow passing JSON",
+    "supports http with nodejs should allow passing JSON with BOM",
+    "supports http with nodejs should redirect",
+    "supports http with nodejs should not redirect",
+    "supports http with nodejs should support max redirects",
+    "supports http with nodejs should support beforeRedirect",
+    "supports http with nodejs should support beforeRedirect and proxy with redirect",
+    "supports http with nodejs should wrap HTTP errors and keep stack",
+    "supports http with nodejs should wrap interceptor errors and keep stack",
+    "supports http with nodejs should preserve the HTTP verb on redirect",
+    "supports http with nodejs should support UTF8",
+    "supports http with nodejs should support basic auth",
+    "supports http with nodejs should support basic auth with a header",
+    "supports http with nodejs should provides a default User-Agent header",
+    "supports http with nodejs should allow the User-Agent header to be overridden",
+    "supports http with nodejs should allow the Content-Length header to be overridden",
+    "supports http with nodejs should support max content length",
+    "supports http with nodejs should support max content length for redirected",
+    "supports http with nodejs should support max body length",
+    "supports http with nodejs should properly support default max body length (follow-redirects as well)",
+    "supports http with nodejs should display error while parsing params",
+    "supports http with nodejs should support buffers",
+    "supports http with nodejs should support HTTP proxies",
+    "supports http with nodejs should support HTTPS proxies",
+    "supports http with nodejs should not pass through disabled proxy",
+    "supports http with nodejs should support proxy set via env var",
+    "supports http with nodejs should support HTTPS proxy set via env var",
+    "supports http with nodejs should re-evaluate proxy on redirect when proxy set via env var",
+    "supports http with nodejs should not use proxy for domains in no_proxy",
+    "supports http with nodejs should use proxy for domains not in no_proxy",
+    "supports http with nodejs should support HTTP proxy auth",
+    "supports http with nodejs should support proxy auth from env",
+    "supports http with nodejs should support proxy auth with header",
+    "supports http with nodejs should support cancel",
+    "supports http with nodejs should combine baseURL and url",
+    "supports http with nodejs should support HTTP protocol",
+    "supports http with nodejs should support HTTPS protocol",
+    "supports http with nodejs should return malformed URL",
+    "supports http with nodejs should return unsupported protocol",
+    "supports http with nodejs should supply a user-agent if one is not specified",
+    "supports http with nodejs should omit a user-agent if one is explicitly disclaimed",
+    "supports http with nodejs should throw an error if http server that aborts a chunked request",
+    "supports http with nodejs should able to cancel multiple requests with CancelToken",
+    "supports http with nodejs should respect formSerializer config",
+    "supports http with nodejs should support function as paramsSerializer value",
+    "supports http with nodejs compression should support transparent gunzip",
+    "supports http with nodejs compression should support gunzip error handling",
+    "supports http with nodejs compression should support disabling automatic decompression of response data",
+    "supports http with nodejs compression algorithms gzip decompression should support decompression",
+    "supports http with nodejs compression algorithms gzip decompression should not fail if response content-length header is missing (gzip)",
+    "supports http with nodejs compression algorithms gzip decompression should not fail with chunked responses (without Content-Length header)",
+    "supports http with nodejs compression algorithms gzip decompression should not fail with an empty response without content-length header (Z_BUF_ERROR)",
+    "supports http with nodejs compression algorithms gzip decompression should not fail with an empty response with content-length header (Z_BUF_ERROR)",
+    "supports http with nodejs compression algorithms GZIP decompression should support decompression",
+    "supports http with nodejs compression algorithms GZIP decompression should not fail if response content-length header is missing (GZIP)",
+    "supports http with nodejs compression algorithms GZIP decompression should not fail with chunked responses (without Content-Length header)",
+    "supports http with nodejs compression algorithms GZIP decompression should not fail with an empty response without content-length header (Z_BUF_ERROR)",
+    "supports http with nodejs compression algorithms GZIP decompression should not fail with an empty response with content-length header (Z_BUF_ERROR)",
+    "supports http with nodejs compression algorithms compress decompression should support decompression",
+    "supports http with nodejs compression algorithms compress decompression should not fail if response content-length header is missing (compress)",
+    "supports http with nodejs compression algorithms compress decompression should not fail with chunked responses (without Content-Length header)",
+    "supports http with nodejs compression algorithms compress decompression should not fail with an empty response without content-length header (Z_BUF_ERROR)",
+    "supports http with nodejs compression algorithms compress decompression should not fail with an empty response with content-length header (Z_BUF_ERROR)",
+    "supports http with nodejs compression algorithms deflate decompression should support decompression",
+    "supports http with nodejs compression algorithms deflate decompression should not fail if response content-length header is missing (deflate)",
+    "supports http with nodejs compression algorithms deflate decompression should not fail with chunked responses (without Content-Length header)",
+    "supports http with nodejs compression algorithms deflate decompression should not fail with an empty response without content-length header (Z_BUF_ERROR)",
+    "supports http with nodejs compression algorithms deflate decompression should not fail with an empty response with content-length header (Z_BUF_ERROR)",
+    "supports http with nodejs compression algorithms deflate-raw decompression should support decompression",
+    "supports http with nodejs compression algorithms deflate-raw decompression should not fail if response content-length header is missing (deflate)",
+    "supports http with nodejs compression algorithms deflate-raw decompression should not fail with chunked responses (without Content-Length header)",
+    "supports http with nodejs compression algorithms deflate-raw decompression should not fail with an empty response without content-length header (Z_BUF_ERROR)",
+    "supports http with nodejs compression algorithms deflate-raw decompression should not fail with an empty response with content-length header (Z_BUF_ERROR)",
+    "supports http with nodejs compression algorithms br decompression should support decompression",
+    "supports http with nodejs compression algorithms br decompression should not fail if response content-length header is missing (br)",
+    "supports http with nodejs compression algorithms br decompression should not fail with chunked responses (without Content-Length header)",
+    "supports http with nodejs compression algorithms br decompression should not fail with an empty response without content-length header (Z_BUF_ERROR)",
+    "supports http with nodejs compression algorithms br decompression should not fail with an empty response with content-length header (Z_BUF_ERROR)",
+    "supports http with nodejs streams should support streams",
+    "supports http with nodejs streams should pass errors for a failed stream",
+    "supports http with nodejs streams should destroy the response stream with an error on request stream destroying",
+    "supports http with nodejs FormData form-data instance (https://www.npmjs.com/package/form-data) should allow passing FormData",
+    "supports http with nodejs FormData SpecCompliant FormData should allow passing FormData",
+    "supports http with nodejs FormData toFormData helper should properly serialize nested objects for parsing with multer.js (express.js)",
+    "supports http with nodejs Blob should support Blob",
+    "supports http with nodejs URLEncoded Form should post object data as url-encoded form if content-type is application/x-www-form-urlencoded",
+    "supports http with nodejs progress upload should support upload progress capturing",
+    "supports http with nodejs progress download should support download progress capturing",
+    "supports http with nodejs Rate limit should support upload rate limit",
+    "supports http with nodejs Rate limit should support download rate limit",
+    "supports http with nodejs request aborting should be able to abort the response stream",
+    "supports http with nodejs DNS should support a custom DNS lookup function",
+    "supports http with nodejs DNS should support a custom DNS lookup function with address entry passing",
+    "supports http with nodejs DNS should support a custom DNS lookup function (async)",
+    "supports http with nodejs DNS should support a custom DNS lookup function with address entry (async)",
+    "supports http with nodejs DNS should support a custom DNS lookup function that returns only IP address (async)"
+   ],
+   "stderr": "",
+   "commands": [
+    {
+     "root": ".",
+     "command": "npm install",
+     "rc": 0,
+     "ms": 8834.02484934777
+    }
+   ],
+   "log": "/mnt/Data/xingkun/node-lite/rg_cdb/logs/rg0",
+   "policy": "fifo",
+   "decision_ms": 0.030365772545337677,
+   "predicted_ms": 238092.628357
+  },
+  {
+   "run_id": "rg0",
+   "task_id": "foliojs__pdfkit.d0108157.func_pm_op_change__buk9ibhx",
+   "profile_id": "swesmith/foliojs__pdfkit.d0108157",
+   "mode": "ctpd_fresh",
+   "index": 25,
+   "cache_key": null,
+   "cache_hit": false,
+   "install_ok": true,
+   "patch_ok": true,
+   "ready": true,
+   "valid": true,
+   "env_ms": 4130.3064078092575,
+   "patch_ms": 0,
+   "test_ms": 2261.735008098185,
+   "cleanup_ms": 483.92823059111834,
+   "task_ms": 6875.969646498561,
+   "rc": 1,
+   "passes": 12,
+   "failures": [
+    "PNGImage Pallete",
+    "PNGImage Pallete indexed transparency 8bit",
+    "PNGImage Pallete indexed transparency 1bit",
+    "PNGImage Interlaced pallete"
+   ],
+   "stderr": "Reference)],\n      496 |       Filter: 'FlateDecode',\n\n      at Object.toMatchObject (tests/unit/png.spec.js:493:26)\n\nTest Suites: 1 failed, 1 total\nTests:       4 failed, 12 passed, 16 total\nSnapshots:   0 total\nTime:        1.841 s\nTest results written to: ../25-foliojs__pdfkit.d0108157.jest.json\n",
+   "commands": [
+    {
+     "root": ".",
+     "command": "yarn install",
+     "rc": 0,
+     "ms": 4056.629355996847
+    }
+   ],
+   "log": "/mnt/Data/xingkun/node-lite/rg_cdb/logs/rg0",
+   "policy": "fifo",
+   "decision_ms": 0.0305958092212677,
+   "predicted_ms": 138421.137699
+  },
+  {
+   "run_id": "rg0",
+   "task_id": "redux-saga__redux-saga.a4ace10d.func_pm_arg_swap__xcuqxp1w",
+   "profile_id": "swesmith/redux-saga__redux-saga.a4ace10d",
+   "mode": "ctpd_fresh",
+   "index": 26,
+   "cache_key": null,
+   "cache_hit": false,
+   "install_ok": true,
+   "patch_ok": true,
+   "ready": true,
+   "valid": true,
+   "env_ms": 8531.92919678986,
+   "patch_ms": 0,
+   "test_ms": 1959.649108350277,
+   "cleanup_ms": 1171.438698656857,
+   "task_ms": 11663.017003796995,
+   "rc": 1,
+   "passes": 6,
+   "failures": [
+    "saga async put's response handling",
+    "saga error putResolve's response handling",
+    "puts emitted while dispatching saga need not to cause stack overflow"
+   ],
+   "stderr": "/core/src/internal/middleware.js:38:24)\n      at Object.run (packages/core/__tests__/interpreter/put.js:134:31)\n\nTest Suites: 1 failed, 1 total\nTests:       3 failed, 6 passed, 9 total\nSnapshots:   0 total\nTime:        1.472 s\nTest results written to: ../26-redux-saga__redux-saga.a4ace10d.jest.json\n",
+   "commands": [
+    {
+     "root": ".",
+     "command": "yarn install --frozen-lockfile",
+     "rc": 0,
+     "ms": 8214.565549045801
+    }
+   ],
+   "log": "/mnt/Data/xingkun/node-lite/rg_cdb/logs/rg0",
+   "policy": "fifo",
+   "decision_ms": 0.029413960874080658,
+   "predicted_ms": 125078.489473
+  },
+  {
+   "run_id": "rg0",
+   "task_id": "axios__axios.ef36347f.func_pm_op_swap__xzbkijf8",
+   "profile_id": "swesmith/axios__axios.ef36347f",
+   "mode": "ctpd_fresh",
+   "index": 27,
+   "cache_key": null,
+   "cache_hit": false,
+   "install_ok": true,
+   "patch_ok": true,
+   "ready": true,
+   "valid": true,
+   "env_ms": 9278.563563711941,
+   "patch_ms": 0,
+   "test_ms": 202.32371520251036,
+   "cleanup_ms": 960.0356323644519,
+   "task_ms": 10440.922911278903,
+   "rc": 1,
+   "passes": 0,
+   "failures": [
+    "helpers::parseProtocol should parse protocol part if it exists"
+   ],
+   "stderr": "",
+   "commands": [
+    {
+     "root": ".",
+     "command": "npm install",
+     "rc": 0,
+     "ms": 9134.348904713988
+    }
+   ],
+   "log": "/mnt/Data/xingkun/node-lite/rg_cdb/logs/rg0",
+   "policy": "fifo",
+   "decision_ms": 0.025919638574123383,
+   "predicted_ms": 245260.758094
+  },
+  {
+   "run_id": "rg0",
+   "task_id": "advplyr__audiobookshelf.626596b1.func_pm_remove_assign__ug2sgm7c",
+   "profile_id": "swesmith/advplyr__audiobookshelf.626596b1",
+   "mode": "ctpd_fresh",
+   "index": 28,
+   "cache_key": null,
+   "cache_hit": false,
+   "install_ok": true,
+   "patch_ok": true,
+   "ready": true,
+   "valid": true,
+   "env_ms": 45539.35132268816,
+   "patch_ms": 0,
+   "test_ms": 323.10144789516926,
+   "cleanup_ms": 1595.1566817238927,
+   "task_ms": 47457.609452307224,
+   "rc": 1,
+   "passes": 1,
+   "failures": [
+    "fileUtils recurseFiles should return filtered file list"
+   ],
+   "stderr": "",
+   "commands": [
+    {
+     "root": ".",
+     "command": "npm ci",
+     "rc": 0,
+     "ms": 2639.103854075074
+    },
+    {
+     "root": "client",
+     "command": "cd client && npm ci && npm run generate",
+     "rc": 0,
+     "ms": 42671.839740127325
+    }
+   ],
+   "log": "/mnt/Data/xingkun/node-lite/rg_cdb/logs/rg0",
+   "policy": "fifo",
+   "decision_ms": 0.0332193449139595,
+   "predicted_ms": 75116.812787
+  },
+  {
+   "run_id": "rg0",
+   "task_id": "advplyr__audiobookshelf.626596b1.func_pm_arg_swap__tdn9bi05",
+   "profile_id": "swesmith/advplyr__audiobookshelf.626596b1",
+   "mode": "ctpd_fresh",
+   "index": 29,
+   "cache_key": null,
+   "cache_hit": false,
+   "install_ok": true,
+   "patch_ok": true,
+   "ready": true,
+   "valid": true,
+   "env_ms": 46333.39430484921,
+   "patch_ms": 0,
+   "test_ms": 332.77743589133024,
+   "cleanup_ms": 1842.811062000692,
+   "task_ms": 48508.98280274123,
+   "rc": 4,
+   "passes": 12,
+   "failures": [
+    "Logger #log should emit log to all connected sockets with appropriate log level",
+    "Logger #log should log fatal messages to console and file regardless of log level",
+    "Logger #log should log note messages to console and file regardless of log level",
+    "Logger socket listeners should add and remove socket listeners"
+   ],
+   "stderr": "",
+   "commands": [
+    {
+     "root": ".",
+     "command": "npm ci",
+     "rc": 0,
+     "ms": 2266.992607153952
+    },
+    {
+     "root": "client",
+     "command": "cd client && npm ci && npm run generate",
+     "rc": 0,
+     "ms": 43871.96517549455
+    }
+   ],
+   "log": "/mnt/Data/xingkun/node-lite/rg_cdb/logs/rg0",
+   "policy": "fifo",
+   "decision_ms": 0.05126744508743286,
+   "predicted_ms": 0.0
+  }
+ ],
+ "transitions": [
+  {
+   "run_id": "rg0",
+   "policy": "fifo",
+   "source_profile_id": null,
+   "target_profile_id": "swesmith/iamkun__dayjs.c8a26460",
+   "predicted_ms": null,
+   "actual_env_ms": 12599.953121505678,
+   "cache_hit": false,
+   "valid": true
+  },
+  {
+   "run_id": "rg0",
+   "policy": "fifo",
+   "source_profile_id": "swesmith/iamkun__dayjs.c8a26460",
+   "target_profile_id": "swesmith/axios__axios.ef36347f",
+   "predicted_ms": 232766.818338,
+   "actual_env_ms": 8424.02568552643,
+   "cache_hit": false,
+   "valid": true
+  },
+  {
+   "run_id": "rg0",
+   "policy": "fifo",
+   "source_profile_id": "swesmith/axios__axios.ef36347f",
+   "target_profile_id": "swesmith/redux-saga__redux-saga.a4ace10d",
+   "predicted_ms": 137572.429229,
+   "actual_env_ms": 6896.193268708885,
+   "cache_hit": false,
+   "valid": true
+  },
+  {
+   "run_id": "rg0",
+   "policy": "fifo",
+   "source_profile_id": "swesmith/redux-saga__redux-saga.a4ace10d",
+   "target_profile_id": "swesmith/emotion-js__emotion.b882bcba",
+   "predicted_ms": 225432.305793,
+   "actual_env_ms": 39419.77083031088,
+   "cache_hit": false,
+   "valid": true
+  },
+  {
+   "run_id": "rg0",
+   "policy": "fifo",
+   "source_profile_id": "swesmith/emotion-js__emotion.b882bcba",
+   "target_profile_id": "swesmith/caolan__async.23dbf76a",
+   "predicted_ms": 44558.917921,
+   "actual_env_ms": 3942.5376933068037,
+   "cache_hit": false,
+   "valid": true
+  },
+  {
+   "run_id": "rg0",
+   "policy": "fifo",
+   "source_profile_id": "swesmith/caolan__async.23dbf76a",
+   "target_profile_id": "swesmith/redux-saga__redux-saga.a4ace10d",
+   "predicted_ms": 133988.364361,
+   "actual_env_ms": 7999.85680077225,
+   "cache_hit": false,
+   "valid": true
+  },
+  {
+   "run_id": "rg0",
+   "policy": "fifo",
+   "source_profile_id": "swesmith/redux-saga__redux-saga.a4ace10d",
+   "target_profile_id": "swesmith/iamkun__dayjs.c8a26460",
+   "predicted_ms": 144906.941774,
+   "actual_env_ms": 13054.408725351095,
+   "cache_hit": false,
+   "valid": true
+  },
+  {
+   "run_id": "rg0",
+   "policy": "fifo",
+   "source_profile_id": "swesmith/iamkun__dayjs.c8a26460",
+   "target_profile_id": "swesmith/redux-saga__redux-saga.a4ace10d",
+   "predicted_ms": 137572.429229,
+   "actual_env_ms": 7125.072268769145,
+   "cache_hit": false,
+   "valid": true
+  },
+  {
+   "run_id": "rg0",
+   "policy": "fifo",
+   "source_profile_id": "swesmith/redux-saga__redux-saga.a4ace10d",
+   "target_profile_id": "swesmith/iamkun__dayjs.c8a26460",
+   "predicted_ms": 144906.941774,
+   "actual_env_ms": 11741.67466070503,
+   "cache_hit": false,
+   "valid": true
+  },
+  {
+   "run_id": "rg0",
+   "policy": "fifo",
+   "source_profile_id": "swesmith/iamkun__dayjs.c8a26460",
+   "target_profile_id": "swesmith/emotion-js__emotion.b882bcba",
+   "predicted_ms": 237926.245549,
+   "actual_env_ms": 41362.26884368807,
+   "cache_hit": false,
+   "valid": true
+  },
+  {
+   "run_id": "rg0",
+   "policy": "fifo",
+   "source_profile_id": "swesmith/emotion-js__emotion.b882bcba",
+   "target_profile_id": "swesmith/foliojs__pdfkit.d0108157",
+   "predicted_ms": 125864.330649,
+   "actual_env_ms": 3523.268080316484,
+   "cache_hit": false,
+   "valid": true
+  },
+  {
+   "run_id": "rg0",
+   "policy": "fifo",
+   "source_profile_id": "swesmith/foliojs__pdfkit.d0108157",
+   "target_profile_id": "swesmith/caolan__async.23dbf76a",
+   "predicted_ms": 44558.917921,
+   "actual_env_ms": 3382.673696614802,
+   "cache_hit": false,
+   "valid": true
+  },
+  {
+   "run_id": "rg0",
+   "policy": "fifo",
+   "source_profile_id": "swesmith/caolan__async.23dbf76a",
+   "target_profile_id": "swesmith/emotion-js__emotion.b882bcba",
+   "predicted_ms": 230758.115812,
+   "actual_env_ms": 37718.527829274535,
+   "cache_hit": false,
+   "valid": true
+  },
+  {
+   "run_id": "rg0",
+   "policy": "fifo",
+   "source_profile_id": "swesmith/emotion-js__emotion.b882bcba",
+   "target_profile_id": "swesmith/advplyr__audiobookshelf.626596b1",
+   "predicted_ms": 75116.812787,
+   "actual_env_ms": 48784.14500225335,
+   "cache_hit": false,
+   "valid": true
+  },
+  {
+   "run_id": "rg0",
+   "policy": "fifo",
+   "source_profile_id": "swesmith/advplyr__audiobookshelf.626596b1",
+   "target_profile_id": "swesmith/websockets__ws.726c3732",
+   "predicted_ms": 37218.61291,
+   "actual_env_ms": 1708.0756546929479,
+   "cache_hit": false,
+   "valid": true
+  },
+  {
+   "run_id": "rg0",
+   "policy": "fifo",
+   "source_profile_id": "swesmith/websockets__ws.726c3732",
+   "target_profile_id": "swesmith/emotion-js__emotion.b882bcba",
+   "predicted_ms": 218264.176056,
+   "actual_env_ms": 35191.27967674285,
+   "cache_hit": false,
+   "valid": true
+  },
+  {
+   "run_id": "rg0",
+   "policy": "fifo",
+   "source_profile_id": "swesmith/emotion-js__emotion.b882bcba",
+   "target_profile_id": "swesmith/websockets__ws.726c3732",
+   "predicted_ms": 24730.46562,
+   "actual_env_ms": 2041.2054071202874,
+   "cache_hit": false,
+   "valid": true
+  },
+  {
+   "run_id": "rg0",
+   "policy": "fifo",
+   "source_profile_id": "swesmith/websockets__ws.726c3732",
+   "target_profile_id": "swesmith/advplyr__audiobookshelf.626596b1",
+   "predicted_ms": 75111.02032,
+   "actual_env_ms": 48353.555761277676,
+   "cache_hit": false,
+   "valid": true
+  },
+  {
+   "run_id": "rg0",
+   "policy": "fifo",
+   "source_profile_id": "swesmith/advplyr__audiobookshelf.626596b1",
+   "target_profile_id": "swesmith/axios__axios.ef36347f",
+   "predicted_ms": 238092.628357,
+   "actual_env_ms": 9226.645003072917,
+   "cache_hit": false,
+   "valid": true
+  },
+  {
+   "run_id": "rg0",
+   "policy": "fifo",
+   "source_profile_id": "swesmith/axios__axios.ef36347f",
+   "target_profile_id": "swesmith/foliojs__pdfkit.d0108157",
+   "predicted_ms": 138421.137699,
+   "actual_env_ms": 4208.409504033625,
+   "cache_hit": false,
+   "valid": true
+  },
+  {
+   "run_id": "rg0",
+   "policy": "fifo",
+   "source_profile_id": "swesmith/foliojs__pdfkit.d0108157",
+   "target_profile_id": "swesmith/iamkun__dayjs.c8a26460",
+   "predicted_ms": 144906.941774,
+   "actual_env_ms": 13442.250237800181,
+   "cache_hit": false,
+   "valid": true
+  },
+  {
+   "run_id": "rg0",
+   "policy": "fifo",
+   "source_profile_id": "swesmith/iamkun__dayjs.c8a26460",
+   "target_profile_id": "swesmith/foliojs__pdfkit.d0108157",
+   "predicted_ms": 138421.137699,
+   "actual_env_ms": 4244.603684172034,
+   "cache_hit": false,
+   "valid": true
+  },
+  {
+   "run_id": "rg0",
+   "policy": "fifo",
+   "source_profile_id": "swesmith/foliojs__pdfkit.d0108157",
+   "target_profile_id": "swesmith/websockets__ws.726c3732",
+   "predicted_ms": 24730.46562,
+   "actual_env_ms": 2002.623506821692,
+   "cache_hit": false,
+   "valid": true
+  },
+  {
+   "run_id": "rg0",
+   "policy": "fifo",
+   "source_profile_id": "swesmith/websockets__ws.726c3732",
+   "target_profile_id": "swesmith/websockets__ws.726c3732",
+   "predicted_ms": 0.0,
+   "actual_env_ms": 2043.6210595071316,
+   "cache_hit": false,
+   "valid": true
+  },
+  {
+   "run_id": "rg0",
+   "policy": "fifo",
+   "source_profile_id": "swesmith/websockets__ws.726c3732",
+   "target_profile_id": "swesmith/axios__axios.ef36347f",
+   "predicted_ms": 238092.628357,
+   "actual_env_ms": 8973.738041706383,
+   "cache_hit": false,
+   "valid": true
+  },
+  {
+   "run_id": "rg0",
+   "policy": "fifo",
+   "source_profile_id": "swesmith/axios__axios.ef36347f",
+   "target_profile_id": "swesmith/foliojs__pdfkit.d0108157",
+   "predicted_ms": 138421.137699,
+   "actual_env_ms": 4130.3064078092575,
+   "cache_hit": false,
+   "valid": true
+  },
+  {
+   "run_id": "rg0",
+   "policy": "fifo",
+   "source_profile_id": "swesmith/foliojs__pdfkit.d0108157",
+   "target_profile_id": "swesmith/redux-saga__redux-saga.a4ace10d",
+   "predicted_ms": 125078.489473,
+   "actual_env_ms": 8531.92919678986,
+   "cache_hit": false,
+   "valid": true
+  },
+  {
+   "run_id": "rg0",
+   "policy": "fifo",
+   "source_profile_id": "swesmith/redux-saga__redux-saga.a4ace10d",
+   "target_profile_id": "swesmith/axios__axios.ef36347f",
+   "predicted_ms": 245260.758094,
+   "actual_env_ms": 9278.563563711941,
+   "cache_hit": false,
+   "valid": true
+  },
+  {
+   "run_id": "rg0",
+   "policy": "fifo",
+   "source_profile_id": "swesmith/axios__axios.ef36347f",
+   "target_profile_id": "swesmith/advplyr__audiobookshelf.626596b1",
+   "predicted_ms": 75116.812787,
+   "actual_env_ms": 45539.35132268816,
+   "cache_hit": false,
+   "valid": true
+  },
+  {
+   "run_id": "rg0",
+   "policy": "fifo",
+   "source_profile_id": "swesmith/advplyr__audiobookshelf.626596b1",
+   "target_profile_id": "swesmith/advplyr__audiobookshelf.626596b1",
+   "predicted_ms": 0.0,
+   "actual_env_ms": 46333.39430484921,
+   "cache_hit": false,
+   "valid": true
+  }
+ ],
+ "decisions": [
+  {
+   "run_id": "rg0",
+   "decision_id": 0,
+   "policy": "fifo",
+   "pending": 30,
+   "chosen_task_id": "iamkun__dayjs.c8a26460.func_pm_remove_ternary__4rbx3wue",
+   "chosen_profile": "swesmith/iamkun__dayjs.c8a26460",
+   "predicted_ms": null,
+   "decision_ms": 0.03618467599153519,
+   "cache_hit": false
+  },
+  {
+   "run_id": "rg0",
+   "decision_id": 1,
+   "policy": "fifo",
+   "pending": 29,
+   "chosen_task_id": "axios__axios.ef36347f.func_pm_op_break_chains__s1nfrrub",
+   "chosen_profile": "swesmith/axios__axios.ef36347f",
+   "predicted_ms": 232766.818338,
+   "decision_ms": 0.08655153214931488,
+   "cache_hit": false
+  },
+  {
+   "run_id": "rg0",
+   "decision_id": 2,
+   "policy": "fifo",
+   "pending": 28,
+   "chosen_task_id": "redux-saga__redux-saga.a4ace10d.func_pm_op_flip__u40ziouc",
+   "chosen_profile": "swesmith/redux-saga__redux-saga.a4ace10d",
+   "predicted_ms": 137572.429229,
+   "decision_ms": 0.029454007744789124,
+   "cache_hit": false
+  },
+  {
+   "run_id": "rg0",
+   "decision_id": 3,
+   "policy": "fifo",
+   "pending": 27,
+   "chosen_task_id": "emotion-js__emotion.b882bcba.func_pm_op_swap__tsrbgi8f",
+   "chosen_profile": "swesmith/emotion-js__emotion.b882bcba",
+   "predicted_ms": 225432.305793,
+   "decision_ms": 0.04028063267469406,
+   "cache_hit": false
+  },
+  {
+   "run_id": "rg0",
+   "decision_id": 4,
+   "policy": "fifo",
+   "pending": 26,
+   "chosen_task_id": "caolan__async.23dbf76a.func_pm_remove_assign__l9rab472",
+   "chosen_profile": "swesmith/caolan__async.23dbf76a",
+   "predicted_ms": 44558.917921,
+   "decision_ms": 0.052179209887981415,
+   "cache_hit": false
+  },
+  {
+   "run_id": "rg0",
+   "decision_id": 5,
+   "policy": "fifo",
+   "pending": 25,
+   "chosen_task_id": "redux-saga__redux-saga.a4ace10d.func_pm_op_flip__olg7yj1o",
+   "chosen_profile": "swesmith/redux-saga__redux-saga.a4ace10d",
+   "predicted_ms": 133988.364361,
+   "decision_ms": 0.032248906791210175,
+   "cache_hit": false
+  },
+  {
+   "run_id": "rg0",
+   "decision_id": 6,
+   "policy": "fifo",
+   "pending": 24,
+   "chosen_task_id": "iamkun__dayjs.c8a26460.func_pm_arg_swap__6hisryjb",
+   "chosen_profile": "swesmith/iamkun__dayjs.c8a26460",
+   "predicted_ms": 144906.941774,
+   "decision_ms": 0.05445163697004318,
+   "cache_hit": false
+  },
+  {
+   "run_id": "rg0",
+   "decision_id": 7,
+   "policy": "fifo",
+   "pending": 23,
+   "chosen_task_id": "redux-saga__redux-saga.a4ace10d.func_pm_op_change_const__mpwmnwh5",
+   "chosen_profile": "swesmith/redux-saga__redux-saga.a4ace10d",
+   "predicted_ms": 137572.429229,
+   "decision_ms": 0.026831403374671936,
+   "cache_hit": false
+  },
+  {
+   "run_id": "rg0",
+   "decision_id": 8,
+   "policy": "fifo",
+   "pending": 22,
+   "chosen_task_id": "iamkun__dayjs.c8a26460.func_pm_remove_ternary__yuewbuu5",
+   "chosen_profile": "swesmith/iamkun__dayjs.c8a26460",
+   "predicted_ms": 144906.941774,
+   "decision_ms": 0.02567935734987259,
+   "cache_hit": false
+  },
+  {
+   "run_id": "rg0",
+   "decision_id": 9,
+   "policy": "fifo",
+   "pending": 21,
+   "chosen_task_id": "emotion-js__emotion.b882bcba.func_pm_op_swap__63f0sbfq",
+   "chosen_profile": "swesmith/emotion-js__emotion.b882bcba",
+   "predicted_ms": 237926.245549,
+   "decision_ms": 0.024828128516674042,
+   "cache_hit": false
+  },
+  {
+   "run_id": "rg0",
+   "decision_id": 10,
+   "policy": "fifo",
+   "pending": 20,
+   "chosen_task_id": "foliojs__pdfkit.d0108157.func_pm_remove_cond__zzmbphiq",
+   "chosen_profile": "swesmith/foliojs__pdfkit.d0108157",
+   "predicted_ms": 125864.330649,
+   "decision_ms": 0.027011148631572723,
+   "cache_hit": false
+  },
+  {
+   "run_id": "rg0",
+   "decision_id": 11,
+   "policy": "fifo",
+   "pending": 19,
+   "chosen_task_id": "caolan__async.23dbf76a.func_pm_op_change_const__vvd4d1op",
+   "chosen_profile": "swesmith/caolan__async.23dbf76a",
+   "predicted_ms": 44558.917921,
+   "decision_ms": 0.025678426027297974,
+   "cache_hit": false
+  },
+  {
+   "run_id": "rg0",
+   "decision_id": 12,
+   "policy": "fifo",
+   "pending": 18,
+   "chosen_task_id": "emotion-js__emotion.b882bcba.func_pm_remove_loop__lbnwexea",
+   "chosen_profile": "swesmith/emotion-js__emotion.b882bcba",
+   "predicted_ms": 230758.115812,
+   "decision_ms": 0.02581905573606491,
+   "cache_hit": false
+  },
+  {
+   "run_id": "rg0",
+   "decision_id": 13,
+   "policy": "fifo",
+   "pending": 17,
+   "chosen_task_id": "advplyr__audiobookshelf.626596b1.func_pm_remove_cond__nzdn0d6q",
+   "chosen_profile": "swesmith/advplyr__audiobookshelf.626596b1",
+   "predicted_ms": 75116.812787,
+   "decision_ms": 0.0796997919678688,
+   "cache_hit": false
+  },
+  {
+   "run_id": "rg0",
+   "decision_id": 14,
+   "policy": "fifo",
+   "pending": 16,
+   "chosen_task_id": "websockets__ws.726c3732.func_pm_remove_cond__juu420kd",
+   "chosen_profile": "swesmith/websockets__ws.726c3732",
+   "predicted_ms": 37218.61291,
+   "decision_ms": 0.027251429855823517,
+   "cache_hit": false
+  },
+  {
+   "run_id": "rg0",
+   "decision_id": 15,
+   "policy": "fifo",
+   "pending": 15,
+   "chosen_task_id": "emotion-js__emotion.b882bcba.func_pm_op_flip__pj0bxo8q",
+   "chosen_profile": "swesmith/emotion-js__emotion.b882bcba",
+   "predicted_ms": 218264.176056,
+   "decision_ms": 0.02533756196498871,
+   "cache_hit": false
+  },
+  {
+   "run_id": "rg0",
+   "decision_id": 16,
+   "policy": "fifo",
+   "pending": 14,
+   "chosen_task_id": "websockets__ws.726c3732.func_pm_ctrl_invert_if__xfxyos1y",
+   "chosen_profile": "swesmith/websockets__ws.726c3732",
+   "predicted_ms": 24730.46562,
+   "decision_ms": 0.04728231579065323,
+   "cache_hit": false
+  },
+  {
+   "run_id": "rg0",
+   "decision_id": 17,
+   "policy": "fifo",
+   "pending": 13,
+   "chosen_task_id": "advplyr__audiobookshelf.626596b1.func_pm_remove_loop__s7cqke8r",
+   "chosen_profile": "swesmith/advplyr__audiobookshelf.626596b1",
+   "predicted_ms": 75111.02032,
+   "decision_ms": 0.024638138711452484,
+   "cache_hit": false
+  },
+  {
+   "run_id": "rg0",
+   "decision_id": 18,
+   "policy": "fifo",
+   "pending": 12,
+   "chosen_task_id": "axios__axios.ef36347f.func_pm_op_flip__xpvglp2e",
+   "chosen_profile": "swesmith/axios__axios.ef36347f",
+   "predicted_ms": 238092.628357,
+   "decision_ms": 0.07297936826944351,
+   "cache_hit": false
+  },
+  {
+   "run_id": "rg0",
+   "decision_id": 19,
+   "policy": "fifo",
+   "pending": 11,
+   "chosen_task_id": "foliojs__pdfkit.d0108157.func_pm_remove_assign__9f6pmdmf",
+   "chosen_profile": "swesmith/foliojs__pdfkit.d0108157",
+   "predicted_ms": 138421.137699,
+   "decision_ms": 0.030707567930221558,
+   "cache_hit": false
+  },
+  {
+   "run_id": "rg0",
+   "decision_id": 20,
+   "policy": "fifo",
+   "pending": 10,
+   "chosen_task_id": "iamkun__dayjs.c8a26460.func_pm_ternary_swap__t0v6jked",
+   "chosen_profile": "swesmith/iamkun__dayjs.c8a26460",
+   "predicted_ms": 144906.941774,
+   "decision_ms": 0.025037676095962524,
+   "cache_hit": false
+  },
+  {
+   "run_id": "rg0",
+   "decision_id": 21,
+   "policy": "fifo",
+   "pending": 9,
+   "chosen_task_id": "foliojs__pdfkit.d0108157.func_pm_op_break_chains__bfbsu48h",
+   "chosen_profile": "swesmith/foliojs__pdfkit.d0108157",
+   "predicted_ms": 138421.137699,
+   "decision_ms": 0.0264802947640419,
+   "cache_hit": false
+  },
+  {
+   "run_id": "rg0",
+   "decision_id": 22,
+   "policy": "fifo",
+   "pending": 8,
+   "chosen_task_id": "websockets__ws.726c3732.func_pm_op_flip__ibar295b",
+   "chosen_profile": "swesmith/websockets__ws.726c3732",
+   "predicted_ms": 24730.46562,
+   "decision_ms": 0.02298504114151001,
+   "cache_hit": false
+  },
+  {
+   "run_id": "rg0",
+   "decision_id": 23,
+   "policy": "fifo",
+   "pending": 7,
+   "chosen_task_id": "websockets__ws.726c3732.func_pm_op_change_const__4vv4jbja",
+   "chosen_profile": "swesmith/websockets__ws.726c3732",
+   "predicted_ms": 0.0,
+   "decision_ms": 0.02805236726999283,
+   "cache_hit": false
+  },
+  {
+   "run_id": "rg0",
+   "decision_id": 24,
+   "policy": "fifo",
+   "pending": 6,
+   "chosen_task_id": "axios__axios.ef36347f.func_pm_remove_ternary__mjf5cz7g",
+   "chosen_profile": "swesmith/axios__axios.ef36347f",
+   "predicted_ms": 238092.628357,
+   "decision_ms": 0.030365772545337677,
+   "cache_hit": false
+  },
+  {
+   "run_id": "rg0",
+   "decision_id": 25,
+   "policy": "fifo",
+   "pending": 5,
+   "chosen_task_id": "foliojs__pdfkit.d0108157.func_pm_op_change__buk9ibhx",
+   "chosen_profile": "swesmith/foliojs__pdfkit.d0108157",
+   "predicted_ms": 138421.137699,
+   "decision_ms": 0.0305958092212677,
+   "cache_hit": false
+  },
+  {
+   "run_id": "rg0",
+   "decision_id": 26,
+   "policy": "fifo",
+   "pending": 4,
+   "chosen_task_id": "redux-saga__redux-saga.a4ace10d.func_pm_arg_swap__xcuqxp1w",
+   "chosen_profile": "swesmith/redux-saga__redux-saga.a4ace10d",
+   "predicted_ms": 125078.489473,
+   "decision_ms": 0.029413960874080658,
+   "cache_hit": false
+  },
+  {
+   "run_id": "rg0",
+   "decision_id": 27,
+   "policy": "fifo",
+   "pending": 3,
+   "chosen_task_id": "axios__axios.ef36347f.func_pm_op_swap__xzbkijf8",
+   "chosen_profile": "swesmith/axios__axios.ef36347f",
+   "predicted_ms": 245260.758094,
+   "decision_ms": 0.025919638574123383,
+   "cache_hit": false
+  },
+  {
+   "run_id": "rg0",
+   "decision_id": 28,
+   "policy": "fifo",
+   "pending": 2,
+   "chosen_task_id": "advplyr__audiobookshelf.626596b1.func_pm_remove_assign__ug2sgm7c",
+   "chosen_profile": "swesmith/advplyr__audiobookshelf.626596b1",
+   "predicted_ms": 75116.812787,
+   "decision_ms": 0.0332193449139595,
+   "cache_hit": false
+  },
+  {
+   "run_id": "rg0",
+   "decision_id": 29,
+   "policy": "fifo",
+   "pending": 1,
+   "chosen_task_id": "advplyr__audiobookshelf.626596b1.func_pm_arg_swap__tdn9bi05",
+   "chosen_profile": "swesmith/advplyr__audiobookshelf.626596b1",
+   "predicted_ms": 0.0,
+   "decision_ms": 0.05126744508743286,
+   "cache_hit": false
+  }
+ ]
+}
