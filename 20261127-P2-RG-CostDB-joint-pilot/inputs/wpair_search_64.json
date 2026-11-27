@@ -1,0 +1,8 @@
+{
+ "inventory": "pilot/data/smith_js_ts_profiles.jsonl",
+ "profiles": 64,
+ "repos": 64,
+ "same_repo_multi_profile": {},
+ "wpair_status": "NOT EXERCISED",
+ "note": "W30 has 9 roots / 9 distinct object keys; 64-profile inventory has one commit per repo, so no real A/B same-root pair."
+}

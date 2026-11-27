@@ -1,0 +1,33 @@
+[
+ {
+  "test": "lock_change_invalidates",
+  "before": "bbbcc036dd576a3f",
+  "after": "4d02b43da35c5ea7",
+  "pass": true
+ },
+ {
+  "test": "manifest_change_invalidates",
+  "before": "4d02b43da35c5ea7",
+  "after": "b583e928d26f6b3b",
+  "pass": true
+ },
+ {
+  "test": "same_key_single_publish",
+  "builds": 1,
+  "values": [
+   "v",
+   "v"
+  ],
+  "pass": true
+ },
+ {
+  "test": "failed_build_clean_retry",
+  "first_clean": true,
+  "calls": [
+   "fail",
+   "ok"
+  ],
+  "final": "ok",
+  "pass": true
+ }
+]

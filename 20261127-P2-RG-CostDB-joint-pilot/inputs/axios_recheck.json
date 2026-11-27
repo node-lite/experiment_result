@@ -1,0 +1,74 @@
+[
+ {
+  "i": 0,
+  "ready": true,
+  "rc": 14,
+  "fails": [
+   "supports http with nodejs should support beforeRedirect and proxy with redirect",
+   "supports http with nodejs should support HTTP proxies",
+   "supports http with nodejs should support HTTPS proxies",
+   "supports http with nodejs should support proxy set via env var",
+   "supports http with nodejs should support HTTPS proxy set via env var",
+   "supports http with nodejs should re-evaluate proxy on redirect when proxy set via env var",
+   "supports http with nodejs should not use proxy for domains in no_proxy",
+   "supports http with nodejs should use proxy for domains not in no_proxy",
+   "supports http with nodejs should support HTTP proxy auth",
+   "supports http with nodejs should support proxy auth from env",
+   "supports http with nodejs should support proxy auth with header",
+   "supports http with nodejs should respect formSerializer config",
+   "supports http with nodejs FormData toFormData helper should properly serialize nested objects for parsing with multer.js (express.js)",
+   "supports http with nodejs URLEncoded Form should post object data as url-encoded form if content-type is application/x-www-form-urlencoded"
+  ],
+  "passes": 99,
+  "n": 14,
+  "test_ms": 47114.19698900045
+ },
+ {
+  "i": 1,
+  "ready": true,
+  "rc": 14,
+  "fails": [
+   "supports http with nodejs should support beforeRedirect and proxy with redirect",
+   "supports http with nodejs should support HTTP proxies",
+   "supports http with nodejs should support HTTPS proxies",
+   "supports http with nodejs should support proxy set via env var",
+   "supports http with nodejs should support HTTPS proxy set via env var",
+   "supports http with nodejs should re-evaluate proxy on redirect when proxy set via env var",
+   "supports http with nodejs should not use proxy for domains in no_proxy",
+   "supports http with nodejs should use proxy for domains not in no_proxy",
+   "supports http with nodejs should support HTTP proxy auth",
+   "supports http with nodejs should support proxy auth from env",
+   "supports http with nodejs should support proxy auth with header",
+   "supports http with nodejs should respect formSerializer config",
+   "supports http with nodejs FormData toFormData helper should properly serialize nested objects for parsing with multer.js (express.js)",
+   "supports http with nodejs URLEncoded Form should post object data as url-encoded form if content-type is application/x-www-form-urlencoded"
+  ],
+  "passes": 99,
+  "n": 14,
+  "test_ms": 47137.4721330003
+ },
+ {
+  "i": 2,
+  "ready": true,
+  "rc": 14,
+  "fails": [
+   "supports http with nodejs should support beforeRedirect and proxy with redirect",
+   "supports http with nodejs should support HTTP proxies",
+   "supports http with nodejs should support HTTPS proxies",
+   "supports http with nodejs should support proxy set via env var",
+   "supports http with nodejs should support HTTPS proxy set via env var",
+   "supports http with nodejs should re-evaluate proxy on redirect when proxy set via env var",
+   "supports http with nodejs should not use proxy for domains in no_proxy",
+   "supports http with nodejs should use proxy for domains not in no_proxy",
+   "supports http with nodejs should support HTTP proxy auth",
+   "supports http with nodejs should support proxy auth from env",
+   "supports http with nodejs should support proxy auth with header",
+   "supports http with nodejs should respect formSerializer config",
+   "supports http with nodejs FormData toFormData helper should properly serialize nested objects for parsing with multer.js (express.js)",
+   "supports http with nodejs URLEncoded Form should post object data as url-encoded form if content-type is application/x-www-form-urlencoded"
+  ],
+  "passes": 99,
+  "n": 14,
+  "test_ms": 47134.18672700027
+ }
+]
