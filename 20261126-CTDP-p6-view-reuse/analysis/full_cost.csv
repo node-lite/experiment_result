@@ -1,0 +1,7 @@
+method,prep_s,online_s,full_s,note
+P0-R,0.0,315.994692865,315.994692865,Native demand + view reuse; package downloads included in online view prep
+P2-R,0.0,218.982584372,218.982584372,Native pipeline + view reuse; package downloads included in online view prep
+P3-R,497.342,240.87689422,738.21889422,CTDP 8-profile complete prep (discover..validate) + online
+P6,497.342,223.034791816,720.3767918159999,CTDP 8-profile complete prep + Pipelined view reuse
+P4 old (no reuse),839.254,582.377165616,1421.631165616,"Reference only: 10-profile prep, old duplicate-install run"
+P3 old (no reuse),839.254,639.294478614,1478.548478614,"Reference only: 10-profile prep, old duplicate-install run"

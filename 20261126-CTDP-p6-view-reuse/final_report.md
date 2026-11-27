@@ -55,3 +55,26 @@ Status: **PILOT ONLY / PARTIAL** — 8 profiles、30 个真实 SWE-smith 任务�
 ## 6. 结论一句话
 
 **把预热产物直接复用后，旧 P4 的 582 s 降到 P6 的 223 s（2.61×），pipeline 也终于比按需快 1.42×；但这 2.6× 主要来自“去掉重复安装”，而不是 CTDP——同口径的 native pipeline P2-R 是 219 s，反而略快于 P6。**
+
+## 7. 口径 B：完整成本（新增，2026-11-27）
+
+CTDP 8-profile 完整预准备在空 out/CAS 上实测：
+
+`discover 12.173 + resolve 7.448 + normalize 0.575 + aggregate 0.412 + prefetch 211.674 + warm-cache 173.881 + validate 91.179 = 497.342 s`
+
+| Method | Prep (s) | Online (s) | Full (s) | 说明 |
+|---|---:|---:|---:|---|
+| P0-R | 0 | 315.995 | 315.995 | 原生下载已包含在 view 准备中 |
+| P2-R | 0 | 218.983 | 218.983 | 原生下载已包含在 view 准备中 |
+| P3-R | 497.342 | 240.877 | 738.219 | CTDP 完整准备 + eager view reuse |
+| **P6** | **497.342** | **223.035** | **720.377** | CTDP 完整准备 + pipelined view reuse |
+| P4 old | 839.254 | 582.377 | 1421.631 | 仅参考：10-profile 准备、无 reuse |
+| P3 old | 839.254 | 639.294 | 1478.548 | 仅参考：10-profile 准备、无 reuse |
+
+结论：
+
+- P6 完整成本 **720.4 s**，P2-R **219.0 s**，P0-R **316.0 s**；P2-R 比 P6 快 **3.29×**，P0-R 快 **2.28×**。
+- P6 相对 P3-R 仅快 **2.4%**（720.4 vs 738.2）。
+- P6 相对旧 P4 的 1421.6 s 快 **1.97×**，但这仍是“view reuse”的贡献。
+- 完整成本下，CTDP 的一次性 497.3 s 无法被 30 个任务摊销；CTDP 仍不具竞争力。
+- 注意：P6 在线 223.0 s 是用已有 10-profile CAS 测的；prep8 是新鲜 8-profile CAS。两者内容对 8 个 profile 等价，差异应很小，但未重跑 P6-on-prep8。
