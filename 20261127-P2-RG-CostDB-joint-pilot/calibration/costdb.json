@@ -1,0 +1,16 @@
+{
+ "source": "/mnt/Data/xingkun/node-lite/pip_reuse_clean/P2-R/results/P2-R.json",
+ "prep_s": {
+  "iamkun__dayjs.c8a26460": 21.991153746,
+  "axios__axios.ef36347f": 16.925907204999998,
+  "redux-saga__redux-saga.a4ace10d": 25.757145232,
+  "caolan__async.23dbf76a": 13.231650127,
+  "foliojs__pdfkit.d0108157": 11.647962901000001,
+  "emotion-js__emotion.b882bcba": 90.093275327,
+  "websockets__ws.726c3732": 6.5452653849999995,
+  "advplyr__audiobookshelf.626596b1": 77.894083009
+ },
+ "attach_s": 0.7838588105514646,
+ "test_s": 1.7469839244149625,
+ "prep_global_s": 19.458530475499998
+}

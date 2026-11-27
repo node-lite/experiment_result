@@ -1,0 +1,8 @@
+{
+ "G1": "PARTIAL",
+ "G2": "PASS",
+ "G3": "NOT EXERCISED",
+ "G4": "PASS",
+ "G5": "PARTIAL",
+ "overall": "PARTIAL - 12/12 done; Wpair not exercised; reference drift"
+}

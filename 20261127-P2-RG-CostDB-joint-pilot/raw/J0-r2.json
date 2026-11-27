@@ -1,0 +1,695 @@
+{
+ "run_id": "J0",
+ "repeat": 2,
+ "ttfe_s": 19.134393508,
+ "makespan_s": 383.103928458,
+ "full_s": 383.103942029,
+ "full_cost_s": 383.103942029,
+ "prep_s": 0.0,
+ "wait_s": 0.0,
+ "view_prepare_s": 222.27752538799905,
+ "attach_s": 28.786257372001273,
+ "test_s": 113.23497201299688,
+ "attempted": 30,
+ "valid": 29,
+ "view_hits": 22,
+ "decisions": [],
+ "rg": [],
+ "records": [
+  {
+   "run_id": "J0",
+   "task_id": "iamkun__dayjs.c8a26460.func_pm_remove_ternary__4rbx3wue",
+   "profile_id": "swesmith/iamkun__dayjs.c8a26460",
+   "index": 0,
+   "view_hit": false,
+   "attach_ms": 569.1452340006435,
+   "test_ms": 1908.6856690000786,
+   "valid": true,
+   "ready": true,
+   "rc": 1,
+   "failures": [
+    "UTC Offset get utc offset with a negative valid string value, format: HH:mm",
+    "UTC Offset get utc offset with a negative valid string value, format: HHmm"
+   ],
+   "exec_start_ns": 19134393508,
+   "finished_ns": 21416904388
+  },
+  {
+   "run_id": "J0",
+   "task_id": "axios__axios.ef36347f.func_pm_op_break_chains__s1nfrrub",
+   "profile_id": "swesmith/axios__axios.ef36347f",
+   "index": 1,
+   "view_hit": false,
+   "attach_ms": 737.3018649996084,
+   "test_ms": 167.86092599977565,
+   "valid": true,
+   "ready": true,
+   "rc": 1,
+   "failures": [
+    "helpers::parseProtocol should parse protocol part if it exists"
+   ],
+   "exec_start_ns": 37528022970,
+   "finished_ns": 38181453151
+  },
+  {
+   "run_id": "J0",
+   "task_id": "redux-saga__redux-saga.a4ace10d.func_pm_op_flip__u40ziouc",
+   "profile_id": "swesmith/redux-saga__redux-saga.a4ace10d",
+   "index": 2,
+   "view_hit": false,
+   "attach_ms": 796.1058440005218,
+   "test_ms": 1619.0063590001955,
+   "valid": true,
+   "ready": true,
+   "rc": 1,
+   "failures": [
+    "joining multiple tasks"
+   ],
+   "exec_start_ns": 58892567051,
+   "finished_ns": 61013132471
+  },
+  {
+   "run_id": "J0",
+   "task_id": "emotion-js__emotion.b882bcba.func_pm_op_swap__tsrbgi8f",
+   "profile_id": "swesmith/emotion-js__emotion.b882bcba",
+   "index": 3,
+   "view_hit": false,
+   "attach_ms": 3168.6220130004585,
+   "test_ms": 3508.4903229999327,
+   "valid": true,
+   "ready": true,
+   "rc": 1,
+   "failures": [
+    "toHaveStyleRule matches styles on the focus, hover targets",
+    "toHaveStyleRule matches styles on the nested component or html element",
+    "toHaveStyleRule matches target styles by regex",
+    "toHaveStyleRule matches styles with target and media options"
+   ],
+   "exec_start_ns": 148290575760,
+   "finished_ns": 153593108351
+  },
+  {
+   "run_id": "J0",
+   "task_id": "caolan__async.23dbf76a.func_pm_remove_assign__l9rab472",
+   "profile_id": "swesmith/caolan__async.23dbf76a",
+   "index": 4,
+   "view_hit": false,
+   "attach_ms": 337.9655670005377,
+   "test_ms": 6418.726715000048,
+   "valid": true,
+   "ready": true,
+   "rc": 1,
+   "failures": [
+    "retry should not require a callback"
+   ],
+   "exec_start_ns": 160733700646,
+   "finished_ns": 167380790809
+  },
+  {
+   "run_id": "J0",
+   "task_id": "redux-saga__redux-saga.a4ace10d.func_pm_op_flip__olg7yj1o",
+   "profile_id": "swesmith/redux-saga__redux-saga.a4ace10d",
+   "index": 5,
+   "view_hit": true,
+   "attach_ms": 802.6870359999521,
+   "test_ms": 16635.786456999995,
+   "valid": true,
+   "ready": true,
+   "rc": 1,
+   "failures": [
+    "effectMiddlewares - single",
+    "effectMiddlewares - multiple",
+    "effectMiddlewares - nested task"
+   ],
+   "exec_start_ns": 168227529987,
+   "finished_ns": 185372800918
+  },
+  {
+   "run_id": "J0",
+   "task_id": "iamkun__dayjs.c8a26460.func_pm_arg_swap__6hisryjb",
+   "profile_id": "swesmith/iamkun__dayjs.c8a26460",
+   "index": 6,
+   "view_hit": true,
+   "attach_ms": 575.0215709995246,
+   "test_ms": 1665.4054319997158,
+   "valid": true,
+   "ready": true,
+   "rc": 1,
+   "failures": [
+    "Serbian cyrillic locale relative time in past and future"
+   ],
+   "exec_start_ns": 185986727239,
+   "finished_ns": 188028606387
+  },
+  {
+   "run_id": "J0",
+   "task_id": "redux-saga__redux-saga.a4ace10d.func_pm_op_change_const__mpwmnwh5",
+   "profile_id": "swesmith/redux-saga__redux-saga.a4ace10d",
+   "index": 7,
+   "view_hit": true,
+   "attach_ms": 803.7316820000342,
+   "test_ms": 1507.907155999419,
+   "valid": true,
+   "ready": true,
+   "rc": 1,
+   "failures": [
+    "effectMiddlewares - single",
+    "effectMiddlewares - nested task"
+   ],
+   "exec_start_ns": 188877263150,
+   "finished_ns": 190883458162
+  },
+  {
+   "run_id": "J0",
+   "task_id": "iamkun__dayjs.c8a26460.func_pm_remove_ternary__yuewbuu5",
+   "profile_id": "swesmith/iamkun__dayjs.c8a26460",
+   "index": 8,
+   "view_hit": true,
+   "attach_ms": 587.5981919998594,
+   "test_ms": 1741.142459999537,
+   "valid": true,
+   "ready": true,
+   "rc": 1,
+   "failures": [
+    "Add Time days (DST)",
+    "Diff (DST)"
+   ],
+   "exec_start_ns": 191512306175,
+   "finished_ns": 193630724524
+  },
+  {
+   "run_id": "J0",
+   "task_id": "emotion-js__emotion.b882bcba.func_pm_op_swap__63f0sbfq",
+   "profile_id": "swesmith/emotion-js__emotion.b882bcba",
+   "index": 9,
+   "view_hit": true,
+   "attach_ms": 3209.266689999822,
+   "test_ms": 3523.758358000123,
+   "valid": true,
+   "ready": true,
+   "rc": 1,
+   "failures": [
+    "toHaveStyleRule matches proper style for css",
+    "toHaveStyleRule matches styles for a component used as selector"
+   ],
+   "exec_start_ns": 196918893482,
+   "finished_ns": 202202016937
+  },
+  {
+   "run_id": "J0",
+   "task_id": "foliojs__pdfkit.d0108157.func_pm_remove_cond__zzmbphiq",
+   "profile_id": "swesmith/foliojs__pdfkit.d0108157",
+   "index": 10,
+   "view_hit": false,
+   "attach_ms": 361.8401379999341,
+   "test_ms": 1794.9714340002174,
+   "valid": true,
+   "ready": true,
+   "rc": 1,
+   "failures": [
+    "Markings accessible document identified as accessible"
+   ],
+   "exec_start_ns": 209985231655,
+   "finished_ns": 212037734063
+  },
+  {
+   "run_id": "J0",
+   "task_id": "caolan__async.23dbf76a.func_pm_op_change_const__vvd4d1op",
+   "profile_id": "swesmith/caolan__async.23dbf76a",
+   "index": 11,
+   "view_hit": true,
+   "attach_ms": 337.8155299997161,
+   "test_ms": 6191.5792239997245,
+   "valid": true,
+   "ready": true,
+   "rc": 1,
+   "failures": [
+    "auto auto results"
+   ],
+   "exec_start_ns": 212420130523,
+   "finished_ns": 218844202309
+  },
+  {
+   "run_id": "J0",
+   "task_id": "emotion-js__emotion.b882bcba.func_pm_remove_loop__lbnwexea",
+   "profile_id": "swesmith/emotion-js__emotion.b882bcba",
+   "index": 12,
+   "view_hit": true,
+   "attach_ms": 3131.2916369997765,
+   "test_ms": 3554.734279000513,
+   "valid": true,
+   "ready": true,
+   "rc": 1,
+   "failures": [
+    "enzyme with prop containing css element in fragment"
+   ],
+   "exec_start_ns": 222053528534,
+   "finished_ns": 227398211131
+  },
+  {
+   "run_id": "J0",
+   "task_id": "advplyr__audiobookshelf.626596b1.func_pm_remove_cond__nzdn0d6q",
+   "profile_id": "swesmith/advplyr__audiobookshelf.626596b1",
+   "index": 13,
+   "view_hit": false,
+   "attach_ms": 1275.8899130003556,
+   "test_ms": 285.04083400002855,
+   "valid": true,
+   "ready": true,
+   "rc": 1,
+   "failures": [
+    "Logger setLogLevel should change the log level and log the new level"
+   ],
+   "exec_start_ns": 296858767142,
+   "finished_ns": 297879908756
+  },
+  {
+   "run_id": "J0",
+   "task_id": "websockets__ws.726c3732.func_pm_remove_cond__juu420kd",
+   "profile_id": "swesmith/websockets__ws.726c3732",
+   "index": 14,
+   "view_hit": false,
+   "attach_ms": 121.16704100026254,
+   "test_ms": 166.17584899995563,
+   "valid": true,
+   "ready": true,
+   "rc": 1,
+   "failures": [
+    "bufferUtil concat never returns uninitialized data"
+   ],
+   "exec_start_ns": 300299306183,
+   "finished_ns": 300565381558
+  },
+  {
+   "run_id": "J0",
+   "task_id": "emotion-js__emotion.b882bcba.func_pm_op_flip__pj0bxo8q",
+   "profile_id": "swesmith/emotion-js__emotion.b882bcba",
+   "index": 15,
+   "view_hit": true,
+   "attach_ms": 3278.159353999399,
+   "test_ms": 3553.197853000711,
+   "valid": true,
+   "ready": true,
+   "rc": 1,
+   "failures": [
+    "toHaveStyleRule enzyme supports enzyme `mount` method",
+    "toHaveStyleRule enzyme supports enzyme `shallow` method",
+    "toHaveStyleRule enzyme supports styled components"
+   ],
+   "exec_start_ns": 303923261206,
+   "finished_ns": 309294434973
+  },
+  {
+   "run_id": "J0",
+   "task_id": "websockets__ws.726c3732.func_pm_ctrl_invert_if__xfxyos1y",
+   "profile_id": "swesmith/websockets__ws.726c3732",
+   "index": 16,
+   "view_hit": true,
+   "attach_ms": 121.91953799992916,
+   "test_ms": 1348.569093000151,
+   "valid": true,
+   "ready": true,
+   "rc": 1,
+   "failures": [
+    "WebSocket WHATWG API emulation supports the `addEventListener` method"
+   ],
+   "exec_start_ns": 309428370546,
+   "finished_ns": 310875395736
+  },
+  {
+   "run_id": "J0",
+   "task_id": "advplyr__audiobookshelf.626596b1.func_pm_remove_loop__s7cqke8r",
+   "profile_id": "swesmith/advplyr__audiobookshelf.626596b1",
+   "index": 17,
+   "view_hit": true,
+   "attach_ms": 1226.2834029997975,
+   "test_ms": 279.53064299981634,
+   "valid": true,
+   "ready": true,
+   "rc": 1,
+   "failures": [
+    "Logger setLogLevel should change the log level and log the new level"
+   ],
+   "exec_start_ns": 312195513966,
+   "finished_ns": 313220554897
+  },
+  {
+   "run_id": "J0",
+   "task_id": "axios__axios.ef36347f.func_pm_op_flip__xpvglp2e",
+   "profile_id": "swesmith/axios__axios.ef36347f",
+   "index": 18,
+   "view_hit": true,
+   "attach_ms": 737.6182699999845,
+   "test_ms": 178.77576599948952,
+   "valid": true,
+   "ready": true,
+   "rc": 1,
+   "failures": [
+    "AxiosHeaders normalize() should support auto-formatting"
+   ],
+   "exec_start_ns": 313987105076,
+   "finished_ns": 314656230497
+  },
+  {
+   "run_id": "J0",
+   "task_id": "foliojs__pdfkit.d0108157.func_pm_remove_assign__9f6pmdmf",
+   "profile_id": "swesmith/foliojs__pdfkit.d0108157",
+   "index": 19,
+   "view_hit": true,
+   "attach_ms": 371.9352699999945,
+   "test_ms": 1795.82266000034,
+   "valid": true,
+   "ready": true,
+   "rc": 1,
+   "failures": [
+    "Markings accessible document identified as accessible"
+   ],
+   "exec_start_ns": 315081243239,
+   "finished_ns": 317145567487
+  },
+  {
+   "run_id": "J0",
+   "task_id": "iamkun__dayjs.c8a26460.func_pm_ternary_swap__t0v6jked",
+   "profile_id": "swesmith/iamkun__dayjs.c8a26460",
+   "index": 20,
+   "view_hit": true,
+   "attach_ms": 582.4638550002419,
+   "test_ms": 1904.7436990003916,
+   "valid": true,
+   "ready": true,
+   "rc": 1,
+   "failures": [
+    "UTC Offset get utc offset with a negative valid string value, format: HH:mm",
+    "UTC Offset get utc offset with a positive valid string value, format: HH:mm",
+    "UTC Offset get utc offset with a negative valid string value, format: HHmm",
+    "UTC Offset get utc offset with a positive valid string value, format: HHmm"
+   ],
+   "exec_start_ns": 317765644701,
+   "finished_ns": 320059896247
+  },
+  {
+   "run_id": "J0",
+   "task_id": "foliojs__pdfkit.d0108157.func_pm_op_break_chains__bfbsu48h",
+   "profile_id": "swesmith/foliojs__pdfkit.d0108157",
+   "index": 21,
+   "view_hit": true,
+   "attach_ms": 365.47024799983774,
+   "test_ms": 1687.3984710000514,
+   "valid": true,
+   "ready": true,
+   "rc": 1,
+   "failures": [
+    "Gradient Multiple stops"
+   ],
+   "exec_start_ns": 320477866274,
+   "finished_ns": 322434556145
+  },
+  {
+   "run_id": "J0",
+   "task_id": "websockets__ws.726c3732.func_pm_op_flip__ibar295b",
+   "profile_id": "swesmith/websockets__ws.726c3732",
+   "index": 22,
+   "view_hit": true,
+   "attach_ms": 121.18334699971456,
+   "test_ms": 171.32602499987115,
+   "valid": true,
+   "ready": true,
+   "rc": 1,
+   "failures": [
+    "Sender #send compresses data if compress option is enabled"
+   ],
+   "exec_start_ns": 322568419609,
+   "finished_ns": 322811111853
+  },
+  {
+   "run_id": "J0",
+   "task_id": "websockets__ws.726c3732.func_pm_op_change_const__4vv4jbja",
+   "profile_id": "swesmith/websockets__ws.726c3732",
+   "index": 23,
+   "view_hit": true,
+   "attach_ms": 121.5250820005167,
+   "test_ms": 208.89931399960915,
+   "valid": true,
+   "ready": true,
+   "rc": 1,
+   "failures": [
+    "Receiver emits an error if the sum of fragment lengths exceeds `maxPayload`"
+   ],
+   "exec_start_ns": 322945856217,
+   "finished_ns": 323255217997
+  },
+  {
+   "run_id": "J0",
+   "task_id": "axios__axios.ef36347f.func_pm_remove_ternary__mjf5cz7g",
+   "profile_id": "swesmith/axios__axios.ef36347f",
+   "index": 24,
+   "view_hit": true,
+   "attach_ms": 738.4970470002372,
+   "test_ms": 47137.12767299967,
+   "valid": false,
+   "ready": true,
+   "rc": 14,
+   "failures": [
+    "supports http with nodejs should support beforeRedirect and proxy with redirect",
+    "supports http with nodejs should support HTTP proxies",
+    "supports http with nodejs should support HTTPS proxies",
+    "supports http with nodejs should support proxy set via env var",
+    "supports http with nodejs should support HTTPS proxy set via env var",
+    "supports http with nodejs should re-evaluate proxy on redirect when proxy set via env var",
+    "supports http with nodejs should not use proxy for domains in no_proxy",
+    "supports http with nodejs should use proxy for domains not in no_proxy",
+    "supports http with nodejs should support HTTP proxy auth",
+    "supports http with nodejs should support proxy auth from env",
+    "supports http with nodejs should support proxy auth with header",
+    "supports http with nodejs should respect formSerializer config",
+    "supports http with nodejs FormData toFormData helper should properly serialize nested objects for parsing with multer.js (express.js)",
+    "supports http with nodejs URLEncoded Form should post object data as url-encoded form if content-type is application/x-www-form-urlencoded"
+   ],
+   "exec_start_ns": 324022273349,
+   "finished_ns": 371617591533
+  },
+  {
+   "run_id": "J0",
+   "task_id": "foliojs__pdfkit.d0108157.func_pm_op_change__buk9ibhx",
+   "profile_id": "swesmith/foliojs__pdfkit.d0108157",
+   "index": 25,
+   "view_hit": true,
+   "attach_ms": 358.43698299959215,
+   "test_ms": 1878.5466809995341,
+   "valid": true,
+   "ready": true,
+   "rc": 1,
+   "failures": [
+    "PNGImage Pallete",
+    "PNGImage Pallete indexed transparency 8bit",
+    "PNGImage Pallete indexed transparency 1bit",
+    "PNGImage Interlaced pallete"
+   ],
+   "exec_start_ns": 372027575829,
+   "finished_ns": 374157305519
+  },
+  {
+   "run_id": "J0",
+   "task_id": "redux-saga__redux-saga.a4ace10d.func_pm_arg_swap__xcuqxp1w",
+   "profile_id": "swesmith/redux-saga__redux-saga.a4ace10d",
+   "index": 26,
+   "view_hit": true,
+   "attach_ms": 801.7494039995654,
+   "test_ms": 1677.4259569992864,
+   "valid": true,
+   "ready": true,
+   "rc": 1,
+   "failures": [
+    "saga async put's response handling",
+    "saga error putResolve's response handling",
+    "puts emitted while dispatching saga need not to cause stack overflow"
+   ],
+   "exec_start_ns": 375002688376,
+   "finished_ns": 377177655739
+  },
+  {
+   "run_id": "J0",
+   "task_id": "axios__axios.ef36347f.func_pm_op_swap__xzbkijf8",
+   "profile_id": "swesmith/axios__axios.ef36347f",
+   "index": 27,
+   "view_hit": true,
+   "attach_ms": 728.287657000692,
+   "test_ms": 165.01210999922478,
+   "valid": true,
+   "ready": true,
+   "rc": 1,
+   "failures": [
+    "helpers::parseProtocol should parse protocol part if it exists"
+   ],
+   "exec_start_ns": 377935353523,
+   "finished_ns": 378556278664
+  },
+  {
+   "run_id": "J0",
+   "task_id": "advplyr__audiobookshelf.626596b1.func_pm_remove_assign__ug2sgm7c",
+   "profile_id": "swesmith/advplyr__audiobookshelf.626596b1",
+   "index": 28,
+   "view_hit": true,
+   "attach_ms": 1195.7694490001813,
+   "test_ms": 270.7870639997054,
+   "valid": true,
+   "ready": true,
+   "rc": 1,
+   "failures": [
+    "fileUtils recurseFiles should return filtered file list"
+   ],
+   "exec_start_ns": 379843424799,
+   "finished_ns": 380806624568
+  },
+  {
+   "run_id": "J0",
+   "task_id": "advplyr__audiobookshelf.626596b1.func_pm_arg_swap__tdn9bi05",
+   "profile_id": "swesmith/advplyr__audiobookshelf.626596b1",
+   "index": 29,
+   "view_hit": true,
+   "attach_ms": 1221.5085120005824,
+   "test_ms": 288.53752899976826,
+   "valid": true,
+   "ready": true,
+   "rc": 4,
+   "failures": [
+    "Logger #log should emit log to all connected sockets with appropriate log level",
+    "Logger #log should log fatal messages to console and file regardless of log level",
+    "Logger #log should log note messages to console and file regardless of log level",
+    "Logger socket listeners should add and remove socket listeners"
+   ],
+   "exec_start_ns": 382119951083,
+   "finished_ns": 383103928458
+  }
+ ],
+ "events": [
+  {
+   "ts_ns": 2294,
+   "event": "run_start"
+  },
+  {
+   "ts_ns": 5088,
+   "event": "profile_prepare_start",
+   "profile": "iamkun__dayjs.c8a26460",
+   "bg": false
+  },
+  {
+   "ts_ns": 18529159266,
+   "event": "profile_prepare_end",
+   "profile": "iamkun__dayjs.c8a26460",
+   "bg": false,
+   "ms": 18529.149660999792,
+   "ok": true,
+   "key": "906aece67ab61b01"
+  },
+  {
+   "ts_ns": 21416918730,
+   "event": "profile_prepare_start",
+   "profile": "axios__axios.ef36347f",
+   "bg": false
+  },
+  {
+   "ts_ns": 36761612778,
+   "event": "profile_prepare_end",
+   "profile": "axios__axios.ef36347f",
+   "bg": false,
+   "ms": 15344.687879000048,
+   "ok": true,
+   "key": "a2155e6f42d3608e"
+  },
+  {
+   "ts_ns": 38181465380,
+   "event": "profile_prepare_start",
+   "profile": "redux-saga__redux-saga.a4ace10d",
+   "bg": false
+  },
+  {
+   "ts_ns": 58053836400,
+   "event": "profile_prepare_end",
+   "profile": "redux-saga__redux-saga.a4ace10d",
+   "bg": false,
+   "ms": 19872.36527099958,
+   "ok": true,
+   "key": "a1d19c682d306cdf"
+  },
+  {
+   "ts_ns": 61013145050,
+   "event": "profile_prepare_start",
+   "profile": "emotion-js__emotion.b882bcba",
+   "bg": false
+  },
+  {
+   "ts_ns": 145041180412,
+   "event": "profile_prepare_end",
+   "profile": "emotion-js__emotion.b882bcba",
+   "bg": false,
+   "ms": 84028.02795099979,
+   "ok": true,
+   "key": "4404eba2fb199e17"
+  },
+  {
+   "ts_ns": 153593123143,
+   "event": "profile_prepare_start",
+   "profile": "caolan__async.23dbf76a",
+   "bg": false
+  },
+  {
+   "ts_ns": 160351996491,
+   "event": "profile_prepare_end",
+   "profile": "caolan__async.23dbf76a",
+   "bg": false,
+   "ms": 6758.867018000274,
+   "ok": true,
+   "key": "230e740499ef8298"
+  },
+  {
+   "ts_ns": 202202031850,
+   "event": "profile_prepare_start",
+   "profile": "foliojs__pdfkit.d0108157",
+   "bg": false
+  },
+  {
+   "ts_ns": 209571329619,
+   "event": "profile_prepare_end",
+   "profile": "foliojs__pdfkit.d0108157",
+   "bg": false,
+   "ms": 7369.291158999658,
+   "ok": true,
+   "key": "3a8ca28dc32911dc"
+  },
+  {
+   "ts_ns": 227398226043,
+   "event": "profile_prepare_start",
+   "profile": "advplyr__audiobookshelf.626596b1",
+   "bg": false
+  },
+  {
+   "ts_ns": 295488172258,
+   "event": "profile_prepare_end",
+   "profile": "advplyr__audiobookshelf.626596b1",
+   "bg": false,
+   "ms": 68089.93922399986,
+   "ok": true,
+   "key": "68aa1ac06c3f88b3"
+  },
+  {
+   "ts_ns": 297879925180,
+   "event": "profile_prepare_start",
+   "profile": "websockets__ws.726c3732",
+   "bg": false
+  },
+  {
+   "ts_ns": 300165128865,
+   "event": "profile_prepare_end",
+   "profile": "websockets__ws.726c3732",
+   "bg": false,
+   "ms": 2285.197225000047,
+   "ok": true,
+   "key": "7764c5a8c6539034"
+  },
+  {
+   "ts_ns": 383103944112,
+   "event": "run_end"
+  }
+ ]
+}

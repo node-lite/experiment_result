@@ -1,0 +1,212 @@
+[
+ {
+  "instance_id": "iamkun__dayjs.c8a26460.func_pm_remove_ternary__4rbx3wue",
+  "profile_id": "swesmith/iamkun__dayjs.c8a26460",
+  "files": [
+   "test/plugin/utc.test.js"
+  ]
+ },
+ {
+  "instance_id": "axios__axios.ef36347f.func_pm_op_break_chains__s1nfrrub",
+  "profile_id": "swesmith/axios__axios.ef36347f",
+  "files": [
+   "test/unit/helpers/parseProtocol.js"
+  ]
+ },
+ {
+  "instance_id": "redux-saga__redux-saga.a4ace10d.func_pm_op_flip__u40ziouc",
+  "profile_id": "swesmith/redux-saga__redux-saga.a4ace10d",
+  "files": [
+   "packages/core/__tests__/interpreter/forkjoin.js"
+  ]
+ },
+ {
+  "instance_id": "emotion-js__emotion.b882bcba.func_pm_op_swap__tsrbgi8f",
+  "profile_id": "swesmith/emotion-js__emotion.b882bcba",
+  "files": [
+   "packages/jest/test/matchers.test.js"
+  ]
+ },
+ {
+  "instance_id": "caolan__async.23dbf76a.func_pm_remove_assign__l9rab472",
+  "profile_id": "swesmith/caolan__async.23dbf76a",
+  "files": [
+   "test/retry.js"
+  ]
+ },
+ {
+  "instance_id": "redux-saga__redux-saga.a4ace10d.func_pm_op_flip__olg7yj1o",
+  "profile_id": "swesmith/redux-saga__redux-saga.a4ace10d",
+  "files": [
+   "packages/core/__tests__/interpreter/effectMiddlewares.js"
+  ]
+ },
+ {
+  "instance_id": "iamkun__dayjs.c8a26460.func_pm_arg_swap__6hisryjb",
+  "profile_id": "swesmith/iamkun__dayjs.c8a26460",
+  "files": [
+   "test/locale/sr-cyrl.test.js"
+  ]
+ },
+ {
+  "instance_id": "redux-saga__redux-saga.a4ace10d.func_pm_op_change_const__mpwmnwh5",
+  "profile_id": "swesmith/redux-saga__redux-saga.a4ace10d",
+  "files": [
+   "packages/core/__tests__/interpreter/effectMiddlewares.js"
+  ]
+ },
+ {
+  "instance_id": "iamkun__dayjs.c8a26460.func_pm_remove_ternary__yuewbuu5",
+  "profile_id": "swesmith/iamkun__dayjs.c8a26460",
+  "files": [
+   "test/timezone.test.js"
+  ]
+ },
+ {
+  "instance_id": "emotion-js__emotion.b882bcba.func_pm_op_swap__63f0sbfq",
+  "profile_id": "swesmith/emotion-js__emotion.b882bcba",
+  "files": [
+   "packages/jest/test/matchers.test.js"
+  ]
+ },
+ {
+  "instance_id": "foliojs__pdfkit.d0108157.func_pm_remove_cond__zzmbphiq",
+  "profile_id": "swesmith/foliojs__pdfkit.d0108157",
+  "files": [
+   "tests/unit/markings.spec.js"
+  ]
+ },
+ {
+  "instance_id": "caolan__async.23dbf76a.func_pm_op_change_const__vvd4d1op",
+  "profile_id": "swesmith/caolan__async.23dbf76a",
+  "files": [
+   "test/auto.js"
+  ]
+ },
+ {
+  "instance_id": "emotion-js__emotion.b882bcba.func_pm_remove_loop__lbnwexea",
+  "profile_id": "swesmith/emotion-js__emotion.b882bcba",
+  "files": [
+   "packages/jest/test/react-enzyme.test.js"
+  ]
+ },
+ {
+  "instance_id": "advplyr__audiobookshelf.626596b1.func_pm_remove_cond__nzdn0d6q",
+  "profile_id": "swesmith/advplyr__audiobookshelf.626596b1",
+  "files": [
+   "test/server/Logger.test.js"
+  ]
+ },
+ {
+  "instance_id": "websockets__ws.726c3732.func_pm_remove_cond__juu420kd",
+  "profile_id": "swesmith/websockets__ws.726c3732",
+  "files": [
+   "test/buffer-util.test.js"
+  ]
+ },
+ {
+  "instance_id": "emotion-js__emotion.b882bcba.func_pm_op_flip__pj0bxo8q",
+  "profile_id": "swesmith/emotion-js__emotion.b882bcba",
+  "files": [
+   "packages/jest/test/matchers.test.js"
+  ]
+ },
+ {
+  "instance_id": "websockets__ws.726c3732.func_pm_ctrl_invert_if__xfxyos1y",
+  "profile_id": "swesmith/websockets__ws.726c3732",
+  "files": [
+   "test/websocket.test.js"
+  ]
+ },
+ {
+  "instance_id": "advplyr__audiobookshelf.626596b1.func_pm_remove_loop__s7cqke8r",
+  "profile_id": "swesmith/advplyr__audiobookshelf.626596b1",
+  "files": [
+   "test/server/Logger.test.js"
+  ]
+ },
+ {
+  "instance_id": "axios__axios.ef36347f.func_pm_op_flip__xpvglp2e",
+  "profile_id": "swesmith/axios__axios.ef36347f",
+  "files": [
+   "test/unit/core/AxiosHeaders.js"
+  ]
+ },
+ {
+  "instance_id": "foliojs__pdfkit.d0108157.func_pm_remove_assign__9f6pmdmf",
+  "profile_id": "swesmith/foliojs__pdfkit.d0108157",
+  "files": [
+   "tests/unit/markings.spec.js"
+  ]
+ },
+ {
+  "instance_id": "iamkun__dayjs.c8a26460.func_pm_ternary_swap__t0v6jked",
+  "profile_id": "swesmith/iamkun__dayjs.c8a26460",
+  "files": [
+   "test/plugin/utc.test.js"
+  ]
+ },
+ {
+  "instance_id": "foliojs__pdfkit.d0108157.func_pm_op_break_chains__bfbsu48h",
+  "profile_id": "swesmith/foliojs__pdfkit.d0108157",
+  "files": [
+   "tests/unit/gradient.spec.js"
+  ]
+ },
+ {
+  "instance_id": "websockets__ws.726c3732.func_pm_op_flip__ibar295b",
+  "profile_id": "swesmith/websockets__ws.726c3732",
+  "files": [
+   "test/sender.test.js"
+  ]
+ },
+ {
+  "instance_id": "websockets__ws.726c3732.func_pm_op_change_const__4vv4jbja",
+  "profile_id": "swesmith/websockets__ws.726c3732",
+  "files": [
+   "test/receiver.test.js"
+  ]
+ },
+ {
+  "instance_id": "axios__axios.ef36347f.func_pm_remove_ternary__mjf5cz7g",
+  "profile_id": "swesmith/axios__axios.ef36347f",
+  "files": [
+   "test/unit/adapters/http.js"
+  ]
+ },
+ {
+  "instance_id": "foliojs__pdfkit.d0108157.func_pm_op_change__buk9ibhx",
+  "profile_id": "swesmith/foliojs__pdfkit.d0108157",
+  "files": [
+   "tests/unit/png.spec.js"
+  ]
+ },
+ {
+  "instance_id": "redux-saga__redux-saga.a4ace10d.func_pm_arg_swap__xcuqxp1w",
+  "profile_id": "swesmith/redux-saga__redux-saga.a4ace10d",
+  "files": [
+   "packages/core/__tests__/interpreter/put.js"
+  ]
+ },
+ {
+  "instance_id": "axios__axios.ef36347f.func_pm_op_swap__xzbkijf8",
+  "profile_id": "swesmith/axios__axios.ef36347f",
+  "files": [
+   "test/unit/helpers/parseProtocol.js"
+  ]
+ },
+ {
+  "instance_id": "advplyr__audiobookshelf.626596b1.func_pm_remove_assign__ug2sgm7c",
+  "profile_id": "swesmith/advplyr__audiobookshelf.626596b1",
+  "files": [
+   "test/server/utils/fileUtils.test.js"
+  ]
+ },
+ {
+  "instance_id": "advplyr__audiobookshelf.626596b1.func_pm_arg_swap__tdn9bi05",
+  "profile_id": "swesmith/advplyr__audiobookshelf.626596b1",
+  "files": [
+   "test/server/Logger.test.js"
+  ]
+ }
+]

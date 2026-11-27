@@ -1,0 +1,127 @@
+{
+ "iamkun__dayjs.c8a26460.func_pm_remove_ternary__4rbx3wue": [
+  "UTC Offset get utc offset with a negative valid string value, format: HH:mm",
+  "UTC Offset get utc offset with a negative valid string value, format: HHmm"
+ ],
+ "axios__axios.ef36347f.func_pm_op_break_chains__s1nfrrub": [
+  "helpers::parseProtocol should parse protocol part if it exists"
+ ],
+ "redux-saga__redux-saga.a4ace10d.func_pm_op_flip__u40ziouc": [
+  "joining multiple tasks"
+ ],
+ "emotion-js__emotion.b882bcba.func_pm_op_swap__tsrbgi8f": [
+  "toHaveStyleRule matches styles on the focus, hover targets",
+  "toHaveStyleRule matches styles on the nested component or html element",
+  "toHaveStyleRule matches target styles by regex",
+  "toHaveStyleRule matches styles with target and media options"
+ ],
+ "caolan__async.23dbf76a.func_pm_remove_assign__l9rab472": [
+  "retry should not require a callback"
+ ],
+ "redux-saga__redux-saga.a4ace10d.func_pm_op_flip__olg7yj1o": [
+  "effectMiddlewares - single",
+  "effectMiddlewares - multiple",
+  "effectMiddlewares - nested task"
+ ],
+ "iamkun__dayjs.c8a26460.func_pm_arg_swap__6hisryjb": [
+  "Serbian cyrillic locale relative time in past and future"
+ ],
+ "redux-saga__redux-saga.a4ace10d.func_pm_op_change_const__mpwmnwh5": [
+  "effectMiddlewares - single",
+  "effectMiddlewares - nested task"
+ ],
+ "iamkun__dayjs.c8a26460.func_pm_remove_ternary__yuewbuu5": [
+  "Add Time days (DST)",
+  "Diff (DST)"
+ ],
+ "emotion-js__emotion.b882bcba.func_pm_op_swap__63f0sbfq": [
+  "toHaveStyleRule matches proper style for css",
+  "toHaveStyleRule matches styles for a component used as selector"
+ ],
+ "foliojs__pdfkit.d0108157.func_pm_remove_cond__zzmbphiq": [
+  "Markings accessible document identified as accessible"
+ ],
+ "caolan__async.23dbf76a.func_pm_op_change_const__vvd4d1op": [
+  "auto auto results"
+ ],
+ "emotion-js__emotion.b882bcba.func_pm_remove_loop__lbnwexea": [
+  "enzyme with prop containing css element in fragment"
+ ],
+ "advplyr__audiobookshelf.626596b1.func_pm_remove_cond__nzdn0d6q": [
+  "Logger setLogLevel should change the log level and log the new level"
+ ],
+ "websockets__ws.726c3732.func_pm_remove_cond__juu420kd": [
+  "bufferUtil concat never returns uninitialized data"
+ ],
+ "emotion-js__emotion.b882bcba.func_pm_op_flip__pj0bxo8q": [
+  "toHaveStyleRule enzyme supports enzyme `mount` method",
+  "toHaveStyleRule enzyme supports enzyme `shallow` method",
+  "toHaveStyleRule enzyme supports styled components"
+ ],
+ "websockets__ws.726c3732.func_pm_ctrl_invert_if__xfxyos1y": [
+  "WebSocket WHATWG API emulation supports the `addEventListener` method"
+ ],
+ "advplyr__audiobookshelf.626596b1.func_pm_remove_loop__s7cqke8r": [
+  "Logger setLogLevel should change the log level and log the new level"
+ ],
+ "axios__axios.ef36347f.func_pm_op_flip__xpvglp2e": [
+  "AxiosHeaders normalize() should support auto-formatting"
+ ],
+ "foliojs__pdfkit.d0108157.func_pm_remove_assign__9f6pmdmf": [
+  "Markings accessible document identified as accessible"
+ ],
+ "iamkun__dayjs.c8a26460.func_pm_ternary_swap__t0v6jked": [
+  "UTC Offset get utc offset with a negative valid string value, format: HH:mm",
+  "UTC Offset get utc offset with a positive valid string value, format: HH:mm",
+  "UTC Offset get utc offset with a negative valid string value, format: HHmm",
+  "UTC Offset get utc offset with a positive valid string value, format: HHmm"
+ ],
+ "foliojs__pdfkit.d0108157.func_pm_op_break_chains__bfbsu48h": [
+  "Gradient Multiple stops"
+ ],
+ "websockets__ws.726c3732.func_pm_op_flip__ibar295b": [
+  "Sender #send compresses data if compress option is enabled"
+ ],
+ "websockets__ws.726c3732.func_pm_op_change_const__4vv4jbja": [
+  "Receiver emits an error if the sum of fragment lengths exceeds `maxPayload`"
+ ],
+ "axios__axios.ef36347f.func_pm_remove_ternary__mjf5cz7g": [
+  "supports http with nodejs should support beforeRedirect and proxy with redirect",
+  "supports http with nodejs should support HTTP proxies",
+  "supports http with nodejs should support HTTPS proxies",
+  "supports http with nodejs should support proxy set via env var",
+  "supports http with nodejs should support HTTPS proxy set via env var",
+  "supports http with nodejs should re-evaluate proxy on redirect when proxy set via env var",
+  "supports http with nodejs should not use proxy for domains in no_proxy",
+  "supports http with nodejs should use proxy for domains not in no_proxy",
+  "supports http with nodejs should support HTTP proxy auth",
+  "supports http with nodejs should support proxy auth from env",
+  "supports http with nodejs should support proxy auth with header",
+  "supports http with nodejs should respect formSerializer config",
+  "supports http with nodejs FormData toFormData helper should properly serialize nested objects for parsing with multer.js (express.js)",
+  "supports http with nodejs URLEncoded Form should post object data as url-encoded form if content-type is application/x-www-form-urlencoded"
+ ],
+ "foliojs__pdfkit.d0108157.func_pm_op_change__buk9ibhx": [
+  "PNGImage Pallete",
+  "PNGImage Pallete indexed transparency 8bit",
+  "PNGImage Pallete indexed transparency 1bit",
+  "PNGImage Interlaced pallete"
+ ],
+ "redux-saga__redux-saga.a4ace10d.func_pm_arg_swap__xcuqxp1w": [
+  "saga async put's response handling",
+  "saga error putResolve's response handling",
+  "puts emitted while dispatching saga need not to cause stack overflow"
+ ],
+ "axios__axios.ef36347f.func_pm_op_swap__xzbkijf8": [
+  "helpers::parseProtocol should parse protocol part if it exists"
+ ],
+ "advplyr__audiobookshelf.626596b1.func_pm_remove_assign__ug2sgm7c": [
+  "fileUtils recurseFiles should return filtered file list"
+ ],
+ "advplyr__audiobookshelf.626596b1.func_pm_arg_swap__tdn9bi05": [
+  "Logger #log should emit log to all connected sockets with appropriate log level",
+  "Logger #log should log fatal messages to console and file regardless of log level",
+  "Logger #log should log note messages to console and file regardless of log level",
+  "Logger socket listeners should add and remove socket listeners"
+ ]
+}

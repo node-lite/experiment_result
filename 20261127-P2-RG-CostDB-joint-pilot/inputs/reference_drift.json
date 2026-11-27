@@ -1,0 +1,7 @@
+{
+ "deviation": "reference-drift-axios-proxy-tests",
+ "task_id": "axios__axios.ef36347f.func_pm_remove_ternary__mjf5cz7g",
+ "old_failure_count": 102,
+ "new_failure_count": 14,
+ "reason": "archived precheck had 102 failures; current environment passes network-dependent tests; freeze observed set for all groups"
+}

@@ -1,0 +1,40 @@
+import csv, json
+from pathlib import Path
+B=Path('/mnt/Data/xingkun/node-lite/joint_pilot'); S=json.load(open(B/'analysis'/'summary.json'))
+def f(x,n=1): return f"{x:.{n}f}" if isinstance(x,(int,float)) else 'NA'
+L=[]
+L.append('# NodeLite P2 + RG + CostDB 联合 Pilot\n\n')
+L.append('Status: **PILOT ONLY / PARTIAL** — W30：30 个真实任务、8 个 profile、3 次配对冷启动、4 组（J0/J1/J2/J3）= 12 批 / 360 次任务执行。Wpair **NOT EXERCISED**（8 个 profile 的 9 个 dependency root 中无跨 profile 相同对象键）。\n\n')
+L.append('> 新 CTDP/P2 的执行路径是 **P2-R**（原生 npm/Yarn 下载安装、保存视图、后台提前准备）。J0=按需复用，J1=固定首次需要顺序的后台准备，J2=J1+RG 对象复用（本轮无对象可复用），J3=J2+CostDB 派发。\n\n')
+L.append('## 表 1 · 各组逐轮\n\n| Repeat | Group | Full (s) | TTFE | Foreground wait | Valid/Attempted | View prep | Attach | Test |\n|---|---|---:|---:|---:|---:|---:|---:|---:|\n')
+for row in S['table1']:
+    L.append(f"| {row['repeat']} | {row['method']} | {f(float(row['full_s']))} | {f(float(row['ttfe_s']))} | {f(float(row['wait_s']))} | {row['valid_joint']}/{row['attempted']} | {f(float(row['view_prepare_s']))} | {f(float(row['attach_s']))} | {f(float(row['test_s']))} |\n")
+L.append('\n## 表 2 · 配对差值（Δ = base − new）\n\n| Comparison | Median Δ (s) | Range (s) | Median speedup |\n|---|---:|---:|---:|\n')
+for x in S['table2_summary']:
+    L.append(f"| {x['comparison']} | {f(x['median_delta_s'])} | {f(x['min_delta_s'])} … {f(x['max_delta_s'])} | {f(x['median_speedup'],3)}× |\n")
+L.append('\n## 表 3 · 复用机会\n\n')
+L.append(f"- 8 profiles、9 个 dependency roots、9 个独立对象键；**跨 profile 相同对象键：0**。\n")
+L.append('- W30 主批没有可复用的 root/产物对象；J2 的对象命中 0，跳过的安装命令 0。\n')
+L.append('- Wpair：`NOT EXERCISED`。没有找到“整套键不同、至少一个 root 对象键相同”的真实 A/B；未用合成夹具进入性能表。\n')
+t3=list(csv.DictReader(open(B/'analysis'/'table3_reuse.csv')))
+L.append('- J1/J2/J3 的完整视图命中分别为：' + '；'.join(f"{r['group']} {r['full_view_hits']}/90" for r in t3 if r['group'] in ('J1','J2','J3')) + '（30 任务 × 3 轮）。\n')
+L.append('\n## 表 4 · CostDB 派发\n\n| Repeat | Decisions | Changed vs first-need | Wait (s) |\n|---|---:|---:|---:|\n')
+for x in S['table4']: L.append(f"| {x['repeat']} | {x['decisions']} | {x['changed_vs_first_need']} | {f(x['wait_s'])} |\n")
+L.append('\n## 结论\n\n')
+L.append(f"- **P2 本身有稳定收益**：J1 vs J0 的中位配对差 **{f(S['table2_summary'][0]['median_delta_s'])} s**，中位 speedup **{f(S['table2_summary'][0]['median_speedup'],2)}×**（三次：96.3 / 107.6 / 151.8 s）。\n")
+L.append(f"- **RG 没有可检验的机会**：9 个 root 对象键全部不同；J2 vs J1 中位差 **{f(S['table2_summary'][1]['median_delta_s'])} s**（略慢，属于波动），没有跳过任何安装。W30 的零命中是真实结果，不是 RG 实现失败。\n")
+L.append(f"- **CostDB 没有带来整批收益**：J3 vs J2 中位差 **{f(S['table2_summary'][2]['median_delta_s'])} s**（约 -0.8%），J3 vs J1 中位差 **{f(S['table2_summary'][3]['median_delta_s'])} s**；三轮里两轮完全按 first-need，另一轮只交换了 audiobookshelf/pdfkit。\n")
+L.append('- **建议**：现阶段优先扩大 P2；RG 需要真实共享 root 的工作负载（Wpair）才有意义；CostDB 在当前 8-profile/30-task 队列上没有超过固定首次需要顺序，暂不扩规模。\n')
+L.append('\n## 验收\n\n')
+L.append('| ID | 状态 | 说明 |\n|---|---|---|\n')
+L.append('| G1 等价工作与隔离 | PARTIAL | 12 批均 30 个任务；1 个 axios 任务的失败集合发生 reference drift（旧 102 → 新 14），已冻结新参考并复算为 30/30；四项正确性专项未跑。 |\n')
+L.append('| G2 P2 并行 | PASS | J1 首环境同步，后续环境后台准备；有真实重叠与等待事件。 |\n')
+L.append('| G3 图跨环境消费 | NOT EXERCISED | 0 个跨 profile 对象键；无真实 A/B。 |\n')
+L.append('| G4 CostDB 参与派发 | PASS | J3 冻结模型 + 真实 worker 派发；7 次决策/轮；两轮无改变，一轮 2 次改变；未见收益。 |\n')
+L.append('| G5 端到端/复现 | PARTIAL | 12 批完成；Wpair 未执行；reference drift 已记录。 |\n')
+L.append('\n**总体：PARTIAL。** 工程上跑通了 12 批真实任务；研究结论是：P2 有收益，RG 在本 W30 无机会，CostDB 无增量。不得把 W30 零命中写成 RG 正面结果。\n\n')
+L.append('## 限制\n\n- W30 只有 8 profiles/30 tasks；Wpair 未找到真实共享对象；没有 500 任务多队列。\n- 任务执行仍是 F2P 目标测试；不是完整 SWE 任务。\n- 1 个 axios 任务 reference drift 已冻结新参考；旧参考 102 失败 vs 新 14。\n- 3 次配对是冷启动重复，不是 3 个 workload seed。\n')
+(B/'analysis'/'final_report.md').write_text(''.join(L))
+json.dump({'G1':'PARTIAL','G2':'PASS','G3':'NOT EXERCISED','G4':'PASS','G5':'PARTIAL',
+           'overall':'PARTIAL - 12/12 batches done; Wpair not exercised; reference drift on one task'},open(B/'acceptance.json','w'),indent=1)
+print('written')

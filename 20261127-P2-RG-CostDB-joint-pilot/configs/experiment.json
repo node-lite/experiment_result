@@ -1,0 +1,16 @@
+{
+ "host": "hydu8x5090gpu",
+ "cpu_count": 384,
+ "groups": [
+  "J0",
+  "J1",
+  "J2",
+  "J3"
+ ],
+ "repeats": 3,
+ "tasks": 30,
+ "profiles": 8,
+ "fresh_state_per_batch": true,
+ "wpair": "NOT EXERCISED",
+ "reference_drift": "one axios task; old 102 failure set -> new 14; frozen for all groups"
+}
