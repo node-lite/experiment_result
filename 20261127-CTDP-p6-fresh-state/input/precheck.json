@@ -1,0 +1,827 @@
+{
+ "swesmith/axios__axios.ef36347f|0": {
+  "applied": true,
+  "runner": "mocha",
+  "rc": 1,
+  "dur_ms": 193,
+  "passes": 0,
+  "fails": 1,
+  "f2p_failed": [
+   true
+  ],
+  "expected_ok": true,
+  "sample": [
+   "helpers::parseProtocol should parse protocol part if it exists"
+  ],
+  "fails_all": [
+   "helpers::parseProtocol should parse protocol part if it exists"
+  ],
+  "stderr": ""
+ },
+ "swesmith/axios__axios.ef36347f|1": {
+  "applied": true,
+  "runner": "mocha",
+  "rc": 1,
+  "dur_ms": 172,
+  "passes": 0,
+  "fails": 1,
+  "f2p_failed": [
+   true
+  ],
+  "expected_ok": true,
+  "sample": [
+   "helpers::parseProtocol should parse protocol part if it exists"
+  ],
+  "fails_all": [
+   "helpers::parseProtocol should parse protocol part if it exists"
+  ],
+  "stderr": ""
+ },
+ "swesmith/axios__axios.ef36347f|2": {
+  "applied": true,
+  "runner": "mocha",
+  "rc": 102,
+  "dur_ms": 877,
+  "passes": 11,
+  "fails": 102,
+  "f2p_failed": [
+   true,
+   true,
+   true
+  ],
+  "expected_ok": true,
+  "sample": [
+   "supports http with nodejs should support IPv4 literal strings",
+   "supports http with nodejs should support IPv6 literal strings"
+  ],
+  "fails_all": [
+   "supports http with nodejs should support IPv4 literal strings",
+   "supports http with nodejs should support IPv6 literal strings",
+   "supports http with nodejs should throw an error if the timeout property is not parsable as a number",
+   "supports http with nodejs should parse the timeout property",
+   "supports http with nodejs should respect the timeout property",
+   "supports http with nodejs should respect the timeoutErrorMessage property",
+   "supports http with nodejs should allow passing JSON",
+   "supports http with nodejs should allow passing JSON with BOM",
+   "supports http with nodejs should redirect",
+   "supports http with nodejs should not redirect",
+   "supports http with nodejs should support max redirects",
+   "supports http with nodejs should support beforeRedirect",
+   "supports http with nodejs should support beforeRedirect and proxy with redirect",
+   "supports http with nodejs should wrap HTTP errors and keep stack",
+   "supports http with nodejs should wrap interceptor errors and keep stack",
+   "supports http with nodejs should preserve the HTTP verb on redirect",
+   "supports http with nodejs should support UTF8",
+   "supports http with nodejs should support basic auth",
+   "supports http with nodejs should support basic auth with a header",
+   "supports http with nodejs should provides a default User-Agent header",
+   "supports http with nodejs should allow the User-Agent header to be overridden",
+   "supports http with nodejs should allow the Content-Length header to be overridden",
+   "supports http with nodejs should support max content length",
+   "supports http with nodejs should support max content length for redirected",
+   "supports http with nodejs should support max body length",
+   "supports http with nodejs should properly support default max body length (follow-redirects as well)",
+   "supports http with nodejs should display error while parsing params",
+   "supports http with nodejs should support buffers",
+   "supports http with nodejs should support HTTP proxies",
+   "supports http with nodejs should support HTTPS proxies",
+   "supports http with nodejs should not pass through disabled proxy",
+   "supports http with nodejs should support proxy set via env var",
+   "supports http with nodejs should support HTTPS proxy set via env var",
+   "supports http with nodejs should re-evaluate proxy on redirect when proxy set via env var",
+   "supports http with nodejs should not use proxy for domains in no_proxy",
+   "supports http with nodejs should use proxy for domains not in no_proxy",
+   "supports http with nodejs should support HTTP proxy auth",
+   "supports http with nodejs should support proxy auth from env",
+   "supports http with nodejs should support proxy auth with header",
+   "supports http with nodejs should support cancel",
+   "supports http with nodejs should combine baseURL and url",
+   "supports http with nodejs should support HTTP protocol",
+   "supports http with nodejs should support HTTPS protocol",
+   "supports http with nodejs should return malformed URL",
+   "supports http with nodejs should return unsupported protocol",
+   "supports http with nodejs should supply a user-agent if one is not specified",
+   "supports http with nodejs should omit a user-agent if one is explicitly disclaimed",
+   "supports http with nodejs should throw an error if http server that aborts a chunked request",
+   "supports http with nodejs should able to cancel multiple requests with CancelToken",
+   "supports http with nodejs should respect formSerializer config",
+   "supports http with nodejs should support function as paramsSerializer value",
+   "supports http with nodejs compression should support transparent gunzip",
+   "supports http with nodejs compression should support gunzip error handling",
+   "supports http with nodejs compression should support disabling automatic decompression of response data",
+   "supports http with nodejs compression algorithms gzip decompression should support decompression",
+   "supports http with nodejs compression algorithms gzip decompression should not fail if response content-length header is missing (gzip)",
+   "supports http with nodejs compression algorithms gzip decompression should not fail with chunked responses (without Content-Length header)",
+   "supports http with nodejs compression algorithms gzip decompression should not fail with an empty response without content-length header (Z_BUF_ERROR)",
+   "supports http with nodejs compression algorithms gzip decompression should not fail with an empty response with content-length header (Z_BUF_ERROR)",
+   "supports http with nodejs compression algorithms GZIP decompression should support decompression",
+   "supports http with nodejs compression algorithms GZIP decompression should not fail if response content-length header is missing (GZIP)",
+   "supports http with nodejs compression algorithms GZIP decompression should not fail with chunked responses (without Content-Length header)",
+   "supports http with nodejs compression algorithms GZIP decompression should not fail with an empty response without content-length header (Z_BUF_ERROR)",
+   "supports http with nodejs compression algorithms GZIP decompression should not fail with an empty response with content-length header (Z_BUF_ERROR)",
+   "supports http with nodejs compression algorithms compress decompression should support decompression",
+   "supports http with nodejs compression algorithms compress decompression should not fail if response content-length header is missing (compress)",
+   "supports http with nodejs compression algorithms compress decompression should not fail with chunked responses (without Content-Length header)",
+   "supports http with nodejs compression algorithms compress decompression should not fail with an empty response without content-length header (Z_BUF_ERROR)",
+   "supports http with nodejs compression algorithms compress decompression should not fail with an empty response with content-length header (Z_BUF_ERROR)",
+   "supports http with nodejs compression algorithms deflate decompression should support decompression",
+   "supports http with nodejs compression algorithms deflate decompression should not fail if response content-length header is missing (deflate)",
+   "supports http with nodejs compression algorithms deflate decompression should not fail with chunked responses (without Content-Length header)",
+   "supports http with nodejs compression algorithms deflate decompression should not fail with an empty response without content-length header (Z_BUF_ERROR)",
+   "supports http with nodejs compression algorithms deflate decompression should not fail with an empty response with content-length header (Z_BUF_ERROR)",
+   "supports http with nodejs compression algorithms deflate-raw decompression should support decompression",
+   "supports http with nodejs compression algorithms deflate-raw decompression should not fail if response content-length header is missing (deflate)",
+   "supports http with nodejs compression algorithms deflate-raw decompression should not fail with chunked responses (without Content-Length header)",
+   "supports http with nodejs compression algorithms deflate-raw decompression should not fail with an empty response without content-length header (Z_BUF_ERROR)",
+   "supports http with nodejs compression algorithms deflate-raw decompression should not fail with an empty response with content-length header (Z_BUF_ERROR)",
+   "supports http with nodejs compression algorithms br decompression should support decompression",
+   "supports http with nodejs compression algorithms br decompression should not fail if response content-length header is missing (br)",
+   "supports http with nodejs compression algorithms br decompression should not fail with chunked responses (without Content-Length header)",
+   "supports http with nodejs compression algorithms br decompression should not fail with an empty response without content-length header (Z_BUF_ERROR)",
+   "supports http with nodejs compression algorithms br decompression should not fail with an empty response with content-length header (Z_BUF_ERROR)",
+   "supports http with nodejs streams should support streams",
+   "supports http with nodejs streams should pass errors for a failed stream",
+   "supports http with nodejs streams should destroy the response stream with an error on request stream destroying",
+   "supports http with nodejs FormData form-data instance (https://www.npmjs.com/package/form-data) should allow passing FormData",
+   "supports http with nodejs FormData SpecCompliant FormData should allow passing FormData",
+   "supports http with nodejs FormData toFormData helper should properly serialize nested objects for parsing with multer.js (express.js)",
+   "supports http with nodejs Blob should support Blob",
+   "supports http with nodejs URLEncoded Form should post object data as url-encoded form if content-type is application/x-www-form-urlencoded",
+   "supports http with nodejs progress upload should support upload progress capturing",
+   "supports http with nodejs progress download should support download progress capturing",
+   "supports http with nodejs Rate limit should support upload rate limit",
+   "supports http with nodejs Rate limit should support download rate limit",
+   "supports http with nodejs request aborting should be able to abort the response stream",
+   "supports http with nodejs DNS should support a custom DNS lookup function",
+   "supports http with nodejs DNS should support a custom DNS lookup function with address entry passing",
+   "supports http with nodejs DNS should support a custom DNS lookup function (async)",
+   "supports http with nodejs DNS should support a custom DNS lookup function with address entry (async)",
+   "supports http with nodejs DNS should support a custom DNS lookup function that returns only IP address (async)"
+  ],
+  "stderr": ""
+ },
+ "swesmith/axios__axios.ef36347f|3": {
+  "applied": true,
+  "runner": "mocha",
+  "rc": 1,
+  "dur_ms": 217,
+  "passes": 36,
+  "fails": 1,
+  "f2p_failed": [
+   true
+  ],
+  "expected_ok": true,
+  "sample": [
+   "AxiosHeaders normalize() should support auto-formatting"
+  ],
+  "fails_all": [
+   "AxiosHeaders normalize() should support auto-formatting"
+  ],
+  "stderr": ""
+ },
+ "swesmith/iamkun__dayjs.c8a26460|0": {
+  "applied": true,
+  "runner": "jest",
+  "rc": 1,
+  "dur_ms": 1153,
+  "passes": 44,
+  "fails": 2,
+  "f2p_failed": [
+   true,
+   true
+  ],
+  "expected_ok": true,
+  "sample": [
+   "UTC Offset get utc offset with a negative valid string value, format: HH:mm",
+   "UTC Offset get utc offset with a negative valid string value, format: HHmm"
+  ],
+  "fails_all": [
+   "UTC Offset get utc offset with a negative valid string value, format: HH:mm",
+   "UTC Offset get utc offset with a negative valid string value, format: HHmm"
+  ],
+  "stderr": "add a runtime option to disable the check or this warning:\nSee https://handlebarsjs.com/api-reference/runtime-options.html#options-to-control-prototype-access for details\nTest Suites: 1 failed, 1 total\nTests:       2 failed, 44 passed, 46 total\nSnapshots:   0 total\nTime:        0.921s, estimated 1s\n"
+ },
+ "swesmith/iamkun__dayjs.c8a26460|1": {
+  "applied": true,
+  "runner": "jest",
+  "rc": 1,
+  "dur_ms": 1051,
+  "passes": 0,
+  "fails": 1,
+  "f2p_failed": [
+   true
+  ],
+  "expected_ok": true,
+  "sample": [
+   "Serbian cyrillic locale relative time in past and future"
+  ],
+  "fails_all": [
+   "Serbian cyrillic locale relative time in past and future"
+  ],
+  "stderr": "nt.\nYou can add a runtime option to disable the check or this warning:\nSee https://handlebarsjs.com/api-reference/runtime-options.html#options-to-control-prototype-access for details\nTest Suites: 1 failed, 1 total\nTests:       1 failed, 1 total\nSnapshots:   0 total\nTime:        0.826s, estimated 1s\n"
+ },
+ "swesmith/websockets__ws.726c3732|0": {
+  "applied": true,
+  "runner": "mocha",
+  "rc": 1,
+  "dur_ms": 206,
+  "passes": 0,
+  "fails": 1,
+  "f2p_failed": [
+   true
+  ],
+  "expected_ok": true,
+  "sample": [
+   "bufferUtil concat never returns uninitialized data"
+  ],
+  "fails_all": [
+   "bufferUtil concat never returns uninitialized data"
+  ],
+  "stderr": ""
+ },
+ "swesmith/websockets__ws.726c3732|1": {
+  "applied": true,
+  "runner": "mocha",
+  "rc": 1,
+  "dur_ms": 245,
+  "passes": 51,
+  "fails": 1,
+  "f2p_failed": [
+   true
+  ],
+  "expected_ok": true,
+  "sample": [
+   "Receiver emits an error if the sum of fragment lengths exceeds `maxPayload`"
+  ],
+  "fails_all": [
+   "Receiver emits an error if the sum of fragment lengths exceeds `maxPayload`"
+  ],
+  "stderr": ""
+ },
+ "swesmith/iamkun__dayjs.c8a26460|2": {
+  "applied": true,
+  "runner": "jest",
+  "rc": 1,
+  "dur_ms": 1118,
+  "passes": 4,
+  "fails": 2,
+  "f2p_failed": [
+   true,
+   true
+  ],
+  "expected_ok": true,
+  "sample": [
+   "Add Time days (DST)",
+   "Diff (DST)"
+  ],
+  "fails_all": [
+   "Add Time days (DST)",
+   "Diff (DST)"
+  ],
+  "stderr": "n add a runtime option to disable the check or this warning:\nSee https://handlebarsjs.com/api-reference/runtime-options.html#options-to-control-prototype-access for details\nTest Suites: 1 failed, 1 total\nTests:       2 failed, 4 passed, 6 total\nSnapshots:   0 total\nTime:        0.877s, estimated 1s\n"
+ },
+ "swesmith/websockets__ws.726c3732|2": {
+  "applied": true,
+  "runner": "mocha",
+  "rc": 1,
+  "dur_ms": 192,
+  "passes": 19,
+  "fails": 1,
+  "f2p_failed": [
+   true
+  ],
+  "expected_ok": true,
+  "sample": [
+   "Sender #send compresses data if compress option is enabled"
+  ],
+  "fails_all": [
+   "Sender #send compresses data if compress option is enabled"
+  ],
+  "stderr": ""
+ },
+ "swesmith/iamkun__dayjs.c8a26460|3": {
+  "applied": true,
+  "runner": "jest",
+  "rc": 1,
+  "dur_ms": 1183,
+  "passes": 42,
+  "fails": 4,
+  "f2p_failed": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "expected_ok": true,
+  "sample": [
+   "UTC Offset get utc offset with a negative valid string value, format: HH:mm",
+   "UTC Offset get utc offset with a positive valid string value, format: HH:mm"
+  ],
+  "fails_all": [
+   "UTC Offset get utc offset with a negative valid string value, format: HH:mm",
+   "UTC Offset get utc offset with a positive valid string value, format: HH:mm",
+   "UTC Offset get utc offset with a negative valid string value, format: HHmm",
+   "UTC Offset get utc offset with a positive valid string value, format: HHmm"
+  ],
+  "stderr": "add a runtime option to disable the check or this warning:\nSee https://handlebarsjs.com/api-reference/runtime-options.html#options-to-control-prototype-access for details\nTest Suites: 1 failed, 1 total\nTests:       4 failed, 42 passed, 46 total\nSnapshots:   0 total\nTime:        0.951s, estimated 1s\n"
+ },
+ "swesmith/websockets__ws.726c3732|3": {
+  "applied": true,
+  "runner": "mocha",
+  "rc": 1,
+  "dur_ms": 1509,
+  "passes": 184,
+  "fails": 1,
+  "f2p_failed": [
+   true
+  ],
+  "expected_ok": true,
+  "sample": [
+   "WebSocket WHATWG API emulation supports the `addEventListener` method"
+  ],
+  "fails_all": [
+   "WebSocket WHATWG API emulation supports the `addEventListener` method"
+  ],
+  "stderr": ""
+ },
+ "swesmith/advplyr__audiobookshelf.626596b1|0": {
+  "applied": true,
+  "runner": "mocha",
+  "rc": 1,
+  "dur_ms": 349,
+  "passes": 15,
+  "fails": 1,
+  "f2p_failed": [
+   true
+  ],
+  "expected_ok": true,
+  "sample": [
+   "Logger setLogLevel should change the log level and log the new level"
+  ],
+  "fails_all": [
+   "Logger setLogLevel should change the log level and log the new level"
+  ],
+  "stderr": ""
+ },
+ "swesmith/advplyr__audiobookshelf.626596b1|1": {
+  "applied": true,
+  "runner": "mocha",
+  "rc": 1,
+  "dur_ms": 345,
+  "passes": 15,
+  "fails": 1,
+  "f2p_failed": [
+   true
+  ],
+  "expected_ok": true,
+  "sample": [
+   "Logger setLogLevel should change the log level and log the new level"
+  ],
+  "fails_all": [
+   "Logger setLogLevel should change the log level and log the new level"
+  ],
+  "stderr": ""
+ },
+ "swesmith/advplyr__audiobookshelf.626596b1|2": {
+  "applied": true,
+  "runner": "mocha",
+  "rc": 1,
+  "dur_ms": 342,
+  "passes": 1,
+  "fails": 1,
+  "f2p_failed": [
+   true
+  ],
+  "expected_ok": true,
+  "sample": [
+   "fileUtils recurseFiles should return filtered file list"
+  ],
+  "fails_all": [
+   "fileUtils recurseFiles should return filtered file list"
+  ],
+  "stderr": ""
+ },
+ "swesmith/advplyr__audiobookshelf.626596b1|3": {
+  "applied": true,
+  "runner": "mocha",
+  "rc": 4,
+  "dur_ms": 287,
+  "passes": 12,
+  "fails": 4,
+  "f2p_failed": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "expected_ok": true,
+  "sample": [
+   "Logger #log should emit log to all connected sockets with appropriate log level",
+   "Logger #log should log fatal messages to console and file regardless of log level"
+  ],
+  "fails_all": [
+   "Logger #log should emit log to all connected sockets with appropriate log level",
+   "Logger #log should log fatal messages to console and file regardless of log level",
+   "Logger #log should log note messages to console and file regardless of log level",
+   "Logger socket listeners should add and remove socket listeners"
+  ],
+  "stderr": ""
+ },
+ "swesmith/redux-saga__redux-saga.a4ace10d|0": {
+  "applied": true,
+  "runner": "jest",
+  "rc": 1,
+  "dur_ms": 916,
+  "passes": 1,
+  "fails": 2,
+  "f2p_failed": [
+   true,
+   true
+  ],
+  "expected_ok": true,
+  "sample": [
+   "effectMiddlewares - single",
+   "effectMiddlewares - nested task"
+  ],
+  "fails_all": [
+   "effectMiddlewares - single",
+   "effectMiddlewares - nested task"
+  ],
+  "stderr": "leware.js:38:24)\n      at Object.run (packages/core/__tests__/interpreter/effectMiddlewares.js:173:27)\n\nTest Suites: 1 failed, 1 total\nTests:       2 failed, 1 passed, 3 total\nSnapshots:   0 total\nTime:        0.549 s, estimated 1 s\nTest results written to: ../redux-saga__redux-saga.a4ace10d-0.json\n"
+ },
+ "swesmith/redux-saga__redux-saga.a4ace10d|2": {
+  "applied": true,
+  "runner": "jest",
+  "rc": 1,
+  "dur_ms": 914,
+  "passes": 8,
+  "fails": 1,
+  "f2p_failed": [
+   true
+  ],
+  "expected_ok": true,
+  "sample": [
+   "joining multiple tasks"
+  ],
+  "fails_all": [
+   "joining multiple tasks"
+  ],
+  "stderr": ")\n      535 | })\n      536 |\n\n      at toEqual (packages/core/__tests__/interpreter/forkjoin.js:533:20)\n\nTest Suites: 1 failed, 1 total\nTests:       1 failed, 8 passed, 9 total\nSnapshots:   0 total\nTime:        0.55 s, estimated 1 s\nTest results written to: ../redux-saga__redux-saga.a4ace10d-2.json\n"
+ },
+ "swesmith/foliojs__pdfkit.d0108157|0": {
+  "applied": true,
+  "runner": "jest",
+  "rc": 1,
+  "dur_ms": 946,
+  "passes": 0,
+  "fails": 1,
+  "f2p_failed": [
+   true
+  ],
+  "expected_ok": true,
+  "sample": [
+   "Gradient Multiple stops"
+  ],
+  "fails_all": [
+   "Gradient Multiple stops"
+  ],
+  "stderr": "j',\n      43 |       `<<\n      44 | /FunctionType 3\n\n      at Object.toContainChunk (tests/unit/gradient.spec.js:41:21)\n\nTest Suites: 1 failed, 1 total\nTests:       1 failed, 1 total\nSnapshots:   0 total\nTime:        0.619 s, estimated 1 s\nTest results written to: ../foliojs__pdfkit.d0108157-0.json\n"
+ },
+ "swesmith/redux-saga__redux-saga.a4ace10d|3": {
+  "applied": true,
+  "runner": "jest",
+  "rc": 1,
+  "dur_ms": 2362,
+  "passes": 6,
+  "fails": 3,
+  "f2p_failed": [
+   true,
+   true,
+   true
+  ],
+  "expected_ok": true,
+  "sample": [
+   "saga async put's response handling",
+   "saga error putResolve's response handling"
+  ],
+  "fails_all": [
+   "saga async put's response handling",
+   "saga error putResolve's response handling",
+   "puts emitted while dispatching saga need not to cause stack overflow"
+  ],
+  "stderr": "/internal/middleware.js:38:24)\n      at Object.run (packages/core/__tests__/interpreter/put.js:134:31)\n\nTest Suites: 1 failed, 1 total\nTests:       3 failed, 6 passed, 9 total\nSnapshots:   0 total\nTime:        1.915 s, estimated 3 s\nTest results written to: ../redux-saga__redux-saga.a4ace10d-3.json\n"
+ },
+ "swesmith/foliojs__pdfkit.d0108157|1": {
+  "applied": true,
+  "runner": "jest",
+  "rc": 1,
+  "dur_ms": 1133,
+  "passes": 12,
+  "fails": 4,
+  "f2p_failed": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "expected_ok": true,
+  "sample": [
+   "PNGImage Pallete",
+   "PNGImage Pallete indexed transparency 8bit"
+  ],
+  "fails_all": [
+   "PNGImage Pallete",
+   "PNGImage Pallete indexed transparency 8bit",
+   "PNGImage Pallete indexed transparency 1bit",
+   "PNGImage Interlaced pallete"
+  ],
+  "stderr": ")],\n      496 |       Filter: 'FlateDecode',\n\n      at Object.toMatchObject (tests/unit/png.spec.js:493:26)\n\nTest Suites: 1 failed, 1 total\nTests:       4 failed, 12 passed, 16 total\nSnapshots:   0 total\nTime:        0.812 s, estimated 1 s\nTest results written to: ../foliojs__pdfkit.d0108157-1.json\n"
+ },
+ "swesmith/foliojs__pdfkit.d0108157|2": {
+  "applied": true,
+  "runner": "jest",
+  "rc": 1,
+  "dur_ms": 1021,
+  "passes": 14,
+  "fails": 1,
+  "f2p_failed": [
+   true
+  ],
+  "expected_ok": true,
+  "sample": [
+   "Markings accessible document identified as accessible"
+  ],
+  "fails_all": [
+   "Markings accessible document identified as accessible"
+  ],
+  "stderr": "|     });\n      590 |   });\n      591 |\n\n      at Object.toContainChunk (tests/unit/markings.spec.js:588:23)\n\nTest Suites: 1 failed, 1 total\nTests:       1 failed, 14 passed, 15 total\nSnapshots:   0 total\nTime:        0.71 s, estimated 1 s\nTest results written to: ../foliojs__pdfkit.d0108157-2.json\n"
+ },
+ "swesmith/foliojs__pdfkit.d0108157|3": {
+  "applied": true,
+  "runner": "jest",
+  "rc": 1,
+  "dur_ms": 1017,
+  "passes": 14,
+  "fails": 1,
+  "f2p_failed": [
+   true
+  ],
+  "expected_ok": true,
+  "sample": [
+   "Markings accessible document identified as accessible"
+  ],
+  "fails_all": [
+   "Markings accessible document identified as accessible"
+  ],
+  "stderr": "     });\n      590 |   });\n      591 |\n\n      at Object.toContainChunk (tests/unit/markings.spec.js:588:23)\n\nTest Suites: 1 failed, 1 total\nTests:       1 failed, 14 passed, 15 total\nSnapshots:   0 total\nTime:        0.706 s, estimated 1 s\nTest results written to: ../foliojs__pdfkit.d0108157-3.json\n"
+ },
+ "swesmith/emotion-js__emotion.b882bcba|0": {
+  "applied": true,
+  "runner": "jest",
+  "rc": 1,
+  "dur_ms": 1745,
+  "passes": 47,
+  "fails": 1,
+  "f2p_failed": [
+   true
+  ],
+  "expected_ok": true,
+  "sample": [
+   "enzyme with prop containing css element in fragment"
+  ],
+  "fails_all": [
+   "enzyme with prop containing css element in fragment"
+  ],
+  "stderr": " 1 test suite. Inspect your code changes or re-run jest with `-u` to update them.\n\nTest Suites: 1 failed, 1 total\nTests:       1 failed, 47 passed, 48 total\nSnapshots:   1 failed, 46 passed, 47 total\nTime:        1.291 s, estimated 2 s\nTest results written to: ../emotion-js__emotion.b882bcba-0.json\n"
+ },
+ "swesmith/emotion-js__emotion.b882bcba|1": {
+  "applied": true,
+  "runner": "jest",
+  "rc": 1,
+  "dur_ms": 1776,
+  "passes": 15,
+  "fails": 3,
+  "f2p_failed": [
+   true,
+   true,
+   true
+  ],
+  "expected_ok": true,
+  "sample": [
+   "toHaveStyleRule enzyme supports enzyme `mount` method",
+   "toHaveStyleRule enzyme supports enzyme `shallow` method"
+  ],
+  "fails_all": [
+   "toHaveStyleRule enzyme supports enzyme `mount` method",
+   "toHaveStyleRule enzyme supports enzyme `shallow` method",
+   "toHaveStyleRule enzyme supports styled components"
+  ],
+  "stderr": "(<anonymous>)\n      at Object.forEach (packages/jest/test/matchers.test.js:378:39)\n\nTest Suites: 1 failed, 1 total\nTests:       3 failed, 1 skipped, 15 passed, 19 total\nSnapshots:   1 passed, 1 total\nTime:        1.315 s, estimated 2 s\nTest results written to: ../emotion-js__emotion.b882bcba-1.json\n"
+ },
+ "swesmith/redux-saga__redux-saga.a4ace10d|1": {
+  "applied": true,
+  "runner": "jest",
+  "rc": 1,
+  "dur_ms": 16041,
+  "passes": 0,
+  "fails": 3,
+  "f2p_failed": [
+   true,
+   true,
+   true
+  ],
+  "expected_ok": true,
+  "sample": [
+   "effectMiddlewares - single",
+   "effectMiddlewares - multiple"
+  ],
+  "fails_all": [
+   "effectMiddlewares - single",
+   "effectMiddlewares - multiple",
+   "effectMiddlewares - nested task"
+  ],
+  "stderr": "educer(state, action) {\n\n      at Object.test (packages/core/__tests__/interpreter/effectMiddlewares.js:140:1)\n\nTest Suites: 1 failed, 1 total\nTests:       3 failed, 3 total\nSnapshots:   0 total\nTime:        15.595 s, estimated 16 s\nTest results written to: ../redux-saga__redux-saga.a4ace10d-1.json\n"
+ },
+ "swesmith/caolan__async.23dbf76a|0": {
+  "applied": true,
+  "runner": "mocha",
+  "rc": 1,
+  "dur_ms": 3934,
+  "passes": 24,
+  "fails": 1,
+  "f2p_failed": [
+   true
+  ],
+  "expected_ok": true,
+  "sample": [
+   "auto auto results"
+  ],
+  "fails_all": [
+   "auto auto results"
+  ],
+  "stderr": ""
+ },
+ "swesmith/emotion-js__emotion.b882bcba|2": {
+  "applied": true,
+  "runner": "jest",
+  "rc": 1,
+  "dur_ms": 1855,
+  "passes": 16,
+  "fails": 2,
+  "f2p_failed": [
+   true,
+   true
+  ],
+  "expected_ok": true,
+  "sample": [
+   "toHaveStyleRule matches proper style for css",
+   "toHaveStyleRule matches styles for a component used as selector"
+  ],
+  "fails_all": [
+   "toHaveStyleRule matches proper style for css",
+   "toHaveStyleRule matches styles for a component used as selector"
+  ],
+  "stderr": "6:15)\n      at Object.toHaveStyleRule (packages/jest/test/matchers.test.js:278:30)\n\nTest Suites: 1 failed, 1 total\nTests:       2 failed, 1 skipped, 16 passed, 19 total\nSnapshots:   1 passed, 1 total\nTime:        1.393 s, estimated 2 s\nTest results written to: ../emotion-js__emotion.b882bcba-2.json\n"
+ },
+ "swesmith/emotion-js__emotion.b882bcba|3": {
+  "applied": true,
+  "runner": "jest",
+  "rc": 1,
+  "dur_ms": 1724,
+  "passes": 14,
+  "fails": 4,
+  "f2p_failed": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "expected_ok": true,
+  "sample": [
+   "toHaveStyleRule matches styles on the focus, hover targets",
+   "toHaveStyleRule matches styles on the nested component or html element"
+  ],
+  "fails_all": [
+   "toHaveStyleRule matches styles on the focus, hover targets",
+   "toHaveStyleRule matches styles on the nested component or html element",
+   "toHaveStyleRule matches target styles by regex",
+   "toHaveStyleRule matches styles with target and media options"
+  ],
+  "stderr": "6:15)\n      at Object.toHaveStyleRule (packages/jest/test/matchers.test.js:233:18)\n\nTest Suites: 1 failed, 1 total\nTests:       4 failed, 1 skipped, 14 passed, 19 total\nSnapshots:   1 passed, 1 total\nTime:        1.275 s, estimated 2 s\nTest results written to: ../emotion-js__emotion.b882bcba-3.json\n"
+ },
+ "swesmith/caolan__async.23dbf76a|1": {
+  "applied": true,
+  "runner": "mocha",
+  "rc": 0,
+  "dur_ms": 3729,
+  "passes": 13,
+  "fails": 0,
+  "f2p_failed": [
+   false
+  ],
+  "expected_ok": false,
+  "sample": [],
+  "fails_all": [],
+  "stderr": ""
+ },
+ "swesmith/caolan__async.23dbf76a|3": {
+  "applied": true,
+  "runner": "mocha",
+  "rc": 0,
+  "dur_ms": 2891,
+  "passes": 0,
+  "fails": 0,
+  "f2p_failed": [
+   false,
+   false
+  ],
+  "expected_ok": false,
+  "sample": [],
+  "fails_all": [],
+  "stderr": ""
+ },
+ "swesmith/caolan__async.23dbf76a|2": {
+  "applied": true,
+  "runner": "mocha",
+  "rc": 1,
+  "dur_ms": 4006,
+  "passes": 14,
+  "fails": 1,
+  "f2p_failed": [
+   true
+  ],
+  "expected_ok": true,
+  "sample": [
+   "retry should not require a callback"
+  ],
+  "fails_all": [
+   "retry should not require a callback"
+  ],
+  "stderr": ""
+ },
+ "swesmith/caolan__async.23dbf76a|4": {
+  "applied": true,
+  "runner": "mocha",
+  "rc": 0,
+  "dur_ms": 2878,
+  "passes": 0,
+  "fails": 0,
+  "f2p_failed": [
+   false,
+   false
+  ],
+  "expected_ok": false,
+  "sample": [],
+  "fails_all": [],
+  "stderr": ""
+ },
+ "swesmith/caolan__async.23dbf76a|6": {
+  "applied": true,
+  "runner": "mocha",
+  "rc": 0,
+  "dur_ms": 2931,
+  "passes": 0,
+  "fails": 0,
+  "f2p_failed": [
+   false,
+   false
+  ],
+  "expected_ok": false,
+  "sample": [],
+  "fails_all": [],
+  "stderr": ""
+ },
+ "swesmith/caolan__async.23dbf76a|5": {
+  "applied": true,
+  "runner": "mocha",
+  "rc": 0,
+  "dur_ms": 4406,
+  "passes": 13,
+  "fails": 0,
+  "f2p_failed": [
+   false
+  ],
+  "expected_ok": false,
+  "sample": [],
+  "fails_all": [],
+  "stderr": ""
+ },
+ "swesmith/caolan__async.23dbf76a|7": {
+  "applied": true,
+  "runner": "mocha",
+  "rc": 0,
+  "dur_ms": 2989,
+  "passes": 0,
+  "fails": 0,
+  "f2p_failed": [
+   false,
+   false,
+   false,
+   false
+  ],
+  "expected_ok": false,
+  "sample": [],
+  "fails_all": [],
+  "stderr": ""
+ }
+}

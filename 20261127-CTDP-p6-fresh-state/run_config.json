@@ -1,0 +1,19 @@
+{
+ "seed": 20261126,
+ "methods": [
+  "P0-R",
+  "P2-R",
+  "P3-R",
+  "P6"
+ ],
+ "tasks": 30,
+ "profiles": 8,
+ "fresh_state": true,
+ "packages_reused": false,
+ "ctdp_out": "fresh per method",
+ "native_cache": "fresh per method",
+ "views": "fresh per method",
+ "public_download": true,
+ "p5": "NOT RUN",
+ "full": "NOT RUN"
+}

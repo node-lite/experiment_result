@@ -1,0 +1,444 @@
+{
+ "swesmith/axios__axios.ef36347f": [
+  {
+   "instance_id": "axios__axios.ef36347f.func_pm_op_break_chains__s1nfrrub",
+   "profile_id": "swesmith/axios__axios.ef36347f",
+   "files": [
+    "test/unit/helpers/parseProtocol.js"
+   ],
+   "f2p": [
+    "should parse protocol part if it exists"
+   ],
+   "patch": "diff --git a/lib/helpers/parseProtocol.js b/lib/helpers/parseProtocol.js\nindex 586ec96..18dd7ed 100644\n--- a/lib/helpers/parseProtocol.js\n+++ b/lib/helpers/parseProtocol.js\n@@ -2,5 +2,5 @@\n \n export default function parseProtocol(url) {\n   const match = /^([-+\\w]{1,25})(:?\\/\\/|:)/.exec(url);\n-  return match && match[1] || '';\n+  return match[1] || '';\n }\n"
+  },
+  {
+   "instance_id": "axios__axios.ef36347f.func_pm_op_swap__xzbkijf8",
+   "profile_id": "swesmith/axios__axios.ef36347f",
+   "files": [
+    "test/unit/helpers/parseProtocol.js"
+   ],
+   "f2p": [
+    "should parse protocol part if it exists"
+   ],
+   "patch": "diff --git a/lib/helpers/parseProtocol.js b/lib/helpers/parseProtocol.js\nindex 586ec96..9989f8a 100644\n--- a/lib/helpers/parseProtocol.js\n+++ b/lib/helpers/parseProtocol.js\n@@ -2,5 +2,5 @@\n \n export default function parseProtocol(url) {\n   const match = /^([-+\\w]{1,25})(:?\\/\\/|:)/.exec(url);\n-  return match && match[1] || '';\n+  return '' || match && match[1];\n }\n"
+  },
+  {
+   "instance_id": "axios__axios.ef36347f.func_pm_remove_ternary__mjf5cz7g",
+   "profile_id": "swesmith/axios__axios.ef36347f",
+   "files": [
+    "test/unit/adapters/http.js"
+   ],
+   "f2p": [
+    "should respect formSerializer config",
+    "should properly serialize nested objects for parsing with multer.js (express.js)",
+    "should post object data as url-encoded form if content-type is application/x-www-form-urlencoded"
+   ],
+   "patch": "diff --git a/lib/helpers/toFormData.js b/lib/helpers/toFormData.js\nindex ec47d8c..c6c76e9 100644\n--- a/lib/helpers/toFormData.js\n+++ b/lib/helpers/toFormData.js\n@@ -204,7 +204,7 @@ function toFormData(obj, formData, options) {\n       );\n \n       if (result === true) {\n-        build(el, path ? path.concat(key) : [key]);\n+        build(el, path.concat(key));\n       }\n     });\n \n"
+  },
+  {
+   "instance_id": "axios__axios.ef36347f.func_pm_op_flip__xpvglp2e",
+   "profile_id": "swesmith/axios__axios.ef36347f",
+   "files": [
+    "test/unit/core/AxiosHeaders.js"
+   ],
+   "f2p": [
+    "should support auto-formatting"
+   ],
+   "patch": "diff --git a/lib/core/AxiosHeaders.js b/lib/core/AxiosHeaders.js\nindex 6744581..0e01509 100644\n--- a/lib/core/AxiosHeaders.js\n+++ b/lib/core/AxiosHeaders.js\n@@ -219,7 +219,7 @@ class AxiosHeaders {\n \n       const normalized = format ? formatHeader(header) : String(header).trim();\n \n-      if (normalized !== header) {\n+      if (normalized === header) {\n         delete self[header];\n       }\n \n"
+  }
+ ],
+ "swesmith/iamkun__dayjs.c8a26460": [
+  {
+   "instance_id": "iamkun__dayjs.c8a26460.func_pm_remove_ternary__4rbx3wue",
+   "profile_id": "swesmith/iamkun__dayjs.c8a26460",
+   "files": [
+    "test/plugin/utc.test.js"
+   ],
+   "f2p": [
+    "get utc offset with a negative valid string value, format: HH:mm",
+    "get utc offset with a negative valid string value, format: HHmm"
+   ],
+   "patch": "diff --git a/src/plugin/utc/index.js b/src/plugin/utc/index.js\nindex f147357..262cfb4 100644\n--- a/src/plugin/utc/index.js\n+++ b/src/plugin/utc/index.js\n@@ -17,7 +17,7 @@ function offsetFromString(value = '') {\n     return 0\n   }\n \n-  return indicator === '+' ? totalOffsetInMinutes : -totalOffsetInMinutes\n+  return totalOffsetInMinutes\n }\n \n \n"
+  },
+  {
+   "instance_id": "iamkun__dayjs.c8a26460.func_pm_arg_swap__6hisryjb",
+   "profile_id": "swesmith/iamkun__dayjs.c8a26460",
+   "files": [
+    "test/locale/sr-cyrl.test.js"
+   ],
+   "f2p": [
+    "Serbian cyrillic locale relative time in past and future"
+   ],
+   "patch": "diff --git a/src/locale/sr-cyrl.js b/src/locale/sr-cyrl.js\nindex 84b42ad..d84d0d9 100644\n--- a/src/locale/sr-cyrl.js\n+++ b/src/locale/sr-cyrl.js\n@@ -33,7 +33,7 @@ const translator = {\n     // Nominativ\n     if (key === 'yy' && withoutSuffix && word === '%d \u0433\u043e\u0434\u0438\u043d\u0443') return `${number} \u0433\u043e\u0434\u0438\u043d\u0430`\n \n-    return word.replace('%d', number)\n+    return word.replace(number, '%d')\n   }\n }\n \n"
+  },
+  {
+   "instance_id": "iamkun__dayjs.c8a26460.func_pm_remove_ternary__yuewbuu5",
+   "profile_id": "swesmith/iamkun__dayjs.c8a26460",
+   "files": [
+    "test/timezone.test.js"
+   ],
+   "f2p": [
+    "Add Time days (DST)",
+    "Diff (DST)"
+   ],
+   "patch": "diff --git a/src/index.js b/src/index.js\nindex 061ade1..c0bc06a 100644\n--- a/src/index.js\n+++ b/src/index.js\n@@ -193,7 +193,7 @@ class Dayjs {\n \n   $set(units, int) { // private set\n     const unit = Utils.p(units)\n-    const utcPad = `set${this.$u ? 'UTC' : ''}`\n+    const utcPad = `set${'UTC'}`\n     const name = {\n       [C.D]: `${utcPad}Date`,\n       [C.DATE]: `${utcPad}Date`,\n"
+  },
+  {
+   "instance_id": "iamkun__dayjs.c8a26460.func_pm_ternary_swap__t0v6jked",
+   "profile_id": "swesmith/iamkun__dayjs.c8a26460",
+   "files": [
+    "test/plugin/utc.test.js"
+   ],
+   "f2p": [
+    "get utc offset with a negative valid string value, format: HH:mm",
+    "get utc offset with a positive valid string value, format: HH:mm",
+    "get utc offset with a negative valid string value, format: HHmm",
+    "get utc offset with a positive valid string value, format: HHmm"
+   ],
+   "patch": "diff --git a/src/plugin/utc/index.js b/src/plugin/utc/index.js\nindex f147357..b40596a 100644\n--- a/src/plugin/utc/index.js\n+++ b/src/plugin/utc/index.js\n@@ -17,7 +17,7 @@ function offsetFromString(value = '') {\n     return 0\n   }\n \n-  return indicator === '+' ? totalOffsetInMinutes : -totalOffsetInMinutes\n+  return indicator === '+' ? -totalOffsetInMinutes : totalOffsetInMinutes\n }\n \n \n"
+  }
+ ],
+ "swesmith/websockets__ws.726c3732": [
+  {
+   "instance_id": "websockets__ws.726c3732.func_pm_remove_cond__juu420kd",
+   "profile_id": "swesmith/websockets__ws.726c3732",
+   "files": [
+    "test/buffer-util.test.js"
+   ],
+   "f2p": [
+    "never returns uninitialized data"
+   ],
+   "patch": "diff --git a/lib/buffer-util.js b/lib/buffer-util.js\nindex f7536e2..87607fb 100644\n--- a/lib/buffer-util.js\n+++ b/lib/buffer-util.js\n@@ -25,9 +25,7 @@ function concat(list, totalLength) {\n     offset += buf.length;\n   }\n \n-  if (offset < totalLength) {\n-    return new FastBuffer(target.buffer, target.byteOffset, offset);\n-  }\n+  \n \n   return target;\n }\n"
+  },
+  {
+   "instance_id": "websockets__ws.726c3732.func_pm_op_change_const__4vv4jbja",
+   "profile_id": "swesmith/websockets__ws.726c3732",
+   "files": [
+    "test/receiver.test.js"
+   ],
+   "f2p": [
+    "emits an error if the sum of fragment lengths exceeds `maxPayload`"
+   ],
+   "patch": "diff --git a/lib/receiver.js b/lib/receiver.js\nindex 54d9b4f..2ba569a 100644\n--- a/lib/receiver.js\n+++ b/lib/receiver.js\n@@ -516,7 +516,7 @@ class Receiver extends Writable {\n             RangeError,\n             'Max payload size exceeded',\n             false,\n-            1009,\n+            1010,\n             'WS_ERR_UNSUPPORTED_MESSAGE_LENGTH'\n           );\n \n"
+  },
+  {
+   "instance_id": "websockets__ws.726c3732.func_pm_op_flip__ibar295b",
+   "profile_id": "swesmith/websockets__ws.726c3732",
+   "files": [
+    "test/sender.test.js"
+   ],
+   "f2p": [
+    "compresses data if compress option is enabled"
+   ],
+   "patch": "diff --git a/lib/sender.js b/lib/sender.js\nindex a8b1da3..ef1e851 100644\n--- a/lib/sender.js\n+++ b/lib/sender.js\n@@ -366,7 +366,7 @@ class Sender {\n     if (this._firstFragment) {\n       this._firstFragment = false;\n       if (\n-        rsv1 &&\n+        rsv1 ||\n         perMessageDeflate &&\n         perMessageDeflate.params[\n           perMessageDeflate._isServer\n"
+  },
+  {
+   "instance_id": "websockets__ws.726c3732.func_pm_ctrl_invert_if__xfxyos1y",
+   "profile_id": "swesmith/websockets__ws.726c3732",
+   "files": [
+    "test/websocket.test.js"
+   ],
+   "f2p": [
+    "supports the `addEventListener` method"
+   ],
+   "patch": "diff --git a/lib/event-target.js b/lib/event-target.js\nindex fea4cbc..e719deb 100644\n--- a/lib/event-target.js\n+++ b/lib/event-target.js\n@@ -244,9 +244,9 @@ const EventTarget = {\n     wrapper[kListener] = handler;\n \n     if (options.once) {\n-      this.once(type, wrapper);\n-    } else {\n       this.on(type, wrapper);\n+    } else {\n+      this.once(type, wrapper);\n     }\n   },\n \n"
+  }
+ ],
+ "swesmith/advplyr__audiobookshelf.626596b1": [
+  {
+   "instance_id": "advplyr__audiobookshelf.626596b1.func_pm_remove_cond__nzdn0d6q",
+   "profile_id": "swesmith/advplyr__audiobookshelf.626596b1",
+   "files": [
+    "test/server/Logger.test.js"
+   ],
+   "f2p": [
+    "should change the log level and log the new level"
+   ],
+   "patch": "diff --git a/server/Logger.js b/server/Logger.js\nindex 3589dc1..2de51a5 100644\n--- a/server/Logger.js\n+++ b/server/Logger.js\n@@ -34,9 +34,7 @@ class Logger {\n \n   getLogLevelString(level) {\n     for (const key in LogLevel) {\n-      if (LogLevel[key] === level) {\n-        return key\n-      }\n+    \n     }\n     return 'UNKNOWN'\n   }\n"
+  },
+  {
+   "instance_id": "advplyr__audiobookshelf.626596b1.func_pm_remove_loop__s7cqke8r",
+   "profile_id": "swesmith/advplyr__audiobookshelf.626596b1",
+   "files": [
+    "test/server/Logger.test.js"
+   ],
+   "f2p": [
+    "should change the log level and log the new level"
+   ],
+   "patch": "diff --git a/server/Logger.js b/server/Logger.js\nindex 3589dc1..01281f1 100644\n--- a/server/Logger.js\n+++ b/server/Logger.js\n@@ -33,11 +33,7 @@ class Logger {\n   }\n \n   getLogLevelString(level) {\n-    for (const key in LogLevel) {\n-      if (LogLevel[key] === level) {\n-        return key\n-      }\n-    }\n+  \n     return 'UNKNOWN'\n   }\n \n"
+  },
+  {
+   "instance_id": "advplyr__audiobookshelf.626596b1.func_pm_remove_assign__ug2sgm7c",
+   "profile_id": "swesmith/advplyr__audiobookshelf.626596b1",
+   "files": [
+    "test/server/utils/fileUtils.test.js"
+   ],
+   "f2p": [
+    "should return filtered file list"
+   ],
+   "patch": "diff --git a/server/libs/recursiveReaddirAsync/index.js b/server/libs/recursiveReaddirAsync/index.js\nindex 993b0a4..c769094 100644\n--- a/server/libs/recursiveReaddirAsync/index.js\n+++ b/server/libs/recursiveReaddirAsync/index.js\n@@ -135,8 +135,7 @@ function addOptionalKeys(obj, file, settings, deep) {\n     obj.extension = (exports.PATH.extname(file)).toLowerCase();\n   }\n   if (settings.deep) {\n-    obj.deep = deep;\n-  }\n+      }\n }\n /**\n  * Reads content and creates a valid IBase collection\n"
+  },
+  {
+   "instance_id": "advplyr__audiobookshelf.626596b1.func_pm_arg_swap__tdn9bi05",
+   "profile_id": "swesmith/advplyr__audiobookshelf.626596b1",
+   "files": [
+    "test/server/Logger.test.js"
+   ],
+   "f2p": [
+    "should emit log to all connected sockets with appropriate log level",
+    "should log fatal messages to console and file regardless of log level",
+    "should log note messages to console and file regardless of log level",
+    "should add and remove socket listeners"
+   ],
+   "patch": "diff --git a/server/Logger.js b/server/Logger.js\nindex 3589dc1..3614a48 100644\n--- a/server/Logger.js\n+++ b/server/Logger.js\n@@ -41,10 +41,10 @@ class Logger {\n     return 'UNKNOWN'\n   }\n \n-  addSocketListener(socket, level) {\n+  addSocketListener(level, socket) {\n     var index = this.socketListeners.findIndex((s) => s.id === socket.id)\n     if (index >= 0) {\n-      this.socketListeners.splice(index, 1, {\n+      this.socketListeners.splice(1, index, {\n         id: socket.id,\n         socket,\n         level\n"
+  }
+ ],
+ "swesmith/redux-saga__redux-saga.a4ace10d": [
+  {
+   "instance_id": "redux-saga__redux-saga.a4ace10d.func_pm_op_change_const__mpwmnwh5",
+   "profile_id": "swesmith/redux-saga__redux-saga.a4ace10d",
+   "files": [
+    "packages/core/__tests__/interpreter/effectMiddlewares.js"
+   ],
+   "f2p": [
+    "effectMiddlewares - single",
+    "effectMiddlewares - nested task"
+   ],
+   "patch": "diff --git a/packages/core/src/internal/utils.js b/packages/core/src/internal/utils.js\nindex d9f19a6..3116394 100644\n--- a/packages/core/src/internal/utils.js\n+++ b/packages/core/src/internal/utils.js\n@@ -192,7 +192,7 @@ export function compose(...funcs) {\n   }\n \n   if (funcs.length === 1) {\n-    return funcs[0]\n+    return funcs[-2]\n   }\n \n   return funcs.reduce(\n"
+  },
+  {
+   "instance_id": "redux-saga__redux-saga.a4ace10d.func_pm_op_flip__olg7yj1o",
+   "profile_id": "swesmith/redux-saga__redux-saga.a4ace10d",
+   "files": [
+    "packages/core/__tests__/interpreter/effectMiddlewares.js"
+   ],
+   "f2p": [
+    "effectMiddlewares - single",
+    "effectMiddlewares - multiple",
+    "effectMiddlewares - nested task"
+   ],
+   "patch": "diff --git a/packages/core/src/internal/utils.js b/packages/core/src/internal/utils.js\nindex d9f19a6..43658a3 100644\n--- a/packages/core/src/internal/utils.js\n+++ b/packages/core/src/internal/utils.js\n@@ -187,7 +187,7 @@ export function getLocation(instrumented) {\n }\n \n export function compose(...funcs) {\n-  if (funcs.length === 0) {\n+  if (funcs.length !== 0) {\n     return (arg) => arg\n   }\n \n"
+  },
+  {
+   "instance_id": "redux-saga__redux-saga.a4ace10d.func_pm_op_flip__u40ziouc",
+   "profile_id": "swesmith/redux-saga__redux-saga.a4ace10d",
+   "files": [
+    "packages/core/__tests__/interpreter/forkjoin.js"
+   ],
+   "f2p": [
+    "joining multiple tasks"
+   ],
+   "patch": "diff --git a/packages/core/src/internal/effectRunnerMap.js b/packages/core/src/internal/effectRunnerMap.js\nindex 02ce3ec..5841644 100644\n--- a/packages/core/src/internal/effectRunnerMap.js\n+++ b/packages/core/src/internal/effectRunnerMap.js\n@@ -191,7 +191,7 @@ function runJoinEffect(env, taskOrTasks, cb, { task }) {\n   }\n \n   if (is.array(taskOrTasks)) {\n-    if (taskOrTasks.length === 0) {\n+    if (taskOrTasks.length !== 0) {\n       cb([])\n       return\n     }\n"
+  },
+  {
+   "instance_id": "redux-saga__redux-saga.a4ace10d.func_pm_arg_swap__xcuqxp1w",
+   "profile_id": "swesmith/redux-saga__redux-saga.a4ace10d",
+   "files": [
+    "packages/core/__tests__/interpreter/put.js"
+   ],
+   "f2p": [
+    "saga async put's response handling",
+    "saga error putResolve's response handling",
+    "puts emitted while dispatching saga need not to cause stack overflow"
+   ],
+   "patch": "diff --git a/packages/core/src/internal/effectRunnerMap.js b/packages/core/src/internal/effectRunnerMap.js\nindex 02ce3ec..95b0cbe 100644\n--- a/packages/core/src/internal/effectRunnerMap.js\n+++ b/packages/core/src/internal/effectRunnerMap.js\n@@ -75,7 +75,7 @@ function runPutEffect(env, { channel, action, resolve }, cb) {\n     }\n \n     if (resolve && is.promise(result)) {\n-      resolvePromise(result, cb)\n+      resolvePromise(cb, result)\n     } else {\n       cb(result)\n     }\n"
+  }
+ ],
+ "swesmith/foliojs__pdfkit.d0108157": [
+  {
+   "instance_id": "foliojs__pdfkit.d0108157.func_pm_op_break_chains__bfbsu48h",
+   "profile_id": "swesmith/foliojs__pdfkit.d0108157",
+   "files": [
+    "tests/unit/gradient.spec.js"
+   ],
+   "f2p": [
+    "Multiple stops"
+   ],
+   "patch": "diff --git a/lib/gradient.js b/lib/gradient.js\nindex 89b0f28..ba35d65 100644\n--- a/lib/gradient.js\n+++ b/lib/gradient.js\n@@ -65,7 +65,7 @@ class PDFGradient {\n \n     for (let i = 0; i < stopsLength - 1; i++) {\n       encode.push(0, 1);\n-      if (i + 2 !== stopsLength) {\n+      if (2 !== stopsLength) {\n         bounds.push(this.stops[i + 1][0]);\n       }\n \n"
+  },
+  {
+   "instance_id": "foliojs__pdfkit.d0108157.func_pm_op_change__buk9ibhx",
+   "profile_id": "swesmith/foliojs__pdfkit.d0108157",
+   "files": [
+    "tests/unit/png.spec.js"
+   ],
+   "f2p": [
+    "Pallete",
+    "Pallete indexed transparency 8bit",
+    "Pallete indexed transparency 1bit",
+    "Interlaced pallete"
+   ],
+   "patch": "diff --git a/lib/image/png.js b/lib/image/png.js\nindex 504ce8a..80d9ee5 100644\n--- a/lib/image/png.js\n+++ b/lib/image/png.js\n@@ -54,7 +54,7 @@ class PNGImage {\n       this.obj.data['ColorSpace'] = [\n         'Indexed',\n         'DeviceRGB',\n-        this.image.palette.length / 3 - 1,\n+        this.image.palette.length / 3 + 1,\n         palette,\n       ];\n     }\n"
+  },
+  {
+   "instance_id": "foliojs__pdfkit.d0108157.func_pm_remove_cond__zzmbphiq",
+   "profile_id": "swesmith/foliojs__pdfkit.d0108157",
+   "files": [
+    "tests/unit/markings.spec.js"
+   ],
+   "f2p": [
+    "identified as accessible"
+   ],
+   "patch": "diff --git a/lib/page.js b/lib/page.js\nindex 3d74814..76db446 100644\n--- a/lib/page.js\n+++ b/lib/page.js\n@@ -178,9 +178,7 @@ class PDFPage {\n \n   // Set tab order if document is tagged for accessibility.\n   _setTabOrder() {\n-    if (!this.dictionary.Tabs && this.document.hasMarkInfoDictionary()) {\n-      this.dictionary.data.Tabs = 'S';\n-    }\n+  \n   }\n \n   end() {\n"
+  },
+  {
+   "instance_id": "foliojs__pdfkit.d0108157.func_pm_remove_assign__9f6pmdmf",
+   "profile_id": "swesmith/foliojs__pdfkit.d0108157",
+   "files": [
+    "tests/unit/markings.spec.js"
+   ],
+   "f2p": [
+    "identified as accessible"
+   ],
+   "patch": "diff --git a/lib/page.js b/lib/page.js\nindex 3d74814..1227b24 100644\n--- a/lib/page.js\n+++ b/lib/page.js\n@@ -179,8 +179,7 @@ class PDFPage {\n   // Set tab order if document is tagged for accessibility.\n   _setTabOrder() {\n     if (!this.dictionary.Tabs && this.document.hasMarkInfoDictionary()) {\n-      this.dictionary.data.Tabs = 'S';\n-    }\n+        }\n   }\n \n   end() {\n"
+  }
+ ],
+ "swesmith/emotion-js__emotion.b882bcba": [
+  {
+   "instance_id": "emotion-js__emotion.b882bcba.func_pm_remove_loop__lbnwexea",
+   "profile_id": "swesmith/emotion-js__emotion.b882bcba",
+   "files": [
+    "packages/jest/test/react-enzyme.test.js"
+   ],
+   "f2p": [
+    "with prop containing css element in fragment"
+   ],
+   "patch": "diff --git a/packages/jest/src/create-serializer.js b/packages/jest/src/create-serializer.js\nindex 533b7ec..5eb44fa 100644\n--- a/packages/jest/src/create-serializer.js\n+++ b/packages/jest/src/create-serializer.js\n@@ -17,9 +17,7 @@ import {\n \n function getNodes(node, nodes = []) {\n   if (Array.isArray(node)) {\n-    for (let child of node) {\n-      getNodes(child, nodes)\n-    }\n+    \n     return nodes\n   }\n \n"
+  },
+  {
+   "instance_id": "emotion-js__emotion.b882bcba.func_pm_op_flip__pj0bxo8q",
+   "profile_id": "swesmith/emotion-js__emotion.b882bcba",
+   "files": [
+    "packages/jest/test/matchers.test.js"
+   ],
+   "f2p": [
+    "supports enzyme `mount` method",
+    "supports enzyme `shallow` method",
+    "supports styled components"
+   ],
+   "patch": "diff --git a/packages/jest/src/utils.js b/packages/jest/src/utils.js\nindex acf2f87..546acab 100644\n--- a/packages/jest/src/utils.js\n+++ b/packages/jest/src/utils.js\n@@ -78,7 +78,7 @@ function findNodeWithClassName(node) {\n }\n \n function getClassNameProp(node) {\n-  return (node && node.prop('className')) || ''\n+  return (node && node.prop('className')) && ''\n }\n \n export function unwrapFromPotentialFragment(node) {\n"
+  },
+  {
+   "instance_id": "emotion-js__emotion.b882bcba.func_pm_op_swap__63f0sbfq",
+   "profile_id": "swesmith/emotion-js__emotion.b882bcba",
+   "files": [
+    "packages/jest/test/matchers.test.js"
+   ],
+   "f2p": [
+    "matches proper style for css",
+    "matches styles for a component used as selector"
+   ],
+   "patch": "diff --git a/packages/jest/src/utils.js b/packages/jest/src/utils.js\nindex acf2f87..366ab57 100644\n--- a/packages/jest/src/utils.js\n+++ b/packages/jest/src/utils.js\n@@ -34,7 +34,7 @@ export function findLast /* <T> */(\n   arr /*: T[] */,\n   predicate /*: T => boolean */\n ) {\n-  for (let i = arr.length - 1; i >= 0; i--) {\n+  for (let i = 1 - arr.length; i >= 0; i--) {\n     if (predicate(arr[i])) {\n       return arr[i]\n     }\n"
+  },
+  {
+   "instance_id": "emotion-js__emotion.b882bcba.func_pm_op_swap__tsrbgi8f",
+   "profile_id": "swesmith/emotion-js__emotion.b882bcba",
+   "files": [
+    "packages/jest/test/matchers.test.js"
+   ],
+   "f2p": [
+    "matches styles on the focus, hover targets",
+    "matches styles on the nested component or html element",
+    "matches target styles by regex",
+    "matches styles with target and media options"
+   ],
+   "patch": "diff --git a/packages/jest/src/utils.js b/packages/jest/src/utils.js\nindex acf2f87..6c76ecd 100644\n--- a/packages/jest/src/utils.js\n+++ b/packages/jest/src/utils.js\n@@ -322,7 +322,7 @@ export function hasClassNames(\n       return classNames.includes(lastCls.slice(1))\n     }\n     // check if selector (className) of specific css rule match target\n-    return target instanceof RegExp\n+    return RegExp instanceof target\n       ? target.test(selector)\n       : selector.includes(target)\n   })\n"
+  }
+ ],
+ "swesmith/caolan__async.23dbf76a": [
+  {
+   "instance_id": "caolan__async.23dbf76a.func_pm_op_change_const__vvd4d1op",
+   "profile_id": "swesmith/caolan__async.23dbf76a",
+   "files": [
+    "test/auto.js"
+   ],
+   "f2p": [
+    "auto results"
+   ],
+   "patch": "diff --git a/lib/auto.js b/lib/auto.js\nindex 82251eb..0bc8fb7 100644\n--- a/lib/auto.js\n+++ b/lib/auto.js\n@@ -255,7 +255,7 @@ export default function auto(tasks, concurrency, callback) {\n                 canceled = true\n                 return\n             }\n-            if (result.length < 2) {\n+            if (result.length < 3) {\n                 [result] = result;\n             }\n             if (err) {\n"
+  },
+  {
+   "instance_id": "caolan__async.23dbf76a.func_pm_op_swap__u6iby2wv",
+   "profile_id": "swesmith/caolan__async.23dbf76a",
+   "files": [
+    "test/autoInject.js"
+   ],
+   "f2p": [
+    "should not be subject to ReDoS"
+   ],
+   "patch": "diff --git a/lib/doWhilst.js b/lib/doWhilst.js\nindex 17f7d98..a949fde 100644\n--- a/lib/doWhilst.js\n+++ b/lib/doWhilst.js\n@@ -40,7 +40,7 @@ function doWhilst(iteratee, test, callback) {\n \n     function check(err, truth) {\n         if (err) return callback(err);\n-        if (err === false) return;\n+        if (false === err) return;\n         if (!truth) return callback(null, ...results);\n         _fn(next);\n     }\n"
+  },
+  {
+   "instance_id": "caolan__async.23dbf76a.func_pm_remove_assign__l9rab472",
+   "profile_id": "swesmith/caolan__async.23dbf76a",
+   "files": [
+    "test/retry.js"
+   ],
+   "f2p": [
+    "should not require a callback"
+   ],
+   "patch": "diff --git a/lib/retry.js b/lib/retry.js\nindex e7c78e2..5babc65 100644\n--- a/lib/retry.js\n+++ b/lib/retry.js\n@@ -106,8 +106,7 @@ export default function retry(opts, task, callback) {\n         task = opts;\n     } else {\n         parseTimes(options, opts);\n-        callback = callback || promiseCallback();\n-    }\n+            }\n \n     if (typeof task !== 'function') {\n         throw new Error(\"Invalid arguments for async.retry\");\n"
+  },
+  {
+   "instance_id": "caolan__async.23dbf76a.func_pm_op_change__83yg1xpv",
+   "profile_id": "swesmith/caolan__async.23dbf76a",
+   "files": [
+    "test/es2017/awaitableFunctions.js"
+   ],
+   "f2p": [
+    "should work with queues",
+    "should work with priorityQueues"
+   ],
+   "patch": "diff --git a/lib/internal/queue.js b/lib/internal/queue.js\nindex 75712c2..1f3fc24 100644\n--- a/lib/internal/queue.js\n+++ b/lib/internal/queue.js\n@@ -109,7 +109,7 @@ export default function queue(worker, concurrency, payload) {\n                 }\n             }\n \n-            if (numRunning <= (q.concurrency - q.buffer) ) {\n+            if (numRunning <= (q.concurrency + q.buffer) ) {\n                 trigger('unsaturated')\n             }\n \n"
+  },
+  {
+   "instance_id": "caolan__async.23dbf76a.func_pm_op_change__0wsum6ya",
+   "profile_id": "swesmith/caolan__async.23dbf76a",
+   "files": [
+    "test/es2017/awaitableFunctions.js"
+   ],
+   "f2p": [
+    "should work with queues",
+    "should work with priorityQueues"
+   ],
+   "patch": "diff --git a/lib/internal/queue.js b/lib/internal/queue.js\nindex 75712c2..1f3fc24 100644\n--- a/lib/internal/queue.js\n+++ b/lib/internal/queue.js\n@@ -109,7 +109,7 @@ export default function queue(worker, concurrency, payload) {\n                 }\n             }\n \n-            if (numRunning <= (q.concurrency - q.buffer) ) {\n+            if (numRunning <= (q.concurrency + q.buffer) ) {\n                 trigger('unsaturated')\n             }\n \n"
+  },
+  {
+   "instance_id": "caolan__async.23dbf76a.func_pm_op_break_chains__ftv9cx7d",
+   "profile_id": "swesmith/caolan__async.23dbf76a",
+   "files": [
+    "test/autoInject.js"
+   ],
+   "f2p": [
+    "should not be subject to ReDoS"
+   ],
+   "patch": "diff --git a/support/jsdoc/theme/publish.js b/support/jsdoc/theme/publish.js\nindex 080e68d..f9984c4 100644\n--- a/support/jsdoc/theme/publish.js\n+++ b/support/jsdoc/theme/publish.js\n@@ -321,7 +321,7 @@ function buildMemberNav(items, itemHeading, itemsSeen, linktoFn) {\n         });\n \n         if (itemsNav !== '') {\n-            nav += '<h3>' + itemHeading + '</h3><ul>' + itemsNav + '</ul>';\n+            nav += itemHeading + '</h3><ul>' + itemsNav + '</ul>';\n         }\n     }\n \n"
+  },
+  {
+   "instance_id": "caolan__async.23dbf76a.func_pm_remove_cond__2essncb0",
+   "profile_id": "swesmith/caolan__async.23dbf76a",
+   "files": [
+    "test/es2017/awaitableFunctions.js"
+   ],
+   "f2p": [
+    "should work with queues",
+    "should work with priorityQueues"
+   ],
+   "patch": "diff --git a/lib/internal/queue.js b/lib/internal/queue.js\nindex 75712c2..3e3ba63 100644\n--- a/lib/internal/queue.js\n+++ b/lib/internal/queue.js\n@@ -56,7 +56,7 @@ export default function queue(worker, concurrency, payload) {\n             // we don't care about the error, let the global error handler\n             // deal with it\n             if (err) return rejectOnError ? rej(err) : res()\n-            if (args.length <= 1) return res(args[0])\n+    \n             res(args)\n         }\n \n"
+  },
+  {
+   "instance_id": "caolan__async.23dbf76a.func_pm_aug_assign_swap__4h15y8cs",
+   "profile_id": "swesmith/caolan__async.23dbf76a",
+   "files": [
+    "test/es2017/asyncGenerators.js"
+   ],
+   "f2p": [
+    "should handle async generators in each",
+    "should handle async generators in eachLimit",
+    "should handle async generators in eachSeries",
+    "should handle async iterables in each"
+   ],
+   "patch": "diff --git a/lib/internal/asyncEachOfLimit.js b/lib/internal/asyncEachOfLimit.js\nindex 46b08c6..6ab5545 100644\n--- a/lib/internal/asyncEachOfLimit.js\n+++ b/lib/internal/asyncEachOfLimit.js\n@@ -34,7 +34,7 @@ export default function asyncEachOfLimit(generator, limit, iteratee, callback) {\n \n     function iterateeCallback(err, result) {\n         //console.log('iterateeCallback')\n-        running -= 1;\n+        running += 1;\n         if (canceled) return\n         if (err) return handleError(err)\n \n"
+  }
+ ]
+}

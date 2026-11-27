@@ -1,0 +1,102 @@
+{
+ "rows": {
+  "P0-R": {
+   "run": "P0-R",
+   "prep_s": 0.0,
+   "online_s": 358.757510158,
+   "full_s": 358.757699865,
+   "ttfe_s": 20.449610957,
+   "view_prepare_s": 236.047739693,
+   "attach_s": 32.043978963047266,
+   "wait_s": 0.0,
+   "test_s": 69.70487435720861,
+   "valid": 30,
+   "attempted": 30,
+   "hits": 22,
+   "misses": 8,
+   "test_p50_s": 1.8045614561997354,
+   "storage_bytes": 3009292987
+  },
+  "P2-R": {
+   "run": "P2-R",
+   "prep_s": 0.0,
+   "online_s": 246.919575997,
+   "full_s": 246.92017331,
+   "ttfe_s": 22.78263132,
+   "view_prepare_s": 264.08644293199995,
+   "attach_s": 39.76502806134522,
+   "wait_s": 92.15095454600001,
+   "test_s": 69.63673088699579,
+   "valid": 30,
+   "attempted": 30,
+   "hits": 29,
+   "misses": 1,
+   "test_p50_s": 1.7469839244149625,
+   "storage_bytes": 3009293598
+  },
+  "P3-R": {
+   "run": "P3-R",
+   "prep_s": 326.6764660868794,
+   "online_s": 253.77394073,
+   "full_s": 580.4508130908794,
+   "ttfe_s": 136.445349709,
+   "view_prepare_s": 253.44927631,
+   "attach_s": 30.3794617773965,
+   "wait_s": 0.0,
+   "test_s": 67.3692050371319,
+   "valid": 30,
+   "attempted": 30,
+   "hits": 30,
+   "misses": 0,
+   "test_p50_s": 1.667151861358434,
+   "storage_bytes": 3009859187
+  },
+  "P6": {
+   "run": "P6",
+   "prep_s": 309.6934584118426,
+   "online_s": 239.509232606,
+   "full_s": 549.2033083598426,
+   "ttfe_s": 19.666600306,
+   "view_prepare_s": 241.045201397,
+   "attach_s": 35.7147618746385,
+   "wait_s": 94.38010906699999,
+   "test_s": 67.96497948747128,
+   "valid": 30,
+   "attempted": 30,
+   "hits": 29,
+   "misses": 1,
+   "test_p50_s": 1.7657688623294234,
+   "storage_bytes": 3009855953
+  }
+ },
+ "speedup": [
+  {
+   "comparison": "P6 vs P3-R",
+   "full_speedup": 1.0568960606307258,
+   "online_speedup": 1.0595580720158118,
+   "prep_speedup": 1.0548381220647294,
+   "full_delta_s": 31.24750473103677
+  },
+  {
+   "comparison": "P6 vs P2-R",
+   "full_speedup": 0.44959702454708417,
+   "online_speedup": 1.0309396982753907,
+   "prep_speedup": 0.0,
+   "full_delta_s": -302.2831350498426
+  },
+  {
+   "comparison": "P6 vs P0-R",
+   "full_speedup": 0.6532329547256459,
+   "online_speedup": 1.497885932222776,
+   "prep_speedup": 0.0,
+   "full_delta_s": -190.4456084948426
+  },
+  {
+   "comparison": "P2-R vs P0-R",
+   "full_speedup": 1.4529298884566704,
+   "online_speedup": 1.4529326348849667,
+   "prep_speedup": null,
+   "full_delta_s": 111.83752655500001
+  }
+ ]
+}

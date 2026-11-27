@@ -1,0 +1,1915 @@
+{
+ "run_id": "P6",
+ "provider": "ctdp",
+ "policy": "pipeline",
+ "ttfe_s": 19.666600306,
+ "makespan_s": 239.509232606,
+ "full_s": 239.509849948,
+ "view_prepare_total_s": 241.045201397,
+ "attach_total_s": 35.7147618746385,
+ "wait_total_s": 94.38010906699999,
+ "test_total_s": 67.96497948747128,
+ "bg_wall_s": 222.121259643,
+ "overlap_s": 10.534915238029564,
+ "overlap_ratio": 0.04742866691356603,
+ "attempted": 30,
+ "valid": 30,
+ "view_hits": 29,
+ "view_misses": 1,
+ "views": 8,
+ "storage_bytes": 3009855953,
+ "records": [
+  {
+   "run_id": "P6",
+   "provider": "ctdp",
+   "policy": "pipeline",
+   "task_id": "iamkun__dayjs.c8a26460.func_pm_remove_ternary__4rbx3wue",
+   "profile_id": "swesmith/iamkun__dayjs.c8a26460",
+   "index": 0,
+   "view_hit": false,
+   "attach_ms": 586.5407353267074,
+   "test_ms": 2040.387430228293,
+   "valid": true,
+   "ready": true,
+   "rc": 1,
+   "failures": [
+    "UTC Offset get utc offset with a negative valid string value, format: HH:mm",
+    "UTC Offset get utc offset with a negative valid string value, format: HHmm"
+   ],
+   "exec_start_ns": 19666600306,
+   "finished_ns": 22147620167
+  },
+  {
+   "run_id": "P6",
+   "provider": "ctdp",
+   "policy": "pipeline",
+   "task_id": "axios__axios.ef36347f.func_pm_op_break_chains__s1nfrrub",
+   "profile_id": "swesmith/axios__axios.ef36347f",
+   "index": 1,
+   "view_hit": true,
+   "attach_ms": 1580.6873198598623,
+   "test_ms": 172.85711038857698,
+   "valid": true,
+   "ready": true,
+   "rc": 1,
+   "failures": [
+    "helpers::parseProtocol should parse protocol part if it exists"
+   ],
+   "exec_start_ns": 34149052819,
+   "finished_ns": 35634912461
+  },
+  {
+   "run_id": "P6",
+   "provider": "ctdp",
+   "policy": "pipeline",
+   "task_id": "redux-saga__redux-saga.a4ace10d.func_pm_op_flip__u40ziouc",
+   "profile_id": "swesmith/redux-saga__redux-saga.a4ace10d",
+   "index": 2,
+   "view_hit": true,
+   "attach_ms": 1174.2689767852426,
+   "test_ms": 1571.5025383979082,
+   "valid": true,
+   "ready": true,
+   "rc": 1,
+   "failures": [
+    "joining multiple tasks"
+   ],
+   "exec_start_ns": 47565841693,
+   "finished_ns": 49827839397
+  },
+  {
+   "run_id": "P6",
+   "provider": "ctdp",
+   "policy": "pipeline",
+   "task_id": "emotion-js__emotion.b882bcba.func_pm_op_swap__tsrbgi8f",
+   "profile_id": "swesmith/emotion-js__emotion.b882bcba",
+   "index": 3,
+   "view_hit": true,
+   "attach_ms": 7231.251923367381,
+   "test_ms": 3899.7836839407682,
+   "valid": true,
+   "ready": true,
+   "rc": 1,
+   "failures": [
+    "toHaveStyleRule matches styles on the focus, hover targets",
+    "toHaveStyleRule matches styles on the nested component or html element",
+    "toHaveStyleRule matches target styles by regex",
+    "toHaveStyleRule matches styles with target and media options"
+   ],
+   "exec_start_ns": 130659457920,
+   "finished_ns": 137153018026
+  },
+  {
+   "run_id": "P6",
+   "provider": "ctdp",
+   "policy": "pipeline",
+   "task_id": "caolan__async.23dbf76a.func_pm_remove_assign__l9rab472",
+   "profile_id": "swesmith/caolan__async.23dbf76a",
+   "index": 4,
+   "view_hit": true,
+   "attach_ms": 366.03496689349413,
+   "test_ms": 5839.311151765287,
+   "valid": true,
+   "ready": true,
+   "rc": 1,
+   "failures": [
+    "retry should not require a callback"
+   ],
+   "exec_start_ns": 137567229211,
+   "finished_ns": 143665675092
+  },
+  {
+   "run_id": "P6",
+   "provider": "ctdp",
+   "policy": "pipeline",
+   "task_id": "redux-saga__redux-saga.a4ace10d.func_pm_op_flip__olg7yj1o",
+   "profile_id": "swesmith/redux-saga__redux-saga.a4ace10d",
+   "index": 5,
+   "view_hit": true,
+   "attach_ms": 866.2626212462783,
+   "test_ms": 16632.871706038713,
+   "valid": true,
+   "ready": true,
+   "rc": 1,
+   "failures": [
+    "effectMiddlewares - single",
+    "effectMiddlewares - multiple",
+    "effectMiddlewares - nested task"
+   ],
+   "exec_start_ns": 144578729181,
+   "finished_ns": 161787420237
+  },
+  {
+   "run_id": "P6",
+   "provider": "ctdp",
+   "policy": "pipeline",
+   "task_id": "iamkun__dayjs.c8a26460.func_pm_arg_swap__6hisryjb",
+   "profile_id": "swesmith/iamkun__dayjs.c8a26460",
+   "index": 6,
+   "view_hit": true,
+   "attach_ms": 618.9948059618473,
+   "test_ms": 1865.5099188908935,
+   "valid": true,
+   "ready": true,
+   "rc": 1,
+   "failures": [
+    "Serbian cyrillic locale relative time in past and future"
+   ],
+   "exec_start_ns": 162445903500,
+   "finished_ns": 164780802790
+  },
+  {
+   "run_id": "P6",
+   "provider": "ctdp",
+   "policy": "pipeline",
+   "task_id": "redux-saga__redux-saga.a4ace10d.func_pm_op_change_const__mpwmnwh5",
+   "profile_id": "swesmith/redux-saga__redux-saga.a4ace10d",
+   "index": 7,
+   "view_hit": true,
+   "attach_ms": 978.7439806386828,
+   "test_ms": 1941.6579147800803,
+   "valid": true,
+   "ready": true,
+   "rc": 1,
+   "failures": [
+    "effectMiddlewares - single",
+    "effectMiddlewares - nested task"
+   ],
+   "exec_start_ns": 165813222949,
+   "finished_ns": 168398393067
+  },
+  {
+   "run_id": "P6",
+   "provider": "ctdp",
+   "policy": "pipeline",
+   "task_id": "iamkun__dayjs.c8a26460.func_pm_remove_ternary__yuewbuu5",
+   "profile_id": "swesmith/iamkun__dayjs.c8a26460",
+   "index": 8,
+   "view_hit": true,
+   "attach_ms": 703.539352864027,
+   "test_ms": 2106.922931969166,
+   "valid": true,
+   "ready": true,
+   "rc": 1,
+   "failures": [
+    "Add Time days (DST)",
+    "Diff (DST)"
+   ],
+   "exec_start_ns": 169147331625,
+   "finished_ns": 171729622844
+  },
+  {
+   "run_id": "P6",
+   "provider": "ctdp",
+   "policy": "pipeline",
+   "task_id": "emotion-js__emotion.b882bcba.func_pm_op_swap__63f0sbfq",
+   "profile_id": "swesmith/emotion-js__emotion.b882bcba",
+   "index": 9,
+   "view_hit": true,
+   "attach_ms": 3655.7985162362456,
+   "test_ms": 3644.471931271255,
+   "valid": true,
+   "ready": true,
+   "rc": 1,
+   "failures": [
+    "toHaveStyleRule matches proper style for css",
+    "toHaveStyleRule matches styles for a component used as selector"
+   ],
+   "exec_start_ns": 175481590241,
+   "finished_ns": 181121339154
+  },
+  {
+   "run_id": "P6",
+   "provider": "ctdp",
+   "policy": "pipeline",
+   "task_id": "foliojs__pdfkit.d0108157.func_pm_remove_cond__zzmbphiq",
+   "profile_id": "swesmith/foliojs__pdfkit.d0108157",
+   "index": 10,
+   "view_hit": true,
+   "attach_ms": 385.6373028829694,
+   "test_ms": 1862.052503041923,
+   "valid": true,
+   "ready": true,
+   "rc": 1,
+   "failures": [
+    "Markings accessible document identified as accessible"
+   ],
+   "exec_start_ns": 181565053772,
+   "finished_ns": 183683320255
+  },
+  {
+   "run_id": "P6",
+   "provider": "ctdp",
+   "policy": "pipeline",
+   "task_id": "caolan__async.23dbf76a.func_pm_op_change_const__vvd4d1op",
+   "profile_id": "swesmith/caolan__async.23dbf76a",
+   "index": 11,
+   "view_hit": true,
+   "attach_ms": 363.67187555879354,
+   "test_ms": 5649.045052938163,
+   "valid": true,
+   "ready": true,
+   "rc": 1,
+   "failures": [
+    "auto auto results"
+   ],
+   "exec_start_ns": 184092902448,
+   "finished_ns": 190002106442
+  },
+  {
+   "run_id": "P6",
+   "provider": "ctdp",
+   "policy": "pipeline",
+   "task_id": "emotion-js__emotion.b882bcba.func_pm_remove_loop__lbnwexea",
+   "profile_id": "swesmith/emotion-js__emotion.b882bcba",
+   "index": 12,
+   "view_hit": true,
+   "attach_ms": 3418.192937038839,
+   "test_ms": 3830.58147598058,
+   "valid": true,
+   "ready": true,
+   "rc": 1,
+   "failures": [
+    "enzyme with prop containing css element in fragment"
+   ],
+   "exec_start_ns": 193502685293,
+   "finished_ns": 199293975532
+  },
+  {
+   "run_id": "P6",
+   "provider": "ctdp",
+   "policy": "pipeline",
+   "task_id": "advplyr__audiobookshelf.626596b1.func_pm_remove_cond__nzdn0d6q",
+   "profile_id": "swesmith/advplyr__audiobookshelf.626596b1",
+   "index": 13,
+   "view_hit": true,
+   "attach_ms": 1251.5522064641118,
+   "test_ms": 284.551109187305,
+   "valid": true,
+   "ready": true,
+   "rc": 1,
+   "failures": [
+    "Logger setLogLevel should change the log level and log the new level"
+   ],
+   "exec_start_ns": 200646845419,
+   "finished_ns": 201714962735
+  },
+  {
+   "run_id": "P6",
+   "provider": "ctdp",
+   "policy": "pipeline",
+   "task_id": "websockets__ws.726c3732.func_pm_remove_cond__juu420kd",
+   "profile_id": "swesmith/websockets__ws.726c3732",
+   "index": 14,
+   "view_hit": true,
+   "attach_ms": 128.37195675820112,
+   "test_ms": 174.9519882723689,
+   "valid": true,
+   "ready": true,
+   "rc": 1,
+   "failures": [
+    "bufferUtil concat never returns uninitialized data"
+   ],
+   "exec_start_ns": 201858326047,
+   "finished_ns": 202128159164
+  },
+  {
+   "run_id": "P6",
+   "provider": "ctdp",
+   "policy": "pipeline",
+   "task_id": "emotion-js__emotion.b882bcba.func_pm_op_flip__pj0bxo8q",
+   "profile_id": "swesmith/emotion-js__emotion.b882bcba",
+   "index": 15,
+   "view_hit": true,
+   "attach_ms": 3357.966585084796,
+   "test_ms": 3611.8306322023273,
+   "valid": true,
+   "ready": true,
+   "rc": 1,
+   "failures": [
+    "toHaveStyleRule enzyme supports enzyme `mount` method",
+    "toHaveStyleRule enzyme supports enzyme `shallow` method",
+    "toHaveStyleRule enzyme supports styled components"
+   ],
+   "exec_start_ns": 205569450722,
+   "finished_ns": 211118838949
+  },
+  {
+   "run_id": "P6",
+   "provider": "ctdp",
+   "policy": "pipeline",
+   "task_id": "websockets__ws.726c3732.func_pm_ctrl_invert_if__xfxyos1y",
+   "profile_id": "swesmith/websockets__ws.726c3732",
+   "index": 16,
+   "view_hit": true,
+   "attach_ms": 131.55269250273705,
+   "test_ms": 1381.6461004316807,
+   "valid": true,
+   "ready": true,
+   "rc": 1,
+   "failures": [
+    "WebSocket WHATWG API emulation supports the `addEventListener` method"
+   ],
+   "exec_start_ns": 211264534966,
+   "finished_ns": 212752825895
+  },
+  {
+   "run_id": "P6",
+   "provider": "ctdp",
+   "policy": "pipeline",
+   "task_id": "advplyr__audiobookshelf.626596b1.func_pm_remove_loop__s7cqke8r",
+   "profile_id": "swesmith/advplyr__audiobookshelf.626596b1",
+   "index": 17,
+   "view_hit": true,
+   "attach_ms": 1261.9985211640596,
+   "test_ms": 290.1021968573332,
+   "valid": true,
+   "ready": true,
+   "rc": 1,
+   "failures": [
+    "Logger setLogLevel should change the log level and log the new level"
+   ],
+   "exec_start_ns": 214116405638,
+   "finished_ns": 215167147852
+  },
+  {
+   "run_id": "P6",
+   "provider": "ctdp",
+   "policy": "pipeline",
+   "task_id": "axios__axios.ef36347f.func_pm_op_flip__xpvglp2e",
+   "profile_id": "swesmith/axios__axios.ef36347f",
+   "index": 18,
+   "view_hit": true,
+   "attach_ms": 754.7998959198594,
+   "test_ms": 180.97267393022776,
+   "valid": true,
+   "ready": true,
+   "rc": 1,
+   "failures": [
+    "AxiosHeaders normalize() should support auto-formatting"
+   ],
+   "exec_start_ns": 215953584686,
+   "finished_ns": 216599966294
+  },
+  {
+   "run_id": "P6",
+   "provider": "ctdp",
+   "policy": "pipeline",
+   "task_id": "foliojs__pdfkit.d0108157.func_pm_remove_assign__9f6pmdmf",
+   "profile_id": "swesmith/foliojs__pdfkit.d0108157",
+   "index": 19,
+   "view_hit": true,
+   "attach_ms": 384.53842606395483,
+   "test_ms": 1833.6035031825304,
+   "valid": true,
+   "ready": true,
+   "rc": 1,
+   "failures": [
+    "Markings accessible document identified as accessible"
+   ],
+   "exec_start_ns": 217047115015,
+   "finished_ns": 219159328277
+  },
+  {
+   "run_id": "P6",
+   "provider": "ctdp",
+   "policy": "pipeline",
+   "task_id": "iamkun__dayjs.c8a26460.func_pm_ternary_swap__t0v6jked",
+   "profile_id": "swesmith/iamkun__dayjs.c8a26460",
+   "index": 20,
+   "view_hit": true,
+   "attach_ms": 588.1024273112416,
+   "test_ms": 1911.9244031608105,
+   "valid": true,
+   "ready": true,
+   "rc": 1,
+   "failures": [
+    "UTC Offset get utc offset with a negative valid string value, format: HH:mm",
+    "UTC Offset get utc offset with a positive valid string value, format: HH:mm",
+    "UTC Offset get utc offset with a negative valid string value, format: HHmm",
+    "UTC Offset get utc offset with a positive valid string value, format: HHmm"
+   ],
+   "exec_start_ns": 219785881375,
+   "finished_ns": 222091016056
+  },
+  {
+   "run_id": "P6",
+   "provider": "ctdp",
+   "policy": "pipeline",
+   "task_id": "foliojs__pdfkit.d0108157.func_pm_op_break_chains__bfbsu48h",
+   "profile_id": "swesmith/foliojs__pdfkit.d0108157",
+   "index": 21,
+   "view_hit": true,
+   "attach_ms": 383.51710606366396,
+   "test_ms": 1692.0764204114676,
+   "valid": true,
+   "ready": true,
+   "rc": 1,
+   "failures": [
+    "Gradient Multiple stops"
+   ],
+   "exec_start_ns": 222537131438,
+   "finished_ns": 224504781372
+  },
+  {
+   "run_id": "P6",
+   "provider": "ctdp",
+   "policy": "pipeline",
+   "task_id": "websockets__ws.726c3732.func_pm_op_flip__ibar295b",
+   "profile_id": "swesmith/websockets__ws.726c3732",
+   "index": 22,
+   "view_hit": true,
+   "attach_ms": 128.77317517995834,
+   "test_ms": 173.6908257007599,
+   "valid": true,
+   "ready": true,
+   "rc": 1,
+   "failures": [
+    "Sender #send compresses data if compress option is enabled"
+   ],
+   "exec_start_ns": 224647335785,
+   "finished_ns": 224915673449
+  },
+  {
+   "run_id": "P6",
+   "provider": "ctdp",
+   "policy": "pipeline",
+   "task_id": "websockets__ws.726c3732.func_pm_op_change_const__4vv4jbja",
+   "profile_id": "swesmith/websockets__ws.726c3732",
+   "index": 23,
+   "view_hit": true,
+   "attach_ms": 126.93153508007526,
+   "test_ms": 214.0442105010152,
+   "valid": true,
+   "ready": true,
+   "rc": 1,
+   "failures": [
+    "Receiver emits an error if the sum of fragment lengths exceeds `maxPayload`"
+   ],
+   "exec_start_ns": 225057113740,
+   "finished_ns": 225373355645
+  },
+  {
+   "run_id": "P6",
+   "provider": "ctdp",
+   "policy": "pipeline",
+   "task_id": "axios__axios.ef36347f.func_pm_remove_ternary__mjf5cz7g",
+   "profile_id": "swesmith/axios__axios.ef36347f",
+   "index": 24,
+   "view_hit": true,
+   "attach_ms": 760.6113310903311,
+   "test_ms": 639.351224526763,
+   "valid": true,
+   "ready": true,
+   "rc": 102,
+   "failures": [
+    "supports http with nodejs should support IPv4 literal strings",
+    "supports http with nodejs should support IPv6 literal strings",
+    "supports http with nodejs should throw an error if the timeout property is not parsable as a number",
+    "supports http with nodejs should parse the timeout property",
+    "supports http with nodejs should respect the timeout property",
+    "supports http with nodejs should respect the timeoutErrorMessage property",
+    "supports http with nodejs should allow passing JSON",
+    "supports http with nodejs should allow passing JSON with BOM",
+    "supports http with nodejs should redirect",
+    "supports http with nodejs should not redirect",
+    "supports http with nodejs should support max redirects",
+    "supports http with nodejs should support beforeRedirect",
+    "supports http with nodejs should support beforeRedirect and proxy with redirect",
+    "supports http with nodejs should wrap HTTP errors and keep stack",
+    "supports http with nodejs should wrap interceptor errors and keep stack",
+    "supports http with nodejs should preserve the HTTP verb on redirect",
+    "supports http with nodejs should support UTF8",
+    "supports http with nodejs should support basic auth",
+    "supports http with nodejs should support basic auth with a header",
+    "supports http with nodejs should provides a default User-Agent header"
+   ],
+   "exec_start_ns": 226166166004,
+   "finished_ns": 227307183234
+  },
+  {
+   "run_id": "P6",
+   "provider": "ctdp",
+   "policy": "pipeline",
+   "task_id": "foliojs__pdfkit.d0108157.func_pm_op_change__buk9ibhx",
+   "profile_id": "swesmith/foliojs__pdfkit.d0108157",
+   "index": 25,
+   "view_hit": true,
+   "attach_ms": 386.59350480884314,
+   "test_ms": 2085.110411979258,
+   "valid": true,
+   "ready": true,
+   "rc": 1,
+   "failures": [
+    "PNGImage Pallete",
+    "PNGImage Pallete indexed transparency 8bit",
+    "PNGImage Pallete indexed transparency 1bit",
+    "PNGImage Interlaced pallete"
+   ],
+   "exec_start_ns": 227748129741,
+   "finished_ns": 230107176044
+  },
+  {
+   "run_id": "P6",
+   "provider": "ctdp",
+   "policy": "pipeline",
+   "task_id": "redux-saga__redux-saga.a4ace10d.func_pm_arg_swap__xcuqxp1w",
+   "profile_id": "swesmith/redux-saga__redux-saga.a4ace10d",
+   "index": 26,
+   "view_hit": true,
+   "attach_ms": 832.7257977798581,
+   "test_ms": 1697.9342214763165,
+   "valid": true,
+   "ready": true,
+   "rc": 1,
+   "failures": [
+    "saga async put's response handling",
+    "saga error putResolve's response handling",
+    "puts emitted while dispatching saga need not to cause stack overflow"
+   ],
+   "exec_start_ns": 230986659270,
+   "finished_ns": 233212079613
+  },
+  {
+   "run_id": "P6",
+   "provider": "ctdp",
+   "policy": "pipeline",
+   "task_id": "axios__axios.ef36347f.func_pm_op_swap__xzbkijf8",
+   "profile_id": "swesmith/axios__axios.ef36347f",
+   "index": 27,
+   "view_hit": true,
+   "attach_ms": 759.7091235220432,
+   "test_ms": 170.02058308571577,
+   "valid": true,
+   "ready": true,
+   "rc": 1,
+   "failures": [
+    "helpers::parseProtocol should parse protocol part if it exists"
+   ],
+   "exec_start_ns": 234004863648,
+   "finished_ns": 234663124941
+  },
+  {
+   "run_id": "P6",
+   "provider": "ctdp",
+   "policy": "pipeline",
+   "task_id": "advplyr__audiobookshelf.626596b1.func_pm_remove_assign__ug2sgm7c",
+   "profile_id": "swesmith/advplyr__audiobookshelf.626596b1",
+   "index": 28,
+   "view_hit": true,
+   "attach_ms": 1244.611732661724,
+   "test_ms": 277.2573111578822,
+   "valid": true,
+   "ready": true,
+   "rc": 1,
+   "failures": [
+    "fileUtils recurseFiles should return filtered file list"
+   ],
+   "exec_start_ns": 236008803540,
+   "finished_ns": 237033337366
+  },
+  {
+   "run_id": "P6",
+   "provider": "ctdp",
+   "policy": "pipeline",
+   "task_id": "advplyr__audiobookshelf.626596b1.func_pm_arg_swap__tdn9bi05",
+   "profile_id": "swesmith/advplyr__audiobookshelf.626596b1",
+   "index": 29,
+   "view_hit": true,
+   "attach_ms": 1302.7805425226688,
+   "test_ms": 288.95632177591324,
+   "valid": true,
+   "ready": true,
+   "rc": 4,
+   "failures": [
+    "Logger #log should emit log to all connected sockets with appropriate log level",
+    "Logger #log should log fatal messages to console and file regardless of log level",
+    "Logger #log should log note messages to console and file regardless of log level",
+    "Logger socket listeners should add and remove socket listeners"
+   ],
+   "exec_start_ns": 238436186187,
+   "finished_ns": 239509232606
+  }
+ ],
+ "events": [
+  {
+   "ts_ns": 5648,
+   "event": "run_start"
+  },
+  {
+   "ts_ns": 11838,
+   "event": "view_prepare_start",
+   "profile": "iamkun__dayjs.c8a26460",
+   "bg": false
+  },
+  {
+   "ts_ns": 18924043439,
+   "event": "view_prepare_end",
+   "profile": "iamkun__dayjs.c8a26460",
+   "bg": false,
+   "ms": 18924.025132,
+   "ok": true,
+   "key": "906aece67ab61b01",
+   "bytes": 185602409
+  },
+  {
+   "ts_ns": 18924458496,
+   "event": "view_prepare_start",
+   "profile": "axios__axios.ef36347f",
+   "bg": true
+  },
+  {
+   "ts_ns": 18924926493,
+   "event": "view_prepare_start",
+   "profile": "redux-saga__redux-saga.a4ace10d",
+   "bg": true
+  },
+  {
+   "ts_ns": 19077189927,
+   "event": "task_start",
+   "idx": 0,
+   "profile": "iamkun__dayjs.c8a26460",
+   "hit": false
+  },
+  {
+   "ts_ns": 19663744473,
+   "event": "view_attach",
+   "idx": 0,
+   "profile": "iamkun__dayjs.c8a26460",
+   "ms": 586.5407353267074,
+   "hit": false,
+   "files": 1
+  },
+  {
+   "ts_ns": 19666601408,
+   "event": "exec_start",
+   "idx": 0,
+   "profile": "iamkun__dayjs.c8a26460"
+  },
+  {
+   "ts_ns": 21707294820,
+   "event": "exec_end",
+   "idx": 0,
+   "profile": "iamkun__dayjs.c8a26460",
+   "ms": 2040.387430228293
+  },
+  {
+   "ts_ns": 22147616542,
+   "event": "cleanup_end",
+   "idx": 0,
+   "ms": 440.309923
+  },
+  {
+   "ts_ns": 22147632416,
+   "event": "wait_start",
+   "profile": "axios__axios.ef36347f"
+  },
+  {
+   "ts_ns": 32497848236,
+   "event": "view_prepare_end",
+   "profile": "axios__axios.ef36347f",
+   "bg": true,
+   "ms": 13573.378292,
+   "ok": true,
+   "key": "a2155e6f42d3608e",
+   "bytes": 231468744
+  },
+  {
+   "ts_ns": 32497916479,
+   "event": "view_prepare_start",
+   "profile": "emotion-js__emotion.b882bcba",
+   "bg": true
+  },
+  {
+   "ts_ns": 32498064553,
+   "event": "wait_end",
+   "profile": "axios__axios.ef36347f",
+   "wait_ms": 10350.425006
+  },
+  {
+   "ts_ns": 32565234431,
+   "event": "task_start",
+   "idx": 1,
+   "profile": "axios__axios.ef36347f",
+   "hit": true
+  },
+  {
+   "ts_ns": 34145950924,
+   "event": "view_attach",
+   "idx": 1,
+   "profile": "axios__axios.ef36347f",
+   "ms": 1580.6873198598623,
+   "hit": true,
+   "files": 4
+  },
+  {
+   "ts_ns": 34149054011,
+   "event": "exec_start",
+   "idx": 1,
+   "profile": "axios__axios.ef36347f"
+  },
+  {
+   "ts_ns": 34321931812,
+   "event": "exec_end",
+   "idx": 1,
+   "profile": "axios__axios.ef36347f",
+   "ms": 172.85711038857698
+  },
+  {
+   "ts_ns": 35634904909,
+   "event": "cleanup_end",
+   "idx": 1,
+   "ms": 1312.94888
+  },
+  {
+   "ts_ns": 35634944068,
+   "event": "wait_start",
+   "profile": "redux-saga__redux-saga.a4ace10d"
+  },
+  {
+   "ts_ns": 46231289594,
+   "event": "view_prepare_end",
+   "profile": "redux-saga__redux-saga.a4ace10d",
+   "bg": true,
+   "ms": 27306.347868,
+   "ok": true,
+   "key": "a1d19c682d306cdf",
+   "bytes": 270478217
+  },
+  {
+   "ts_ns": 46231393080,
+   "event": "view_prepare_start",
+   "profile": "caolan__async.23dbf76a",
+   "bg": true
+  },
+  {
+   "ts_ns": 46231791912,
+   "event": "wait_end",
+   "profile": "redux-saga__redux-saga.a4ace10d",
+   "wait_ms": 10596.839041
+  },
+  {
+   "ts_ns": 46388368186,
+   "event": "task_start",
+   "idx": 2,
+   "profile": "redux-saga__redux-saga.a4ace10d",
+   "hit": true
+  },
+  {
+   "ts_ns": 47562646878,
+   "event": "view_attach",
+   "idx": 2,
+   "profile": "redux-saga__redux-saga.a4ace10d",
+   "ms": 1174.2689767852426,
+   "hit": true,
+   "files": 81
+  },
+  {
+   "ts_ns": 47565843786,
+   "event": "exec_start",
+   "idx": 2,
+   "profile": "redux-saga__redux-saga.a4ace10d"
+  },
+  {
+   "ts_ns": 49137371492,
+   "event": "exec_end",
+   "idx": 2,
+   "profile": "redux-saga__redux-saga.a4ace10d",
+   "ms": 1571.5025383979082
+  },
+  {
+   "ts_ns": 49827835951,
+   "event": "cleanup_end",
+   "idx": 2,
+   "ms": 690.454925
+  },
+  {
+   "ts_ns": 49827848741,
+   "event": "wait_start",
+   "profile": "emotion-js__emotion.b882bcba"
+  },
+  {
+   "ts_ns": 53150536272,
+   "event": "view_prepare_end",
+   "profile": "caolan__async.23dbf76a",
+   "bg": true,
+   "ms": 6919.136722,
+   "ok": true,
+   "key": "230e740499ef8298",
+   "bytes": 79862199
+  },
+  {
+   "ts_ns": 53150589582,
+   "event": "view_prepare_start",
+   "profile": "foliojs__pdfkit.d0108157",
+   "bg": true
+  },
+  {
+   "ts_ns": 62206702048,
+   "event": "view_prepare_end",
+   "profile": "foliojs__pdfkit.d0108157",
+   "bg": true,
+   "ms": 9056.106307,
+   "ok": true,
+   "key": "3a8ca28dc32911dc",
+   "bytes": 173325838
+  },
+  {
+   "ts_ns": 62206752604,
+   "event": "view_prepare_start",
+   "profile": "advplyr__audiobookshelf.626596b1",
+   "bg": true
+  },
+  {
+   "ts_ns": 123260242769,
+   "event": "view_prepare_end",
+   "profile": "emotion-js__emotion.b882bcba",
+   "bg": true,
+   "ms": 90762.30627,
+   "ok": true,
+   "key": "4404eba2fb199e17",
+   "bytes": 1666513786
+  },
+  {
+   "ts_ns": 123260411024,
+   "event": "view_prepare_start",
+   "profile": "websockets__ws.726c3732",
+   "bg": true
+  },
+  {
+   "ts_ns": 123260701512,
+   "event": "wait_end",
+   "profile": "emotion-js__emotion.b882bcba",
+   "wait_ms": 73432.84502
+  },
+  {
+   "ts_ns": 123425011091,
+   "event": "task_start",
+   "idx": 3,
+   "profile": "emotion-js__emotion.b882bcba",
+   "hit": true
+  },
+  {
+   "ts_ns": 126346209482,
+   "event": "view_prepare_end",
+   "profile": "websockets__ws.726c3732",
+   "bg": true,
+   "ms": 3085.792268,
+   "ok": true,
+   "key": "7764c5a8c6539034",
+   "bytes": 45330875
+  },
+  {
+   "ts_ns": 130656283616,
+   "event": "view_attach",
+   "idx": 3,
+   "profile": "emotion-js__emotion.b882bcba",
+   "ms": 7231.251923367381,
+   "hit": true,
+   "files": 340
+  },
+  {
+   "ts_ns": 130659458952,
+   "event": "exec_start",
+   "idx": 3,
+   "profile": "emotion-js__emotion.b882bcba"
+  },
+  {
+   "ts_ns": 133624879000,
+   "event": "view_prepare_end",
+   "profile": "advplyr__audiobookshelf.626596b1",
+   "bg": true,
+   "ms": 71418.108538,
+   "ok": true,
+   "key": "68aa1ac06c3f88b3",
+   "bytes": 357151473
+  },
+  {
+   "ts_ns": 134559373643,
+   "event": "exec_end",
+   "idx": 3,
+   "profile": "emotion-js__emotion.b882bcba",
+   "ms": 3899.7836839407682
+  },
+  {
+   "ts_ns": 137152996153,
+   "event": "cleanup_end",
+   "idx": 3,
+   "ms": 2593.572204
+  },
+  {
+   "ts_ns": 137197243596,
+   "event": "task_start",
+   "idx": 4,
+   "profile": "caolan__async.23dbf76a",
+   "hit": true
+  },
+  {
+   "ts_ns": 137563316601,
+   "event": "view_attach",
+   "idx": 4,
+   "profile": "caolan__async.23dbf76a",
+   "ms": 366.03496689349413,
+   "hit": true,
+   "files": 1
+  },
+  {
+   "ts_ns": 137567230292,
+   "event": "exec_start",
+   "idx": 4,
+   "profile": "caolan__async.23dbf76a"
+  },
+  {
+   "ts_ns": 143406581613,
+   "event": "exec_end",
+   "idx": 4,
+   "profile": "caolan__async.23dbf76a",
+   "ms": 5839.311151765287
+  },
+  {
+   "ts_ns": 143665668793,
+   "event": "cleanup_end",
+   "idx": 4,
+   "ms": 259.072197
+  },
+  {
+   "ts_ns": 143708732018,
+   "event": "task_start",
+   "idx": 5,
+   "profile": "redux-saga__redux-saga.a4ace10d",
+   "hit": true
+  },
+  {
+   "ts_ns": 144575006658,
+   "event": "view_attach",
+   "idx": 5,
+   "profile": "redux-saga__redux-saga.a4ace10d",
+   "ms": 866.2626212462783,
+   "hit": true,
+   "files": 81
+  },
+  {
+   "ts_ns": 144578730112,
+   "event": "exec_start",
+   "idx": 5,
+   "profile": "redux-saga__redux-saga.a4ace10d"
+  },
+  {
+   "ts_ns": 161211635078,
+   "event": "exec_end",
+   "idx": 5,
+   "profile": "redux-saga__redux-saga.a4ace10d",
+   "ms": 16632.871706038713
+  },
+  {
+   "ts_ns": 161787414619,
+   "event": "cleanup_end",
+   "idx": 5,
+   "ms": 575.761743
+  },
+  {
+   "ts_ns": 161823821751,
+   "event": "task_start",
+   "idx": 6,
+   "profile": "iamkun__dayjs.c8a26460",
+   "hit": true
+  },
+  {
+   "ts_ns": 162442836006,
+   "event": "view_attach",
+   "idx": 6,
+   "profile": "iamkun__dayjs.c8a26460",
+   "ms": 618.9948059618473,
+   "hit": true,
+   "files": 1
+  },
+  {
+   "ts_ns": 162445905953,
+   "event": "exec_start",
+   "idx": 6,
+   "profile": "iamkun__dayjs.c8a26460"
+  },
+  {
+   "ts_ns": 164311659099,
+   "event": "exec_end",
+   "idx": 6,
+   "profile": "iamkun__dayjs.c8a26460",
+   "ms": 1865.5099188908935
+  },
+  {
+   "ts_ns": 164780795800,
+   "event": "cleanup_end",
+   "idx": 6,
+   "ms": 469.100035
+  },
+  {
+   "ts_ns": 164830880211,
+   "event": "task_start",
+   "idx": 7,
+   "profile": "redux-saga__redux-saga.a4ace10d",
+   "hit": true
+  },
+  {
+   "ts_ns": 165809639436,
+   "event": "view_attach",
+   "idx": 7,
+   "profile": "redux-saga__redux-saga.a4ace10d",
+   "ms": 978.7439806386828,
+   "hit": true,
+   "files": 81
+  },
+  {
+   "ts_ns": 165813224781,
+   "event": "exec_start",
+   "idx": 7,
+   "profile": "redux-saga__redux-saga.a4ace10d"
+  },
+  {
+   "ts_ns": 167754916978,
+   "event": "exec_end",
+   "idx": 7,
+   "profile": "redux-saga__redux-saga.a4ace10d",
+   "ms": 1941.6579147800803
+  },
+  {
+   "ts_ns": 168398387639,
+   "event": "cleanup_end",
+   "idx": 7,
+   "ms": 643.451161
+  },
+  {
+   "ts_ns": 168440758149,
+   "event": "task_start",
+   "idx": 8,
+   "profile": "iamkun__dayjs.c8a26460",
+   "hit": true
+  },
+  {
+   "ts_ns": 169144315840,
+   "event": "view_attach",
+   "idx": 8,
+   "profile": "iamkun__dayjs.c8a26460",
+   "ms": 703.539352864027,
+   "hit": true,
+   "files": 1
+  },
+  {
+   "ts_ns": 169147332757,
+   "event": "exec_start",
+   "idx": 8,
+   "profile": "iamkun__dayjs.c8a26460"
+  },
+  {
+   "ts_ns": 171254549563,
+   "event": "exec_end",
+   "idx": 8,
+   "profile": "iamkun__dayjs.c8a26460",
+   "ms": 2106.922931969166
+  },
+  {
+   "ts_ns": 171729616464,
+   "event": "cleanup_end",
+   "idx": 8,
+   "ms": 475.050677
+  },
+  {
+   "ts_ns": 171822288604,
+   "event": "task_start",
+   "idx": 9,
+   "profile": "emotion-js__emotion.b882bcba",
+   "hit": true
+  },
+  {
+   "ts_ns": 175478101241,
+   "event": "view_attach",
+   "idx": 9,
+   "profile": "emotion-js__emotion.b882bcba",
+   "ms": 3655.7985162362456,
+   "hit": true,
+   "files": 340
+  },
+  {
+   "ts_ns": 175481591473,
+   "event": "exec_start",
+   "idx": 9,
+   "profile": "emotion-js__emotion.b882bcba"
+  },
+  {
+   "ts_ns": 179126092317,
+   "event": "exec_end",
+   "idx": 9,
+   "profile": "emotion-js__emotion.b882bcba",
+   "ms": 3644.471931271255
+  },
+  {
+   "ts_ns": 181121332584,
+   "event": "cleanup_end",
+   "idx": 9,
+   "ms": 1995.224774
+  },
+  {
+   "ts_ns": 181175630381,
+   "event": "task_start",
+   "idx": 10,
+   "profile": "foliojs__pdfkit.d0108157",
+   "hit": true
+  },
+  {
+   "ts_ns": 181561282205,
+   "event": "view_attach",
+   "idx": 10,
+   "profile": "foliojs__pdfkit.d0108157",
+   "ms": 385.6373028829694,
+   "hit": true,
+   "files": 2
+  },
+  {
+   "ts_ns": 181565054804,
+   "event": "exec_start",
+   "idx": 10,
+   "profile": "foliojs__pdfkit.d0108157"
+  },
+  {
+   "ts_ns": 183427135028,
+   "event": "exec_end",
+   "idx": 10,
+   "profile": "foliojs__pdfkit.d0108157",
+   "ms": 1862.052503041923
+  },
+  {
+   "ts_ns": 183683314496,
+   "event": "cleanup_end",
+   "idx": 10,
+   "ms": 256.128571
+  },
+  {
+   "ts_ns": 183726031961,
+   "event": "task_start",
+   "idx": 11,
+   "profile": "caolan__async.23dbf76a",
+   "hit": true
+  },
+  {
+   "ts_ns": 184089719831,
+   "event": "view_attach",
+   "idx": 11,
+   "profile": "caolan__async.23dbf76a",
+   "ms": 363.67187555879354,
+   "hit": true,
+   "files": 1
+  },
+  {
+   "ts_ns": 184092903860,
+   "event": "exec_start",
+   "idx": 11,
+   "profile": "caolan__async.23dbf76a"
+  },
+  {
+   "ts_ns": 189741977306,
+   "event": "exec_end",
+   "idx": 11,
+   "profile": "caolan__async.23dbf76a",
+   "ms": 5649.045052938163
+  },
+  {
+   "ts_ns": 190002100263,
+   "event": "cleanup_end",
+   "idx": 11,
+   "ms": 260.107062
+  },
+  {
+   "ts_ns": 190080938869,
+   "event": "task_start",
+   "idx": 12,
+   "profile": "emotion-js__emotion.b882bcba",
+   "hit": true
+  },
+  {
+   "ts_ns": 193499148241,
+   "event": "view_attach",
+   "idx": 12,
+   "profile": "emotion-js__emotion.b882bcba",
+   "ms": 3418.192937038839,
+   "hit": true,
+   "files": 340
+  },
+  {
+   "ts_ns": 193502686816,
+   "event": "exec_start",
+   "idx": 12,
+   "profile": "emotion-js__emotion.b882bcba"
+  },
+  {
+   "ts_ns": 197333300420,
+   "event": "exec_end",
+   "idx": 12,
+   "profile": "emotion-js__emotion.b882bcba",
+   "ms": 3830.58147598058
+  },
+  {
+   "ts_ns": 199293948451,
+   "event": "cleanup_end",
+   "idx": 12,
+   "ms": 1960.621561
+  },
+  {
+   "ts_ns": 199392538062,
+   "event": "task_start",
+   "idx": 13,
+   "profile": "advplyr__audiobookshelf.626596b1",
+   "hit": true
+  },
+  {
+   "ts_ns": 200644108875,
+   "event": "view_attach",
+   "idx": 13,
+   "profile": "advplyr__audiobookshelf.626596b1",
+   "ms": 1251.5522064641118,
+   "hit": true,
+   "files": 276
+  },
+  {
+   "ts_ns": 200646846591,
+   "event": "exec_start",
+   "idx": 13,
+   "profile": "advplyr__audiobookshelf.626596b1"
+  },
+  {
+   "ts_ns": 200931444049,
+   "event": "exec_end",
+   "idx": 13,
+   "profile": "advplyr__audiobookshelf.626596b1",
+   "ms": 284.551109187305
+  },
+  {
+   "ts_ns": 201714956225,
+   "event": "cleanup_end",
+   "idx": 13,
+   "ms": 783.482291
+  },
+  {
+   "ts_ns": 201725849279,
+   "event": "task_start",
+   "idx": 14,
+   "profile": "websockets__ws.726c3732",
+   "hit": true
+  },
+  {
+   "ts_ns": 201854231693,
+   "event": "view_attach",
+   "idx": 14,
+   "profile": "websockets__ws.726c3732",
+   "ms": 128.37195675820112,
+   "hit": true,
+   "files": 1
+  },
+  {
+   "ts_ns": 201858327630,
+   "event": "exec_start",
+   "idx": 14,
+   "profile": "websockets__ws.726c3732"
+  },
+  {
+   "ts_ns": 202033292046,
+   "event": "exec_end",
+   "idx": 14,
+   "profile": "websockets__ws.726c3732",
+   "ms": 174.9519882723689
+  },
+  {
+   "ts_ns": 202128154577,
+   "event": "cleanup_end",
+   "idx": 14,
+   "ms": 94.847399
+  },
+  {
+   "ts_ns": 202207568383,
+   "event": "task_start",
+   "idx": 15,
+   "profile": "emotion-js__emotion.b882bcba",
+   "hit": true
+  },
+  {
+   "ts_ns": 205565552945,
+   "event": "view_attach",
+   "idx": 15,
+   "profile": "emotion-js__emotion.b882bcba",
+   "ms": 3357.966585084796,
+   "hit": true,
+   "files": 340
+  },
+  {
+   "ts_ns": 205569452124,
+   "event": "exec_start",
+   "idx": 15,
+   "profile": "emotion-js__emotion.b882bcba"
+  },
+  {
+   "ts_ns": 209181309417,
+   "event": "exec_end",
+   "idx": 15,
+   "profile": "emotion-js__emotion.b882bcba",
+   "ms": 3611.8306322023273
+  },
+  {
+   "ts_ns": 211118790846,
+   "event": "cleanup_end",
+   "idx": 15,
+   "ms": 1937.427588
+  },
+  {
+   "ts_ns": 211129665893,
+   "event": "task_start",
+   "idx": 16,
+   "profile": "websockets__ws.726c3732",
+   "hit": true
+  },
+  {
+   "ts_ns": 211261241551,
+   "event": "view_attach",
+   "idx": 16,
+   "profile": "websockets__ws.726c3732",
+   "ms": 131.55269250273705,
+   "hit": true,
+   "files": 1
+  },
+  {
+   "ts_ns": 211264536198,
+   "event": "exec_start",
+   "idx": 16,
+   "profile": "websockets__ws.726c3732"
+  },
+  {
+   "ts_ns": 212646263991,
+   "event": "exec_end",
+   "idx": 16,
+   "profile": "websockets__ws.726c3732",
+   "ms": 1381.6461004316807
+  },
+  {
+   "ts_ns": 212752799516,
+   "event": "cleanup_end",
+   "idx": 16,
+   "ms": 106.501934
+  },
+  {
+   "ts_ns": 212850588438,
+   "event": "task_start",
+   "idx": 17,
+   "profile": "advplyr__audiobookshelf.626596b1",
+   "hit": true
+  },
+  {
+   "ts_ns": 214112615573,
+   "event": "view_attach",
+   "idx": 17,
+   "profile": "advplyr__audiobookshelf.626596b1",
+   "ms": 1261.9985211640596,
+   "hit": true,
+   "files": 276
+  },
+  {
+   "ts_ns": 214116406599,
+   "event": "exec_start",
+   "idx": 17,
+   "profile": "advplyr__audiobookshelf.626596b1"
+  },
+  {
+   "ts_ns": 214406531510,
+   "event": "exec_end",
+   "idx": 17,
+   "profile": "advplyr__audiobookshelf.626596b1",
+   "ms": 290.1021968573332
+  },
+  {
+   "ts_ns": 215167143365,
+   "event": "cleanup_end",
+   "idx": 17,
+   "ms": 760.598184
+  },
+  {
+   "ts_ns": 215196313557,
+   "event": "task_start",
+   "idx": 18,
+   "profile": "axios__axios.ef36347f",
+   "hit": true
+  },
+  {
+   "ts_ns": 215951125792,
+   "event": "view_attach",
+   "idx": 18,
+   "profile": "axios__axios.ef36347f",
+   "ms": 754.7998959198594,
+   "hit": true,
+   "files": 4
+  },
+  {
+   "ts_ns": 215953585578,
+   "event": "exec_start",
+   "idx": 18,
+   "profile": "axios__axios.ef36347f"
+  },
+  {
+   "ts_ns": 216134587446,
+   "event": "exec_end",
+   "idx": 18,
+   "profile": "axios__axios.ef36347f",
+   "ms": 180.97267393022776
+  },
+  {
+   "ts_ns": 216599961577,
+   "event": "cleanup_end",
+   "idx": 18,
+   "ms": 465.329874
+  },
+  {
+   "ts_ns": 216660138346,
+   "event": "task_start",
+   "idx": 19,
+   "profile": "foliojs__pdfkit.d0108157",
+   "hit": true
+  },
+  {
+   "ts_ns": 217044685856,
+   "event": "view_attach",
+   "idx": 19,
+   "profile": "foliojs__pdfkit.d0108157",
+   "ms": 384.53842606395483,
+   "hit": true,
+   "files": 2
+  },
+  {
+   "ts_ns": 217047116277,
+   "event": "exec_start",
+   "idx": 19,
+   "profile": "foliojs__pdfkit.d0108157"
+  },
+  {
+   "ts_ns": 218880743015,
+   "event": "exec_end",
+   "idx": 19,
+   "profile": "foliojs__pdfkit.d0108157",
+   "ms": 1833.6035031825304
+  },
+  {
+   "ts_ns": 219159324020,
+   "event": "cleanup_end",
+   "idx": 19,
+   "ms": 278.564981
+  },
+  {
+   "ts_ns": 219195081883,
+   "event": "task_start",
+   "idx": 20,
+   "profile": "iamkun__dayjs.c8a26460",
+   "hit": true
+  },
+  {
+   "ts_ns": 219783198892,
+   "event": "view_attach",
+   "idx": 20,
+   "profile": "iamkun__dayjs.c8a26460",
+   "ms": 588.1024273112416,
+   "hit": true,
+   "files": 1
+  },
+  {
+   "ts_ns": 219785882426,
+   "event": "exec_start",
+   "idx": 20,
+   "profile": "iamkun__dayjs.c8a26460"
+  },
+  {
+   "ts_ns": 221698181806,
+   "event": "exec_end",
+   "idx": 20,
+   "profile": "iamkun__dayjs.c8a26460",
+   "ms": 1911.9244031608105
+  },
+  {
+   "ts_ns": 222091011238,
+   "event": "cleanup_end",
+   "idx": 20,
+   "ms": 392.810383
+  },
+  {
+   "ts_ns": 222151052653,
+   "event": "task_start",
+   "idx": 21,
+   "profile": "foliojs__pdfkit.d0108157",
+   "hit": true
+  },
+  {
+   "ts_ns": 222534588957,
+   "event": "view_attach",
+   "idx": 21,
+   "profile": "foliojs__pdfkit.d0108157",
+   "ms": 383.51710606366396,
+   "hit": true,
+   "files": 2
+  },
+  {
+   "ts_ns": 222537132399,
+   "event": "exec_start",
+   "idx": 21,
+   "profile": "foliojs__pdfkit.d0108157"
+  },
+  {
+   "ts_ns": 224229226476,
+   "event": "exec_end",
+   "idx": 21,
+   "profile": "foliojs__pdfkit.d0108157",
+   "ms": 1692.0764204114676
+  },
+  {
+   "ts_ns": 224504776715,
+   "event": "cleanup_end",
+   "idx": 21,
+   "ms": 275.538761
+  },
+  {
+   "ts_ns": 224514970202,
+   "event": "task_start",
+   "idx": 22,
+   "profile": "websockets__ws.726c3732",
+   "hit": true
+  },
+  {
+   "ts_ns": 224643752142,
+   "event": "view_attach",
+   "idx": 22,
+   "profile": "websockets__ws.726c3732",
+   "ms": 128.77317517995834,
+   "hit": true,
+   "files": 1
+  },
+  {
+   "ts_ns": 224647337919,
+   "event": "exec_start",
+   "idx": 22,
+   "profile": "websockets__ws.726c3732"
+  },
+  {
+   "ts_ns": 224821045520,
+   "event": "exec_end",
+   "idx": 22,
+   "profile": "websockets__ws.726c3732",
+   "ms": 173.6908257007599
+  },
+  {
+   "ts_ns": 224915670054,
+   "event": "cleanup_end",
+   "idx": 22,
+   "ms": 94.616171
+  },
+  {
+   "ts_ns": 224925857613,
+   "event": "task_start",
+   "idx": 23,
+   "profile": "websockets__ws.726c3732",
+   "hit": true
+  },
+  {
+   "ts_ns": 225052798942,
+   "event": "view_attach",
+   "idx": 23,
+   "profile": "websockets__ws.726c3732",
+   "ms": 126.93153508007526,
+   "hit": true,
+   "files": 1
+  },
+  {
+   "ts_ns": 225057114661,
+   "event": "exec_start",
+   "idx": 23,
+   "profile": "websockets__ws.726c3732"
+  },
+  {
+   "ts_ns": 225271194617,
+   "event": "exec_end",
+   "idx": 23,
+   "profile": "websockets__ws.726c3732",
+   "ms": 214.0442105010152
+  },
+  {
+   "ts_ns": 225373351789,
+   "event": "cleanup_end",
+   "idx": 23,
+   "ms": 102.146216
+  },
+  {
+   "ts_ns": 225402270542,
+   "event": "task_start",
+   "idx": 24,
+   "profile": "axios__axios.ef36347f",
+   "hit": true
+  },
+  {
+   "ts_ns": 226162890276,
+   "event": "view_attach",
+   "idx": 24,
+   "profile": "axios__axios.ef36347f",
+   "ms": 760.6113310903311,
+   "hit": true,
+   "files": 4
+  },
+  {
+   "ts_ns": 226166167066,
+   "event": "exec_start",
+   "idx": 24,
+   "profile": "axios__axios.ef36347f"
+  },
+  {
+   "ts_ns": 226805604380,
+   "event": "exec_end",
+   "idx": 24,
+   "profile": "axios__axios.ef36347f",
+   "ms": 639.351224526763
+  },
+  {
+   "ts_ns": 227307175062,
+   "event": "cleanup_end",
+   "idx": 24,
+   "ms": 501.473025
+  },
+  {
+   "ts_ns": 227358597317,
+   "event": "task_start",
+   "idx": 25,
+   "profile": "foliojs__pdfkit.d0108157",
+   "hit": true
+  },
+  {
+   "ts_ns": 227745208338,
+   "event": "view_attach",
+   "idx": 25,
+   "profile": "foliojs__pdfkit.d0108157",
+   "ms": 386.59350480884314,
+   "hit": true,
+   "files": 2
+  },
+  {
+   "ts_ns": 227748133557,
+   "event": "exec_start",
+   "idx": 25,
+   "profile": "foliojs__pdfkit.d0108157"
+  },
+  {
+   "ts_ns": 229833271811,
+   "event": "exec_end",
+   "idx": 25,
+   "profile": "foliojs__pdfkit.d0108157",
+   "ms": 2085.110411979258
+  },
+  {
+   "ts_ns": 230107171788,
+   "event": "cleanup_end",
+   "idx": 25,
+   "ms": 273.85506
+  },
+  {
+   "ts_ns": 230150348508,
+   "event": "task_start",
+   "idx": 26,
+   "profile": "redux-saga__redux-saga.a4ace10d",
+   "hit": true
+  },
+  {
+   "ts_ns": 230983083088,
+   "event": "view_attach",
+   "idx": 26,
+   "profile": "redux-saga__redux-saga.a4ace10d",
+   "ms": 832.7257977798581,
+   "hit": true,
+   "files": 81
+  },
+  {
+   "ts_ns": 230986660913,
+   "event": "exec_start",
+   "idx": 26,
+   "profile": "redux-saga__redux-saga.a4ace10d"
+  },
+  {
+   "ts_ns": 232684617759,
+   "event": "exec_end",
+   "idx": 26,
+   "profile": "redux-saga__redux-saga.a4ace10d",
+   "ms": 1697.9342214763165
+  },
+  {
+   "ts_ns": 233212076168,
+   "event": "cleanup_end",
+   "idx": 26,
+   "ms": 527.44613
+  },
+  {
+   "ts_ns": 233241673175,
+   "event": "task_start",
+   "idx": 27,
+   "profile": "axios__axios.ef36347f",
+   "hit": true
+  },
+  {
+   "ts_ns": 234001391373,
+   "event": "view_attach",
+   "idx": 27,
+   "profile": "axios__axios.ef36347f",
+   "ms": 759.7091235220432,
+   "hit": true,
+   "files": 4
+  },
+  {
+   "ts_ns": 234004864720,
+   "event": "exec_start",
+   "idx": 27,
+   "profile": "axios__axios.ef36347f"
+  },
+  {
+   "ts_ns": 234174900056,
+   "event": "exec_end",
+   "idx": 27,
+   "profile": "axios__axios.ef36347f",
+   "ms": 170.02058308571577
+  },
+  {
+   "ts_ns": 234663120915,
+   "event": "cleanup_end",
+   "idx": 27,
+   "ms": 488.197965
+  },
+  {
+   "ts_ns": 234760254389,
+   "event": "task_start",
+   "idx": 28,
+   "profile": "advplyr__audiobookshelf.626596b1",
+   "hit": true
+  },
+  {
+   "ts_ns": 236004875497,
+   "event": "view_attach",
+   "idx": 28,
+   "profile": "advplyr__audiobookshelf.626596b1",
+   "ms": 1244.611732661724,
+   "hit": true,
+   "files": 276
+  },
+  {
+   "ts_ns": 236008804812,
+   "event": "exec_start",
+   "idx": 28,
+   "profile": "advplyr__audiobookshelf.626596b1"
+  },
+  {
+   "ts_ns": 236286073409,
+   "event": "exec_end",
+   "idx": 28,
+   "profile": "advplyr__audiobookshelf.626596b1",
+   "ms": 277.2573111578822
+  },
+  {
+   "ts_ns": 237033333150,
+   "event": "cleanup_end",
+   "idx": 28,
+   "ms": 747.250387
+  },
+  {
+   "ts_ns": 237130157077,
+   "event": "task_start",
+   "idx": 29,
+   "profile": "advplyr__audiobookshelf.626596b1",
+   "hit": true
+  },
+  {
+   "ts_ns": 238432946072,
+   "event": "view_attach",
+   "idx": 29,
+   "profile": "advplyr__audiobookshelf.626596b1",
+   "ms": 1302.7805425226688,
+   "hit": true,
+   "files": 276
+  },
+  {
+   "ts_ns": 238436187228,
+   "event": "exec_start",
+   "idx": 29,
+   "profile": "advplyr__audiobookshelf.626596b1"
+  },
+  {
+   "ts_ns": 238725157031,
+   "event": "exec_end",
+   "idx": 29,
+   "profile": "advplyr__audiobookshelf.626596b1",
+   "ms": 288.95632177591324
+  },
+  {
+   "ts_ns": 239509227788,
+   "event": "cleanup_end",
+   "idx": 29,
+   "ms": 784.057647
+  },
+  {
+   "ts_ns": 239509850830,
+   "event": "run_end"
+  }
+ ],
+ "prep_s": 309.6934584118426,
+ "full_cost_s": 549.2033083598426,
+ "prep_stages": [
+  {
+   "stage": "discover",
+   "rc": 0,
+   "wall_ms": 10684.46743953973,
+   "rx_bytes": 3107046,
+   "tx_bytes": 532748
+  },
+  {
+   "stage": "resolve",
+   "rc": 0,
+   "wall_ms": 11821.82396389544,
+   "rx_bytes": 99229971,
+   "tx_bytes": 1498765
+  },
+  {
+   "stage": "normalize",
+   "rc": 0,
+   "wall_ms": 476.414036937058,
+   "rx_bytes": 2928,
+   "tx_bytes": 731
+  },
+  {
+   "stage": "aggregate",
+   "rc": 0,
+   "wall_ms": 509.0101081877947,
+   "rx_bytes": 2499,
+   "tx_bytes": 570
+  },
+  {
+   "stage": "prefetch",
+   "rc": 0,
+   "wall_ms": 197429.23471145332,
+   "rx_bytes": 1001561780,
+   "tx_bytes": 23259723
+  },
+  {
+   "stage": "warm-cache",
+   "rc": 0,
+   "wall_ms": 30353.88758033514,
+   "rx_bytes": 1983166,
+   "tx_bytes": 1268434
+  },
+  {
+   "stage": "validate",
+   "rc": 0,
+   "wall_ms": 58418.6205714941,
+   "rx_bytes": 3271964,
+   "tx_bytes": 4629448
+  }
+ ],
+ "fresh_state": {
+  "ctdp_out": "/mnt/Data/xingkun/node-lite/pip_reuse_clean/P6/ctdp-out",
+  "native_cache": "/mnt/Data/xingkun/node-lite/pip_reuse_clean/P6/cache",
+  "views": "/mnt/Data/xingkun/node-lite/pip_reuse_clean/P6/views",
+  "home": "/mnt/Data/xingkun/node-lite/pip_reuse_clean/P6/home",
+  "external_packages_reused": false
+ }
+}
