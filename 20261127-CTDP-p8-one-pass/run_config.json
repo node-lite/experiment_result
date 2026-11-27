@@ -1,0 +1,9 @@
+{
+ "fresh_state": true,
+ "packages_reused": false,
+ "method": "one-pass caching registry proxy",
+ "proxy": "127.0.0.1",
+ "tasks": 30,
+ "profiles": 8,
+ "seed": 20261126
+}

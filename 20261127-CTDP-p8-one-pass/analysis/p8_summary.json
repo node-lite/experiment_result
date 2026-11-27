@@ -1,0 +1,157 @@
+{
+ "rows": {
+  "P0-R": {
+   "run": "P0-R",
+   "prep_s": 0.0,
+   "online_s": 358.757510158,
+   "full_s": 358.757699865,
+   "ttfe_s": 20.449610957,
+   "view_prepare_s": 236.047739693,
+   "attach_s": 32.043978963047266,
+   "wait_s": 0.0,
+   "test_s": 69.70487435720861,
+   "valid": 30,
+   "attempted": 30,
+   "hits": 22,
+   "misses": 8,
+   "bg_wall_s": 0.0,
+   "overlap_s": 0.0,
+   "overlap_ratio": 0,
+   "storage_bytes": 3009292987
+  },
+  "P2-R": {
+   "run": "P2-R",
+   "prep_s": 0.0,
+   "online_s": 246.919575997,
+   "full_s": 246.92017331,
+   "ttfe_s": 22.78263132,
+   "view_prepare_s": 264.08644293199995,
+   "attach_s": 39.76502806134522,
+   "wait_s": 92.15095454600001,
+   "test_s": 69.63673088699579,
+   "valid": 30,
+   "attempted": 30,
+   "hits": 29,
+   "misses": 1,
+   "bg_wall_s": 242.095370989,
+   "overlap_s": 19.0910056893769,
+   "overlap_ratio": 0.07885737596463309,
+   "storage_bytes": 3009293598
+  },
+  "P3-R": {
+   "run": "P3-R",
+   "prep_s": 326.6764660868794,
+   "online_s": 253.77394073,
+   "full_s": 580.4508130908794,
+   "ttfe_s": 136.445349709,
+   "view_prepare_s": 253.44927631,
+   "attach_s": 30.3794617773965,
+   "wait_s": 0.0,
+   "test_s": 67.3692050371319,
+   "valid": 30,
+   "attempted": 30,
+   "hits": 30,
+   "misses": 0,
+   "bg_wall_s": 253.449386606,
+   "overlap_s": 0.0,
+   "overlap_ratio": 0.0,
+   "storage_bytes": 3009859187
+  },
+  "P6": {
+   "run": "P6",
+   "prep_s": 309.6934584118426,
+   "online_s": 239.509232606,
+   "full_s": 549.2033083598426,
+   "ttfe_s": 19.666600306,
+   "view_prepare_s": 241.045201397,
+   "attach_s": 35.7147618746385,
+   "wait_s": 94.38010906699999,
+   "test_s": 67.96497948747128,
+   "valid": 30,
+   "attempted": 30,
+   "hits": 29,
+   "misses": 1,
+   "bg_wall_s": 222.121259643,
+   "overlap_s": 10.534915238029564,
+   "overlap_ratio": 0.04742866691356603,
+   "storage_bytes": 3009855953
+  },
+  "P7": {
+   "run": "P7",
+   "prep_s": 25.201346633955836,
+   "online_s": 359.017262779,
+   "full_s": 384.2191008749558,
+   "ttfe_s": 45.334273417,
+   "view_prepare_s": 447.751486847,
+   "attach_s": 30.78508927114308,
+   "wait_s": 198.03313566300002,
+   "test_s": 64.34786595590413,
+   "valid": 30,
+   "attempted": 30,
+   "hits": 29,
+   "misses": 1,
+   "bg_wall_s": 403.383529908,
+   "overlap_s": 5.739619294181457,
+   "overlap_ratio": 0.01422869023802359,
+   "storage_bytes": 3009923358
+  },
+  "P8": {
+   "run": "P8",
+   "prep_s": 0.0,
+   "online_s": 251.635881276,
+   "full_s": 251.636449724,
+   "ttfe_s": 30.104672583,
+   "view_prepare_s": 277.821857916,
+   "attach_s": 39.80084681790322,
+   "wait_s": 95.446447169,
+   "test_s": 65.43642305769026,
+   "valid": 30,
+   "attempted": 30,
+   "hits": 29,
+   "misses": 1,
+   "bg_wall_s": 248.364857816,
+   "overlap_s": 22.071249889046967,
+   "overlap_ratio": 0.0888662352763222,
+   "storage_bytes": 3009702091
+  }
+ },
+ "speedup": [
+  {
+   "comparison": "P8 vs P7",
+   "full_speedup": 1.5268817426743033,
+   "online_speedup": 1.42673318669217,
+   "ttfe_speedup": 1.5058882733904935
+  },
+  {
+   "comparison": "P8 vs P6",
+   "full_speedup": 2.182526851583783,
+   "online_speedup": 0.95180874600034,
+   "ttfe_speedup": 0.65327401425072
+  },
+  {
+   "comparison": "P8 vs P3-R",
+   "full_speedup": 2.306704031659681,
+   "online_speedup": 1.008496639839908,
+   "ttfe_speedup": 4.532364513608767
+  },
+  {
+   "comparison": "P8 vs P2-R",
+   "full_speedup": 0.9812575784661844,
+   "online_speedup": 0.9812574214174685,
+   "ttfe_speedup": 0.7567805714274823
+  },
+  {
+   "comparison": "P8 vs P0-R",
+   "full_speedup": 1.4256984640281358,
+   "online_speedup": 1.4257009308005106,
+   "ttfe_speedup": 0.6792836195318006
+  }
+ ],
+ "proxy": {
+  "tarballs": 5195,
+  "metadata": 3829,
+  "bytes": 217870996,
+  "hits": 773
+ },
+ "cas_bytes": 204370653
+}
