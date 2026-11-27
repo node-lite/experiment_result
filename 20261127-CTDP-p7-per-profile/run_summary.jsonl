@@ -1,0 +1,1 @@
+{"run_id": "P7", "prep_s": 25.201346633955836, "full_cost_s": 384.2191008749558, "makespan_s": 359.017262779, "ttfe_s": 45.334273417, "view_prepare_s": 447.751486847, "attach_s": 30.78508927114308, "wait_s": 198.03313566300002, "test_s": 64.34786595590413, "attempted": 30, "valid": 30, "view_hits": 29, "view_misses": 1, "bg_wall_s": 403.383529908, "overlap_s": 5.739619294181457}

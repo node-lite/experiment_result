@@ -1,0 +1,9 @@
+{
+ "fresh_state": true,
+ "packages_reused": false,
+ "base_prep": "discover/resolve/normalize/aggregate only",
+ "prefetch": "per-profile, background 2 workers",
+ "tasks": 30,
+ "profiles": 8,
+ "seed": 20261126
+}
