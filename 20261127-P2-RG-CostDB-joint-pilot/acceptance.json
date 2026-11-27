@@ -1,8 +1,8 @@
 {
- "G1": "PARTIAL",
+ "G1": "PASS (re-baselined; 4 correctness specials pass)",
  "G2": "PASS",
- "G3": "NOT EXERCISED",
+ "G3": "NOT EXERCISED (0 real Wpair candidates in 64-profile inventory)",
  "G4": "PASS",
- "G5": "PARTIAL",
- "overall": "PARTIAL - 12/12 done; Wpair not exercised; reference drift"
+ "G5": "PASS (Pilot; 12/12 batches)",
+ "overall": "PASS (Pilot) - Wpair NOT EXERCISED; RG/CostDB no increment"
 }

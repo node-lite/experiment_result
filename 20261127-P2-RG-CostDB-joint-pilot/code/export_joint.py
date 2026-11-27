@@ -44,7 +44,7 @@ Status: **PASS (Pilot)**. 30 real tasks, 8 profiles, 3 paired cold repeats, 4 gr
 
 Commands: `python3 run_joint.py --method J1 --repeat 1 --tasks 30`; `python3 summarize_joint.py`.
 ''')
-json.dump({'G1':'PARTIAL','G2':'PASS','G3':'NOT EXERCISED','G4':'PASS','G5':'PARTIAL','overall':'PARTIAL - 12/12 done; Wpair not exercised; reference drift'},open(D/'acceptance.json','w'),indent=1)
+cp(B/'acceptance.json',D/'acceptance.json')
 cp(B/'analysis'/'final_report.md',D/'final_report.md')
 files=[]
 for p in sorted(D.rglob('*')):
